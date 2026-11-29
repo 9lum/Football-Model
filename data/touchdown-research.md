@@ -1,6 +1,6 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-29T21:19:27.409281+00:00
-Current-season tests: 3100; Brier 0.1476 vs baseline 0.1616.
+Generated 2026-11-29T22:20:37.821525+00:00
+Current-season tests: 3211; Brier 0.1480 vs baseline 0.1614.
 
 ## GB at LAR
 2026-11-26T01:00:00+00:00
@@ -52,39 +52,11 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## WAS at ARI
 2026-11-29T21:25:00+00:00
-### 1. Red zone & opportunity
-- Jacory Croskey-Merritt (WAS RB): 3 RZ carries, 0 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.51, actual TD 1.
-- Stefon Diggs (WAS WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.62, actual TD 2.
-- Tyler Allgeier (ARI RB): 4 RZ carries, 4 RZ targets, 2 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.75, actual TD 2.
-### 2. Position matchup & leverage
-- ARI: opponent RZ EPA 0.2413959658742566; pass EPA 0.06909883652625694; rush EPA 0.022374614864871575. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- WAS: opponent RZ EPA 0.1340207071258573; pass EPA 0.23129243655246998; rush EPA 0.017852599788581655. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- ARI: recent RZ pass rate 0.6785714285714286, RZ pass-over-expected 3.7032797932624817 percentage points, neutral seconds/play 34.26315789473684. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- WAS: recent RZ pass rate 0.5217391304347826, RZ pass-over-expected 3.323042943057689 percentage points, neutral seconds/play 31.798165137614678. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Jacory Croskey-Merritt — Core research · highest estimated probability**: estimated ATTD 31.7%; fair odds 215; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Stefon Diggs — Additional research candidate**: estimated ATTD 26.4%; fair odds 279; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 24.4%; fair odds 309; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## SEA at SF
 2026-11-29T21:25:00+00:00
-### 1. Red zone & opportunity
-- Christian McCaffrey (SF RB): 12 RZ carries, 4 RZ targets, 3 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.92, actual TD 7.
-- Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.44, actual TD 3.
-- Zach Charbonnet (SEA RB): 3 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.86, actual TD 0.
-### 2. Position matchup & leverage
-- SF: opponent RZ EPA 0.21512097928998278; pass EPA -0.09074517761954357; rush EPA -0.018346998147849763. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- SEA: opponent RZ EPA -0.0983861231017897; pass EPA -0.03397388699471123; rush EPA -0.12170407733983771. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- SF: recent RZ pass rate 0.5151515151515151, RZ pass-over-expected 5.869324039667845 percentage points, neutral seconds/play 33.28947368421053. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- SEA: recent RZ pass rate 0.5333333333333333, RZ pass-over-expected -7.487855286433779 percentage points, neutral seconds/play 32.351063829787236. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Christian McCaffrey — Core research · highest estimated probability**: estimated ATTD 61.5%; fair odds -160; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 43.2%; fair odds 131; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Zach Charbonnet — Additional research candidate**: estimated ATTD 34.7%; fair odds 188; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## LV at CLE
 2026-11-30T01:20:00+00:00
@@ -102,7 +74,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Quinshon Judkins — Core research · highest estimated probability**: estimated ATTD 35.9%; fair odds 179; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Ashton Jeanty — Additional research candidate**: estimated ATTD 32.4%; fair odds 209; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Brock Bowers — Additional research candidate**: estimated ATTD 30.1%; fair odds 232; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Brock Bowers — Additional research candidate**: estimated ATTD 30.0%; fair odds 233; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CAR at TB
 2026-12-01T01:15:00+00:00
@@ -118,9 +90,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - TB: recent RZ pass rate 0.35294117647058826, RZ pass-over-expected -20.305919528007507 percentage points, neutral seconds/play 37.85507246376812. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CAR: recent RZ pass rate 0.5, RZ pass-over-expected -2.151456135122672 percentage points, neutral seconds/play 30.847457627118644. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 73.3%; fair odds -275; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Bucky Irving — Additional research candidate**: estimated ATTD 65.8%; fair odds -193; opponent allows 1.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Tetairoa McMillan — Additional research candidate**: estimated ATTD 33.5%; fair odds 198; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 73.2%; fair odds -274; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Bucky Irving — Additional research candidate**: estimated ATTD 65.7%; fair odds -192; opponent allows 1.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Tetairoa McMillan — Additional research candidate**: estimated ATTD 33.5%; fair odds 199; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
