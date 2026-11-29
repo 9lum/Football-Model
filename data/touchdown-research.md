@@ -1,5 +1,5 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-29T22:20:37.821525+00:00
+Generated 2026-11-29T23:17:49.762616+00:00
 Current-season tests: 3211; Brier 0.1480 vs baseline 0.1614.
 
 ## GB at LAR
