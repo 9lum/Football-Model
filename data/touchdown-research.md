@@ -1,5 +1,5 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-29T16:30:00.184661+00:00
+Generated 2026-11-29T17:23:24.390359+00:00
 Current-season tests: 3100; Brier 0.1476 vs baseline 0.1616.
 
 ## GB at LAR
@@ -27,7 +27,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 1. Red zone & opportunity
 - Ja'Marr Chase (CIN WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.07, actual TD 2.
 - Chase Brown (CIN RB): 2 RZ carries, 3 RZ targets, 2 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.10, actual TD 2.
-- Tee Higgins (CIN WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.92, actual TD 5.
+- Audric Estime (NO RB): 4 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.98, actual TD 1.
 ### 2. Position matchup & leverage
 - CIN: opponent RZ EPA -0.3048277011147448; pass EPA 0.0038383921108417034; rush EPA -0.05090148763761249. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NO: opponent RZ EPA -0.1087816118279026; pass EPA 0.038119893975834915; rush EPA 0.10638739803761768. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -38,7 +38,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Ja'Marr Chase — Core research · highest estimated probability**: estimated ATTD 57.7%; fair odds -137; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Chase Brown — Additional research candidate**: estimated ATTD 51.9%; fair odds -108; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Tee Higgins — Additional research candidate**: estimated ATTD 38.4%; fair odds 160; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Audric Estime — Additional research candidate**: estimated ATTD 32.1%; fair odds 212; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## BAL at HOU
 2026-11-29T18:00:00+00:00
