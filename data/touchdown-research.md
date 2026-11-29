@@ -1,5 +1,5 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-29T20:39:05.503867+00:00
+Generated 2026-11-29T21:19:27.409281+00:00
 Current-season tests: 3100; Brier 0.1476 vs baseline 0.1616.
 
 ## GB at LAR
@@ -48,21 +48,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## NE at LAC
 2026-11-29T21:05:00+00:00
-### 1. Red zone & opportunity
-- Rhamondre Stevenson (NE RB): 5 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.68, actual TD 2.
-- Omarion Hampton (LAC RB): 9 RZ carries, 0 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.25, actual TD 1.
-- Mack Hollins (NE WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.73, actual TD 1.
-### 2. Position matchup & leverage
-- LAC: opponent RZ EPA -0.03384401570888254; pass EPA 0.2198741232907091; rush EPA -0.06646517633911911. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- NE: opponent RZ EPA 0.03908304913890977; pass EPA 0.0801601617489283; rush EPA 0.009231220282245581. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- LAC: recent RZ pass rate 0.5333333333333333, RZ pass-over-expected -21.538953123421503 percentage points, neutral seconds/play 33.58181818181818. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- NE: recent RZ pass rate 0.6818181818181818, RZ pass-over-expected 0.3604507162457421 percentage points, neutral seconds/play 35.390625. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Rhamondre Stevenson — Core research · highest estimated probability**: estimated ATTD 33.0%; fair odds 203; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Omarion Hampton — Additional research candidate**: estimated ATTD 28.2%; fair odds 255; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Mack Hollins — Additional research candidate**: estimated ATTD 25.8%; fair odds 288; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## WAS at ARI
 2026-11-29T21:25:00+00:00
