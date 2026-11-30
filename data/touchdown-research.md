@@ -1,5 +1,5 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-29T23:17:49.762616+00:00
+Generated 2026-11-30T00:18:14.756749+00:00
 Current-season tests: 3211; Brier 0.1480 vs baseline 0.1614.
 
 ## GB at LAR
@@ -63,7 +63,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 1. Red zone & opportunity
 - Quinshon Judkins (CLE RB): 13 RZ carries, 0 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.88, actual TD 3.
 - Ashton Jeanty (LV RB): 6 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.11, actual TD 1.
-- Brock Bowers (LV TE): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.51, actual TD 3.
+- KC Concepcion (CLE WR): 3 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.09, actual TD 2.
 ### 2. Position matchup & leverage
 - CLE: opponent RZ EPA 0.2219025873467259; pass EPA 0.2153938495163584; rush EPA 0.09292518461978044. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LV: opponent RZ EPA 0.0188203057050818; pass EPA -0.035164239278723065; rush EPA -0.0004197668834968164. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -74,7 +74,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Quinshon Judkins — Core research · highest estimated probability**: estimated ATTD 35.9%; fair odds 179; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Ashton Jeanty — Additional research candidate**: estimated ATTD 32.4%; fair odds 209; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Brock Bowers — Additional research candidate**: estimated ATTD 30.0%; fair odds 233; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **KC Concepcion — Additional research candidate**: estimated ATTD 26.4%; fair odds 279; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CAR at TB
 2026-12-01T01:15:00+00:00
