@@ -110126,7 +110126,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.029586691689489946,
+    "routeSignal": 0.029586691689489953,
     "receiving_yards": {
       "actual": 195.0,
       "mean": 76.16015625,
@@ -111570,7 +111570,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.030572358936160178,
+    "routeSignal": 0.030572358936160185,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 17.771484375,
@@ -142407,7 +142407,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.012365423977021178,
+    "routeSignal": -0.01236542397702118,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 21.921875,
@@ -143129,7 +143129,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.03704419624220096,
+    "routeSignal": -0.03704419624220097,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 59.740234375,
@@ -143699,7 +143699,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.023100173230310203,
+    "routeSignal": -0.023100173230310207,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 37.302734375,
@@ -147138,7 +147138,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.008802137765786134,
+    "routeSignal": 0.008802137765786132,
     "receiving_yards": {
       "actual": 97.0,
       "mean": 19.119140625,
@@ -147727,7 +147727,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.018744106765362985,
+    "routeSignal": 0.01874410676536298,
     "receiving_yards": {
       "actual": 44.0,
       "mean": 55.6640625,
@@ -156746,6 +156746,3616 @@
       "baseline": 3.0,
       "p10": 0.0,
       "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0033090",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.01642656925250025,
+    "receiving_yards": {
+      "actual": 38.0,
+      "mean": 26.576171875,
+      "unadjustedMean": 26.576171875,
+      "baseline": 41.666666666666664,
+      "p10": 0.0,
+      "p90": 59.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 2.42578125,
+      "unadjustedMean": 2.42578125,
+      "baseline": 3.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.19140625,
+      "unadjustedMean": 0.19140625,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 3.564453125,
+      "unadjustedMean": 3.564453125,
+      "baseline": 4.166666666666667,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0033555",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.006802683292095133,
+    "receiving_yards": {
+      "actual": 32.0,
+      "mean": 44.927734375,
+      "unadjustedMean": 44.927734375,
+      "baseline": 48.833333333333336,
+      "p10": 6.0,
+      "p90": 93.80000000000007
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 3.599609375,
+      "unadjustedMean": 3.599609375,
+      "baseline": 3.8333333333333335,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.259765625,
+      "unadjustedMean": 0.259765625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 5.75390625,
+      "unadjustedMean": 5.75390625,
+      "baseline": 5.333333333333333,
+      "p10": 2.1000000000000014,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0033885",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 13.896484375,
+      "unadjustedMean": 13.896484375,
+      "baseline": 15.5,
+      "p10": 0.0,
+      "p90": 37.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.4921875,
+      "unadjustedMean": 1.4921875,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.064453125,
+      "unadjustedMean": 0.064453125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.0859375,
+      "unadjustedMean": 2.0859375,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0036875",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.008162645179936534,
+    "receiving_yards": {
+      "actual": 31.0,
+      "mean": 23.193359375,
+      "unadjustedMean": 23.193359375,
+      "baseline": 28.166666666666668,
+      "p10": 0.0,
+      "p90": 52.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 2.408203125,
+      "unadjustedMean": 2.408203125,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.12890625,
+      "unadjustedMean": 0.12890625,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 3.271484375,
+      "unadjustedMean": 3.271484375,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0038046",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        2.845703125,
+        3.005859375,
+        3.140625,
+        3.298828125
+      ],
+      "receptions": [
+        2.005859375,
+        2.107421875,
+        2.22265625,
+        2.33203125
+      ],
+      "receiving_yards": [
+        20.359375,
+        21.40625,
+        22.4140625,
+        23.443359375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.05728927201104019,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 20.359375,
+      "unadjustedMean": 20.359375,
+      "baseline": 22.0,
+      "p10": 0.0,
+      "p90": 56.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 2.005859375,
+      "unadjustedMean": 2.005859375,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.119140625,
+      "unadjustedMean": 0.119140625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.845703125,
+      "unadjustedMean": 2.845703125,
+      "baseline": 3.5,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0038544",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 22.0,
+      "mean": 25.076171875,
+      "unadjustedMean": 25.076171875,
+      "baseline": 35.166666666666664,
+      "p10": 0.0,
+      "p90": 58.900000000000034
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 2.177734375,
+      "unadjustedMean": 2.177734375,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.162109375,
+      "unadjustedMean": 0.162109375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 3.53125,
+      "unadjustedMean": 3.53125,
+      "baseline": 2.6666666666666665,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0038621",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.007213063301619074,
+    "receiving_yards": {
+      "actual": 18.0,
+      "mean": 34.046875,
+      "unadjustedMean": 34.046875,
+      "baseline": 59.333333333333336,
+      "p10": 0.0,
+      "p90": 73.80000000000007
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 2.9609375,
+      "unadjustedMean": 2.9609375,
+      "baseline": 3.8333333333333335,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.220703125,
+      "unadjustedMean": 0.220703125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 4.7890625,
+      "unadjustedMean": 4.7890625,
+      "baseline": 5.333333333333333,
+      "p10": 1.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0039391",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 20.0,
+      "mean": 13.046875,
+      "unadjustedMean": 13.046875,
+      "baseline": 10.5,
+      "p10": 0.0,
+      "p90": 33.0
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 1.68359375,
+      "unadjustedMean": 1.68359375,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.048828125,
+      "unadjustedMean": 0.048828125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 2.21875,
+      "unadjustedMean": 2.21875,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0039915",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        4.263671875,
+        4.48828125,
+        4.689453125,
+        4.890625
+      ],
+      "receptions": [
+        2.76171875,
+        2.8984375,
+        3.041015625,
+        3.158203125
+      ],
+      "receiving_yards": [
+        33.626953125,
+        35.322265625,
+        36.990234375,
+        38.677734375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0845527893673384,
+    "receiving_yards": {
+      "actual": 38.0,
+      "mean": 33.626953125,
+      "unadjustedMean": 33.626953125,
+      "baseline": 40.166666666666664,
+      "p10": 0.0,
+      "p90": 76.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 2.76171875,
+      "unadjustedMean": 2.76171875,
+      "baseline": 2.8333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.201171875,
+      "unadjustedMean": 0.201171875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 4.263671875,
+      "unadjustedMean": 4.263671875,
+      "baseline": 4.166666666666667,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040131",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 18.373046875,
+      "unadjustedMean": 18.373046875,
+      "baseline": 24.333333333333332,
+      "p10": 0.0,
+      "p90": 48.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.564453125,
+      "unadjustedMean": 1.564453125,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.12890625,
+      "unadjustedMean": 0.12890625,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.46484375,
+      "unadjustedMean": 2.46484375,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040184",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 24.0,
+      "mean": 16.166015625,
+      "unadjustedMean": 16.166015625,
+      "baseline": 17.666666666666668,
+      "p10": 0.0,
+      "p90": 45.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.40625,
+      "unadjustedMean": 1.40625,
+      "baseline": 1.3333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.087890625,
+      "unadjustedMean": 0.087890625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 2.18359375,
+      "unadjustedMean": 2.18359375,
+      "baseline": 3.1666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040189",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        2.23828125,
+        2.330078125,
+        2.470703125,
+        2.5859375
+      ],
+      "receptions": [
+        1.548828125,
+        1.619140625,
+        1.705078125,
+        1.77734375
+      ],
+      "receiving_yards": [
+        15.087890625,
+        15.84375,
+        16.59765625,
+        17.345703125
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.07963356228361979,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 15.087890625,
+      "unadjustedMean": 15.087890625,
+      "baseline": 15.5,
+      "p10": 0.0,
+      "p90": 39.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.548828125,
+      "unadjustedMean": 1.548828125,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.08203125,
+      "unadjustedMean": 0.08203125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.23828125,
+      "unadjustedMean": 2.23828125,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040568",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 8.48828125,
+      "unadjustedMean": 8.48828125,
+      "baseline": 6.0,
+      "p10": 0.0,
+      "p90": 26.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.96875,
+      "unadjustedMean": 0.96875,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.05078125,
+      "unadjustedMean": 0.05078125,
+      "baseline": 0.25,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.3671875,
+      "unadjustedMean": 1.3671875,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040666",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 19.0,
+      "mean": 14.759765625,
+      "unadjustedMean": 14.759765625,
+      "baseline": 6.333333333333333,
+      "p10": 0.0,
+      "p90": 43.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 1.6328125,
+      "unadjustedMean": 1.6328125,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.0625,
+      "unadjustedMean": 0.0625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.22265625,
+      "unadjustedMean": 2.22265625,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040727",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        4.771484375,
+        5.02734375,
+        5.2421875,
+        5.484375
+      ],
+      "receptions": [
+        3.072265625,
+        3.228515625,
+        3.38671875,
+        3.529296875
+      ],
+      "receiving_yards": [
+        37.26171875,
+        39.119140625,
+        41.005859375,
+        42.837890625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.08069674793612303,
+    "receiving_yards": {
+      "actual": 57.0,
+      "mean": 37.26171875,
+      "unadjustedMean": 37.26171875,
+      "baseline": 37.833333333333336,
+      "p10": 2.1000000000000014,
+      "p90": 76.0
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 3.072265625,
+      "unadjustedMean": 3.072265625,
+      "baseline": 3.0,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.232421875,
+      "unadjustedMean": 0.232421875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 4.771484375,
+      "unadjustedMean": 4.771484375,
+      "baseline": 4.333333333333333,
+      "p10": 2.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0041395",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.018542621947855675,
+    "receiving_yards": {
+      "actual": 69.0,
+      "mean": 28.96875,
+      "unadjustedMean": 28.96875,
+      "baseline": 31.166666666666668,
+      "p10": 0.0,
+      "p90": 65.90000000000003
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 2.548828125,
+      "unadjustedMean": 2.548828125,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.19921875,
+      "unadjustedMean": 0.19921875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 3.814453125,
+      "unadjustedMean": 3.814453125,
+      "baseline": 3.8333333333333335,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0030279",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 13.0,
+      "mean": 44.654296875,
+      "unadjustedMean": 44.654296875,
+      "baseline": 50.833333333333336,
+      "p10": 8.0,
+      "p90": 86.90000000000003
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 3.849609375,
+      "unadjustedMean": 3.849609375,
+      "baseline": 5.0,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.27734375,
+      "unadjustedMean": 0.27734375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 5.966796875,
+      "unadjustedMean": 5.966796875,
+      "baseline": 6.666666666666667,
+      "p10": 2.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0031408",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.720703125,
+        6.373046875,
+        6.048828125,
+        5.708984375
+      ],
+      "receptions": [
+        4.28125,
+        4.060546875,
+        3.859375,
+        3.638671875
+      ],
+      "receiving_yards": [
+        57.890625,
+        55.0234375,
+        52.10546875,
+        49.1875
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.06593519668769267,
+    "receiving_yards": {
+      "actual": 39.0,
+      "mean": 57.890625,
+      "unadjustedMean": 57.890625,
+      "baseline": 80.0,
+      "p10": 11.0,
+      "p90": 111.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 4.28125,
+      "unadjustedMean": 4.28125,
+      "baseline": 4.5,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.39453125,
+      "unadjustedMean": 0.39453125,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 6.720703125,
+      "unadjustedMean": 6.720703125,
+      "baseline": 6.5,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0031588",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.912109375,
+        7.279296875,
+        7.583984375,
+        7.955078125
+      ],
+      "receptions": [
+        4.556640625,
+        4.810546875,
+        5.0078125,
+        5.23046875
+      ],
+      "receiving_yards": [
+        55.814453125,
+        58.6171875,
+        61.4140625,
+        64.181640625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0385024188735829,
+    "receiving_yards": {
+      "actual": 66.0,
+      "mean": 55.814453125,
+      "unadjustedMean": 55.814453125,
+      "baseline": 49.333333333333336,
+      "p10": 11.0,
+      "p90": 105.90000000000003
+    },
+    "receptions": {
+      "actual": 7.0,
+      "mean": 4.556640625,
+      "unadjustedMean": 4.556640625,
+      "baseline": 4.5,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.3359375,
+      "unadjustedMean": 0.3359375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 6.912109375,
+      "unadjustedMean": 6.912109375,
+      "baseline": 7.166666666666667,
+      "p10": 3.0,
+      "p90": 12.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0033280",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.27734375,
+        4.994140625,
+        4.74609375,
+        4.482421875
+      ],
+      "receptions": [
+        3.767578125,
+        3.583984375,
+        3.390625,
+        3.205078125
+      ],
+      "receiving_yards": [
+        38.2265625,
+        36.302734375,
+        34.3984375,
+        32.48046875
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.058534694287632034,
+    "receiving_yards": {
+      "actual": 26.0,
+      "mean": 38.2265625,
+      "unadjustedMean": 38.2265625,
+      "baseline": 53.666666666666664,
+      "p10": 5.0,
+      "p90": 77.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 3.767578125,
+      "unadjustedMean": 3.767578125,
+      "baseline": 4.333333333333333,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.240234375,
+      "unadjustedMean": 0.240234375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 5.27734375,
+      "unadjustedMean": 5.27734375,
+      "baseline": 5.0,
+      "p10": 2.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0033288",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.4140625,
+        6.083984375,
+        5.759765625,
+        5.443359375
+      ],
+      "receptions": [
+        4.3671875,
+        4.13671875,
+        3.93359375,
+        3.71484375
+      ],
+      "receiving_yards": [
+        53.224609375,
+        50.564453125,
+        47.91796875,
+        45.240234375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.04162848352226163,
+    "receiving_yards": {
+      "actual": 55.0,
+      "mean": 53.224609375,
+      "unadjustedMean": 53.224609375,
+      "baseline": 57.833333333333336,
+      "p10": 14.0,
+      "p90": 101.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 4.3671875,
+      "unadjustedMean": 4.3671875,
+      "baseline": 5.166666666666667,
+      "p10": 2.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.3359375,
+      "unadjustedMean": 0.3359375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 6.4140625,
+      "unadjustedMean": 6.4140625,
+      "baseline": 7.166666666666667,
+      "p10": 3.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0033699",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 9.0,
+      "mean": 16.416015625,
+      "unadjustedMean": 16.416015625,
+      "baseline": 11.0,
+      "p10": 0.0,
+      "p90": 41.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 2.09765625,
+      "unadjustedMean": 2.09765625,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.091796875,
+      "unadjustedMean": 0.091796875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 2.736328125,
+      "unadjustedMean": 2.736328125,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0033891",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 6.0,
+      "mean": 16.25390625,
+      "unadjustedMean": 16.25390625,
+      "baseline": 27.166666666666668,
+      "p10": 0.0,
+      "p90": 42.900000000000034
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.318359375,
+      "unadjustedMean": 1.318359375,
+      "baseline": 1.3333333333333333,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.099609375,
+      "unadjustedMean": 0.099609375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.0703125,
+      "unadjustedMean": 2.0703125,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0033908",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.015646824747738118,
+    "receiving_yards": {
+      "actual": 38.0,
+      "mean": 32.09765625,
+      "unadjustedMean": 32.09765625,
+      "baseline": 26.333333333333332,
+      "p10": 0.0,
+      "p90": 69.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 2.64453125,
+      "unadjustedMean": 2.64453125,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.20703125,
+      "unadjustedMean": 0.20703125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 4.138671875,
+      "unadjustedMean": 4.138671875,
+      "baseline": 3.8333333333333335,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0035719",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        3.783203125,
+        3.60546875,
+        3.421875,
+        3.212890625
+      ],
+      "receptions": [
+        2.7265625,
+        2.591796875,
+        2.46875,
+        2.333984375
+      ],
+      "receiving_yards": [
+        27.443359375,
+        26.07421875,
+        24.703125,
+        23.3359375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.05069508707025841,
+    "receiving_yards": {
+      "actual": 87.0,
+      "mean": 27.443359375,
+      "unadjustedMean": 27.443359375,
+      "baseline": 34.833333333333336,
+      "p10": 0.0,
+      "p90": 63.0
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 2.7265625,
+      "unadjustedMean": 2.7265625,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.900000000000034
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.193359375,
+      "unadjustedMean": 0.193359375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 3.783203125,
+      "unadjustedMean": 3.783203125,
+      "baseline": 3.3333333333333335,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0036331",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 9.79296875,
+      "unadjustedMean": 9.79296875,
+      "baseline": 9.5,
+      "p10": 0.0,
+      "p90": 33.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.921875,
+      "unadjustedMean": 0.921875,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.04296875,
+      "unadjustedMean": 0.04296875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.4375,
+      "unadjustedMean": 1.4375,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0036646",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 49.0,
+      "mean": 16.7890625,
+      "unadjustedMean": 16.7890625,
+      "baseline": 6.666666666666667,
+      "p10": 0.0,
+      "p90": 45.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 1.39453125,
+      "unadjustedMean": 1.39453125,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.109375,
+      "unadjustedMean": 0.109375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 2.18359375,
+      "unadjustedMean": 2.18359375,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037004",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 8.779296875,
+      "unadjustedMean": 8.779296875,
+      "baseline": 5.5,
+      "p10": 0.0,
+      "p90": 27.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.90234375,
+      "unadjustedMean": 0.90234375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 2.900000000000034
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.056640625,
+      "unadjustedMean": 0.056640625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.3828125,
+      "unadjustedMean": 1.3828125,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037157",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 11.59375,
+      "unadjustedMean": 11.59375,
+      "baseline": 8.833333333333334,
+      "p10": 0.0,
+      "p90": 32.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.333984375,
+      "unadjustedMean": 1.333984375,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.060546875,
+      "unadjustedMean": 0.060546875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.921875,
+      "unadjustedMean": 1.921875,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037256",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 4.0,
+      "mean": 15.83984375,
+      "unadjustedMean": 15.83984375,
+      "baseline": 13.833333333333334,
+      "p10": 0.0,
+      "p90": 42.900000000000034
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.916015625,
+      "unadjustedMean": 1.916015625,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.080078125,
+      "unadjustedMean": 0.080078125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.5546875,
+      "unadjustedMean": 2.5546875,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037263",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 13.0,
+      "mean": 16.98828125,
+      "unadjustedMean": 16.98828125,
+      "baseline": 14.0,
+      "p10": 0.0,
+      "p90": 42.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.916015625,
+      "unadjustedMean": 1.916015625,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.103515625,
+      "unadjustedMean": 0.103515625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.51953125,
+      "unadjustedMean": 2.51953125,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0037545",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.007472711791559616,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 19.501953125,
+      "unadjustedMean": 19.501953125,
+      "baseline": 22.0,
+      "p10": 0.0,
+      "p90": 52.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.818359375,
+      "unadjustedMean": 1.818359375,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.095703125,
+      "unadjustedMean": 0.095703125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.751953125,
+      "unadjustedMean": 2.751953125,
+      "baseline": 3.8333333333333335,
+      "p10": 0.0,
+      "p90": 5.900000000000034
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037742",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.024077089787094937,
+    "receiving_yards": {
+      "actual": 18.0,
+      "mean": 33.005859375,
+      "unadjustedMean": 33.005859375,
+      "baseline": 46.166666666666664,
+      "p10": 0.0,
+      "p90": 76.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 2.65625,
+      "unadjustedMean": 2.65625,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.18359375,
+      "unadjustedMean": 0.18359375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 4.10546875,
+      "unadjustedMean": 4.10546875,
+      "baseline": 4.166666666666667,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037744",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.02118587240928206,
+    "receiving_yards": {
+      "actual": 67.0,
+      "mean": 57.595703125,
+      "unadjustedMean": 57.595703125,
+      "baseline": 63.5,
+      "p10": 15.0,
+      "p90": 104.0
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 5.12109375,
+      "unadjustedMean": 5.12109375,
+      "baseline": 7.5,
+      "p10": 2.0,
+      "p90": 9.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.341796875,
+      "unadjustedMean": 0.341796875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 9.0,
+      "mean": 7.71484375,
+      "unadjustedMean": 7.71484375,
+      "baseline": 9.5,
+      "p10": 3.1000000000000014,
+      "p90": 12.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037809",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.02120431159174246,
+    "receiving_yards": {
+      "actual": 28.0,
+      "mean": 39.634765625,
+      "unadjustedMean": 39.634765625,
+      "baseline": 51.333333333333336,
+      "p10": 4.100000000000001,
+      "p90": 82.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 3.712890625,
+      "unadjustedMean": 3.712890625,
+      "baseline": 4.5,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.24609375,
+      "unadjustedMean": 0.24609375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 5.51171875,
+      "unadjustedMean": 5.51171875,
+      "baseline": 6.166666666666667,
+      "p10": 2.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0038543",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.02063525136179501,
+    "receiving_yards": {
+      "actual": 138.0,
+      "mean": 85.7734375,
+      "unadjustedMean": 85.7734375,
+      "baseline": 121.0,
+      "p10": 28.0,
+      "p90": 150.0
+    },
+    "receptions": {
+      "actual": 7.0,
+      "mean": 6.705078125,
+      "unadjustedMean": 6.705078125,
+      "baseline": 7.833333333333333,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.537109375,
+      "unadjustedMean": 0.537109375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 9.982421875,
+      "unadjustedMean": 9.982421875,
+      "baseline": 11.166666666666666,
+      "p10": 5.100000000000001,
+      "p90": 15.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0039041",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 15.55859375,
+      "unadjustedMean": 15.55859375,
+      "baseline": 11.666666666666666,
+      "p10": 0.0,
+      "p90": 41.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.599609375,
+      "unadjustedMean": 1.599609375,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.072265625,
+      "unadjustedMean": 0.072265625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 2.333984375,
+      "unadjustedMean": 2.333984375,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0039165",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 12.0,
+      "mean": 15.9609375,
+      "unadjustedMean": 15.9609375,
+      "baseline": 12.0,
+      "p10": 0.0,
+      "p90": 41.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 1.869140625,
+      "unadjustedMean": 1.869140625,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.068359375,
+      "unadjustedMean": 0.068359375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 2.556640625,
+      "unadjustedMean": 2.556640625,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0039793",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "TE",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.020872552554461667,
+    "receiving_yards": {
+      "actual": 16.0,
+      "mean": 29.49609375,
+      "unadjustedMean": 29.49609375,
+      "baseline": 21.166666666666668,
+      "p10": 0.0,
+      "p90": 65.80000000000007
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 2.728515625,
+      "unadjustedMean": 2.728515625,
+      "baseline": 2.8333333333333335,
+      "p10": 0.10000000000000142,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.1796875,
+      "unadjustedMean": 0.1796875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 4.08984375,
+      "unadjustedMean": 4.08984375,
+      "baseline": 4.333333333333333,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0040242",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 3.0,
+      "mean": 11.685546875,
+      "unadjustedMean": 11.685546875,
+      "baseline": 10.5,
+      "p10": 0.0,
+      "p90": 33.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 1.38671875,
+      "unadjustedMean": 1.38671875,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.064453125,
+      "unadjustedMean": 0.064453125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 1.876953125,
+      "unadjustedMean": 1.876953125,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0041040",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.7265625,
+        6.03125,
+        6.294921875,
+        6.58203125
+      ],
+      "receptions": [
+        3.830078125,
+        4.0234375,
+        4.220703125,
+        4.4296875
+      ],
+      "receiving_yards": [
+        43.7109375,
+        45.880859375,
+        48.080078125,
+        50.275390625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.03212731832091521,
+    "receiving_yards": {
+      "actual": 32.0,
+      "mean": 43.7109375,
+      "unadjustedMean": 43.7109375,
+      "baseline": 54.0,
+      "p10": 6.100000000000001,
+      "p90": 90.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 3.830078125,
+      "unadjustedMean": 3.830078125,
+      "baseline": 4.166666666666667,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.255859375,
+      "unadjustedMean": 0.255859375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 5.7265625,
+      "unadjustedMean": 5.7265625,
+      "baseline": 5.5,
+      "p10": 2.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0041052",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 6.80078125,
+      "unadjustedMean": 6.80078125,
+      "baseline": 3.1666666666666665,
+      "p10": 0.0,
+      "p90": 22.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.767578125,
+      "unadjustedMean": 0.767578125,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.052734375,
+      "unadjustedMean": 0.052734375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.1328125,
+      "unadjustedMean": 1.1328125,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0041368",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "WR",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 29.0,
+      "mean": 17.921875,
+      "unadjustedMean": 17.921875,
+      "baseline": 22.0,
+      "p10": 0.0,
+      "p90": 50.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 1.646484375,
+      "unadjustedMean": 1.646484375,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.09375,
+      "unadjustedMean": 0.09375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 2.47265625,
+      "unadjustedMean": 2.47265625,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0041512",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 7.0,
+      "mean": 16.3125,
+      "unadjustedMean": 16.3125,
+      "baseline": 15.166666666666666,
+      "p10": 0.0,
+      "p90": 41.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 2.080078125,
+      "unadjustedMean": 2.080078125,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.08984375,
+      "unadjustedMean": 0.08984375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.7421875,
+      "unadjustedMean": 2.7421875,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0036407",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        3.9765625,
+        4.193359375,
+        4.37890625,
+        4.5703125
+      ],
+      "receptions": [
+        2.505859375,
+        2.62890625,
+        2.76953125,
+        2.888671875
+      ],
+      "receiving_yards": [
+        33.259765625,
+        34.935546875,
+        36.58984375,
+        38.263671875
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.03769342310101364,
+    "receiving_yards": {
+      "actual": 70.0,
+      "mean": 33.259765625,
+      "unadjustedMean": 33.259765625,
+      "baseline": 36.666666666666664,
+      "p10": 0.0,
+      "p90": 76.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 2.505859375,
+      "unadjustedMean": 2.505859375,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.21875,
+      "unadjustedMean": 0.21875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 3.9765625,
+      "unadjustedMean": 3.9765625,
+      "baseline": 4.0,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0036630",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 42.0,
+      "mean": 6.0390625,
+      "unadjustedMean": 6.0390625,
+      "baseline": 5.0,
+      "p10": 0.0,
+      "p90": 20.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 0.62109375,
+      "unadjustedMean": 0.62109375,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.048828125,
+      "unadjustedMean": 0.048828125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 0.947265625,
+      "unadjustedMean": 0.947265625,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0038563",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.529296875,
+        5.25390625,
+        4.953125,
+        4.6953125
+      ],
+      "receptions": [
+        3.44140625,
+        3.259765625,
+        3.10546875,
+        2.890625
+      ],
+      "receiving_yards": [
+        43.255859375,
+        41.091796875,
+        38.92578125,
+        36.767578125
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.0347227321982559,
+    "receiving_yards": {
+      "actual": 24.0,
+      "mean": 43.255859375,
+      "unadjustedMean": 43.255859375,
+      "baseline": 52.333333333333336,
+      "p10": 4.100000000000001,
+      "p90": 93.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 3.44140625,
+      "unadjustedMean": 3.44140625,
+      "baseline": 2.8333333333333335,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.228515625,
+      "unadjustedMean": 0.228515625,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 5.529296875,
+      "unadjustedMean": 5.529296875,
+      "baseline": 6.666666666666667,
+      "p10": 2.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0038710",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "TE",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 6.087890625,
+      "unadjustedMean": 6.087890625,
+      "baseline": 2.8333333333333335,
+      "p10": 0.0,
+      "p90": 20.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.6015625,
+      "unadjustedMean": 0.6015625,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.05859375,
+      "unadjustedMean": 0.05859375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 0.912109375,
+      "unadjustedMean": 0.912109375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0039066",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "TE",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.020940690326661477,
+    "receiving_yards": {
+      "actual": 73.0,
+      "mean": 36.5625,
+      "unadjustedMean": 36.5625,
+      "baseline": 39.5,
+      "p10": 1.1000000000000014,
+      "p90": 80.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 3.412109375,
+      "unadjustedMean": 3.412109375,
+      "baseline": 3.5,
+      "p10": 1.0,
+      "p90": 6.900000000000034
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.259765625,
+      "unadjustedMean": 0.259765625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 4.8984375,
+      "unadjustedMean": 4.8984375,
+      "baseline": 4.666666666666667,
+      "p10": 1.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0039920",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 7.228515625,
+      "unadjustedMean": 7.228515625,
+      "baseline": 6.166666666666667,
+      "p10": 0.0,
+      "p90": 24.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.63671875,
+      "unadjustedMean": 0.63671875,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.0546875,
+      "unadjustedMean": 0.0546875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 0.9453125,
+      "unadjustedMean": 0.9453125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040122",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.021364935102026108,
+    "receiving_yards": {
+      "actual": 66.0,
+      "mean": 34.978515625,
+      "unadjustedMean": 34.978515625,
+      "baseline": 48.666666666666664,
+      "p10": 4.0,
+      "p90": 71.80000000000007
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 3.783203125,
+      "unadjustedMean": 3.783203125,
+      "baseline": 4.833333333333333,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.25,
+      "unadjustedMean": 0.25,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 5.26171875,
+      "unadjustedMean": 5.26171875,
+      "baseline": 6.166666666666667,
+      "p10": 2.0,
+      "p90": 9.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040162",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        3.58984375,
+        3.78515625,
+        3.939453125,
+        4.126953125
+      ],
+      "receptions": [
+        2.65234375,
+        2.798828125,
+        2.9140625,
+        3.04296875
+      ],
+      "receiving_yards": [
+        22.994140625,
+        24.14453125,
+        25.296875,
+        26.462890625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.043355040326016364,
+    "receiving_yards": {
+      "actual": 20.0,
+      "mean": 22.994140625,
+      "unadjustedMean": 22.994140625,
+      "baseline": 27.333333333333332,
+      "p10": 0.0,
+      "p90": 54.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 2.65234375,
+      "unadjustedMean": 2.65234375,
+      "baseline": 3.0,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.16015625,
+      "unadjustedMean": 0.16015625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 3.58984375,
+      "unadjustedMean": 3.58984375,
+      "baseline": 4.333333333333333,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040466",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 12.22265625,
+      "unadjustedMean": 12.22265625,
+      "baseline": 13.5,
+      "p10": 0.0,
+      "p90": 35.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.55078125,
+      "unadjustedMean": 1.55078125,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.05078125,
+      "unadjustedMean": 0.05078125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 2.033203125,
+      "unadjustedMean": 2.033203125,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040663",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "TE",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.9921875,
+        6.279296875,
+        6.57421875,
+        6.87890625
+      ],
+      "receptions": [
+        4.173828125,
+        4.375,
+        4.580078125,
+        4.787109375
+      ],
+      "receiving_yards": [
+        45.236328125,
+        47.5,
+        49.75,
+        52.025390625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.07458916487611374,
+    "receiving_yards": {
+      "actual": 52.0,
+      "mean": 45.236328125,
+      "unadjustedMean": 45.236328125,
+      "baseline": 65.16666666666667,
+      "p10": 8.0,
+      "p90": 88.0
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 4.173828125,
+      "unadjustedMean": 4.173828125,
+      "baseline": 4.5,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.267578125,
+      "unadjustedMean": 0.267578125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 5.9921875,
+      "unadjustedMean": 5.9921875,
+      "baseline": 6.5,
+      "p10": 2.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040729",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.007651713552034374,
+    "receiving_yards": {
+      "actual": 3.0,
+      "mean": 23.57421875,
+      "unadjustedMean": 23.57421875,
+      "baseline": 22.0,
+      "p10": 0.0,
+      "p90": 59.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 2.107421875,
+      "unadjustedMean": 2.107421875,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.140625,
+      "unadjustedMean": 0.140625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 3.25,
+      "unadjustedMean": 3.25,
+      "baseline": 3.3333333333333335,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040784",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        2.9921875,
+        3.138671875,
+        3.267578125,
+        3.4296875
+      ],
+      "receptions": [
+        2.310546875,
+        2.439453125,
+        2.51953125,
+        2.625
+      ],
+      "receiving_yards": [
+        18.10546875,
+        19.001953125,
+        19.904296875,
+        20.806640625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.06114168721207998,
+    "receiving_yards": {
+      "actual": 24.0,
+      "mean": 18.10546875,
+      "unadjustedMean": 18.10546875,
+      "baseline": 19.333333333333332,
+      "p10": 0.0,
+      "p90": 44.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 2.310546875,
+      "unadjustedMean": 2.310546875,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.09375,
+      "unadjustedMean": 0.09375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.9921875,
+      "unadjustedMean": 2.9921875,
+      "baseline": 3.3333333333333335,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040894",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 5.69921875,
+      "unadjustedMean": 5.69921875,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 20.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.525390625,
+      "unadjustedMean": 0.525390625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.025390625,
+      "unadjustedMean": 0.025390625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 0.908203125,
+      "unadjustedMean": 0.908203125,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0041547",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "WR",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.994140625,
+        6.275390625,
+        6.607421875,
+        6.890625
+      ],
+      "receptions": [
+        3.8515625,
+        4.02734375,
+        4.244140625,
+        4.46875
+      ],
+      "receiving_yards": [
+        46.1328125,
+        48.431640625,
+        50.744140625,
+        53.037109375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 301,
+      "games": 91,
+      "trainedThroughWeek": 11,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.053745466834632785,
+    "receiving_yards": {
+      "actual": 62.0,
+      "mean": 46.1328125,
+      "unadjustedMean": 46.1328125,
+      "baseline": 52.333333333333336,
+      "p10": 11.0,
+      "p90": 92.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 3.8515625,
+      "unadjustedMean": 3.8515625,
+      "baseline": 3.8333333333333335,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.271484375,
+      "unadjustedMean": 0.271484375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 5.994140625,
+      "unadjustedMean": 5.994140625,
+      "baseline": 5.833333333333333,
+      "p10": 2.0,
+      "p90": 10.0
     },
     "family": "receiving"
   },
@@ -192144,6 +195754,890 @@
     "family": "rushing"
   },
   {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0036875",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "rushing_yards": {
+      "actual": 109.0,
+      "mean": 46.15234375,
+      "unadjustedMean": 46.15234375,
+      "baseline": 40.0,
+      "p10": 8.0,
+      "p90": 88.90000000000003
+    },
+    "carries": {
+      "actual": 18.0,
+      "mean": 10.87109375,
+      "unadjustedMean": 10.87109375,
+      "baseline": 10.666666666666666,
+      "p10": 3.0,
+      "p90": 19.0
+    },
+    "rushing_tds": {
+      "actual": 3.0,
+      "mean": 0.322265625,
+      "unadjustedMean": 0.322265625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0039391",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "rushing_yards": {
+      "actual": 19.0,
+      "mean": 22.8359375,
+      "unadjustedMean": 22.8359375,
+      "baseline": 27.833333333333332,
+      "p10": 0.0,
+      "p90": 52.0
+    },
+    "carries": {
+      "actual": 5.0,
+      "mean": 5.125,
+      "unadjustedMean": 5.125,
+      "baseline": 6.5,
+      "p10": 1.0,
+      "p90": 11.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.173828125,
+      "unadjustedMean": 0.173828125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040556",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "rushing_yards": {
+      "actual": 28.0,
+      "mean": 31.853515625,
+      "unadjustedMean": 31.853515625,
+      "baseline": 40.0,
+      "p10": 1.1000000000000014,
+      "p90": 66.0
+    },
+    "carries": {
+      "actual": 7.0,
+      "mean": 7.40234375,
+      "unadjustedMean": 7.40234375,
+      "baseline": 7.666666666666667,
+      "p10": 1.0,
+      "p90": 15.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.240234375,
+      "unadjustedMean": 0.240234375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0040666",
+    "week": 12,
+    "team": "LAC",
+    "opponent": "NE",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "rushing_yards": {
+      "actual": 100.0,
+      "mean": 61.41015625,
+      "unadjustedMean": 61.41015625,
+      "baseline": 54.166666666666664,
+      "p10": 17.1,
+      "p90": 107.80000000000007
+    },
+    "carries": {
+      "actual": 22.0,
+      "mean": 13.66015625,
+      "unadjustedMean": 13.66015625,
+      "baseline": 13.166666666666666,
+      "p10": 7.0,
+      "p90": 21.0
+    },
+    "rushing_tds": {
+      "actual": 1.0,
+      "mean": 0.47265625,
+      "unadjustedMean": 0.47265625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0026300",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 2.0,
+      "mean": 9.03515625,
+      "unadjustedMean": 9.03515625,
+      "baseline": 10.0,
+      "p10": -1.0,
+      "p90": 26.0
+    },
+    "carries": {
+      "actual": 2.0,
+      "mean": 2.5859375,
+      "unadjustedMean": 2.5859375,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.0859375,
+      "unadjustedMean": 0.0859375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0032268",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": -3.0,
+      "mean": 16.759765625,
+      "unadjustedMean": 16.759765625,
+      "baseline": 16.333333333333332,
+      "p10": 0.0,
+      "p90": 45.0
+    },
+    "carries": {
+      "actual": 3.0,
+      "mean": 3.57421875,
+      "unadjustedMean": 3.57421875,
+      "baseline": 3.3333333333333335,
+      "p10": 0.0,
+      "p90": 8.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.099609375,
+      "unadjustedMean": 0.099609375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0033280",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 55.0,
+      "mean": 57.80078125,
+      "unadjustedMean": 57.80078125,
+      "baseline": 58.333333333333336,
+      "p10": 18.0,
+      "p90": 107.0
+    },
+    "carries": {
+      "actual": 13.0,
+      "mean": 13.291015625,
+      "unadjustedMean": 13.291015625,
+      "baseline": 12.833333333333334,
+      "p10": 6.0,
+      "p90": 21.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.548828125,
+      "unadjustedMean": 0.548828125,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0033699",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 30.0,
+      "mean": 33.30078125,
+      "unadjustedMean": 33.30078125,
+      "baseline": 20.166666666666668,
+      "p10": 1.0,
+      "p90": 75.0
+    },
+    "carries": {
+      "actual": 6.0,
+      "mean": 7.705078125,
+      "unadjustedMean": 7.705078125,
+      "baseline": 6.0,
+      "p10": 1.0,
+      "p90": 16.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.267578125,
+      "unadjustedMean": 0.267578125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0034869",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 26.0,
+      "mean": 10.7734375,
+      "unadjustedMean": 10.7734375,
+      "baseline": 12.0,
+      "p10": -1.0,
+      "p90": 29.0
+    },
+    "carries": {
+      "actual": 2.0,
+      "mean": 2.78515625,
+      "unadjustedMean": 2.78515625,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.1875,
+      "unadjustedMean": 0.1875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0036972",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 18.0,
+      "mean": 6.03125,
+      "unadjustedMean": 6.03125,
+      "baseline": -1.6666666666666667,
+      "p10": -1.0,
+      "p90": 19.0
+    },
+    "carries": {
+      "actual": 6.0,
+      "mean": 2.1171875,
+      "unadjustedMean": 2.1171875,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.04296875,
+      "unadjustedMean": 0.04296875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037157",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 54.0,
+      "mean": 26.330078125,
+      "unadjustedMean": 26.330078125,
+      "baseline": 33.0,
+      "p10": 1.0,
+      "p90": 58.0
+    },
+    "carries": {
+      "actual": 8.0,
+      "mean": 6.3359375,
+      "unadjustedMean": 6.3359375,
+      "baseline": 6.333333333333333,
+      "p10": 1.0,
+      "p90": 13.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.216796875,
+      "unadjustedMean": 0.216796875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037256",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 12.0,
+      "mean": 34.98828125,
+      "unadjustedMean": 34.98828125,
+      "baseline": 29.166666666666668,
+      "p10": 1.0,
+      "p90": 82.80000000000007
+    },
+    "carries": {
+      "actual": 4.0,
+      "mean": 7.634765625,
+      "unadjustedMean": 7.634765625,
+      "baseline": 7.166666666666667,
+      "p10": 1.0,
+      "p90": 16.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.2578125,
+      "unadjustedMean": 0.2578125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0037263",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 83.0,
+      "mean": 49.185546875,
+      "unadjustedMean": 49.185546875,
+      "baseline": 47.833333333333336,
+      "p10": 13.0,
+      "p90": 96.80000000000007
+    },
+    "carries": {
+      "actual": 21.0,
+      "mean": 11.470703125,
+      "unadjustedMean": 11.470703125,
+      "baseline": 11.0,
+      "p10": 4.0,
+      "p90": 20.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.33203125,
+      "unadjustedMean": 0.33203125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0039165",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 58.0,
+      "mean": 53.271484375,
+      "unadjustedMean": 53.271484375,
+      "baseline": 68.33333333333333,
+      "p10": 13.100000000000001,
+      "p90": 101.90000000000003
+    },
+    "carries": {
+      "actual": 15.0,
+      "mean": 12.5,
+      "unadjustedMean": 12.5,
+      "baseline": 14.333333333333334,
+      "p10": 6.0,
+      "p90": 19.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.40234375,
+      "unadjustedMean": 0.40234375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0039910",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 27.0,
+      "mean": 32.54296875,
+      "unadjustedMean": 32.54296875,
+      "baseline": 39.166666666666664,
+      "p10": 3.0,
+      "p90": 70.0
+    },
+    "carries": {
+      "actual": 5.0,
+      "mean": 6.41015625,
+      "unadjustedMean": 6.41015625,
+      "baseline": 6.0,
+      "p10": 2.0,
+      "p90": 11.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.30078125,
+      "unadjustedMean": 0.30078125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0040242",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 14.0,
+      "mean": 54.91015625,
+      "unadjustedMean": 54.91015625,
+      "baseline": 48.833333333333336,
+      "p10": 15.0,
+      "p90": 102.0
+    },
+    "carries": {
+      "actual": 12.0,
+      "mean": 12.583984375,
+      "unadjustedMean": 12.583984375,
+      "baseline": 13.333333333333334,
+      "p10": 5.0,
+      "p90": 21.0
+    },
+    "rushing_tds": {
+      "actual": 2.0,
+      "mean": 0.4609375,
+      "unadjustedMean": 0.4609375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0041052",
+    "week": 12,
+    "team": "SF",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 6.0,
+      "mean": 34.55078125,
+      "unadjustedMean": 34.55078125,
+      "baseline": 40.666666666666664,
+      "p10": 3.0,
+      "p90": 71.0
+    },
+    "carries": {
+      "actual": 3.0,
+      "mean": 8.353515625,
+      "unadjustedMean": 8.353515625,
+      "baseline": 9.0,
+      "p10": 2.0,
+      "p90": 15.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.2578125,
+      "unadjustedMean": 0.2578125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0041512",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "RB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "rushing_yards": {
+      "actual": 27.0,
+      "mean": 33.685546875,
+      "unadjustedMean": 33.685546875,
+      "baseline": 34.666666666666664,
+      "p10": 0.10000000000000142,
+      "p90": 76.90000000000003
+    },
+    "carries": {
+      "actual": 8.0,
+      "mean": 7.861328125,
+      "unadjustedMean": 7.861328125,
+      "baseline": 9.333333333333334,
+      "p10": 1.0,
+      "p90": 15.900000000000034
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.279296875,
+      "unadjustedMean": 0.279296875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0033537",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 26.0,
+      "mean": 25.078125,
+      "unadjustedMean": 25.078125,
+      "baseline": 26.833333333333332,
+      "p10": 2.0,
+      "p90": 53.900000000000034
+    },
+    "carries": {
+      "actual": 4.0,
+      "mean": 5.505859375,
+      "unadjustedMean": 5.505859375,
+      "baseline": 5.833333333333333,
+      "p10": 1.0,
+      "p90": 10.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.236328125,
+      "unadjustedMean": 0.236328125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040122",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 42.0,
+      "mean": 37.978515625,
+      "unadjustedMean": 37.978515625,
+      "baseline": 28.0,
+      "p10": 4.0,
+      "p90": 78.90000000000003
+    },
+    "carries": {
+      "actual": 15.0,
+      "mean": 8.83984375,
+      "unadjustedMean": 8.83984375,
+      "baseline": 7.666666666666667,
+      "p10": 2.0,
+      "p90": 16.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.314453125,
+      "unadjustedMean": 0.314453125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040162",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 11.0,
+      "mean": 24.33203125,
+      "unadjustedMean": 24.33203125,
+      "baseline": 18.5,
+      "p10": 0.0,
+      "p90": 62.0
+    },
+    "carries": {
+      "actual": 3.0,
+      "mean": 5.66015625,
+      "unadjustedMean": 5.66015625,
+      "baseline": 4.833333333333333,
+      "p10": 0.0,
+      "p90": 12.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.216796875,
+      "unadjustedMean": 0.216796875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040466",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 0.0,
+      "mean": 22.236328125,
+      "unadjustedMean": 22.236328125,
+      "baseline": 11.5,
+      "p10": 0.0,
+      "p90": 58.0
+    },
+    "carries": {
+      "actual": 0.0,
+      "mean": 4.890625,
+      "unadjustedMean": 4.890625,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 11.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.16015625,
+      "unadjustedMean": 0.16015625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040668",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 0.0,
+      "mean": 12.818359375,
+      "unadjustedMean": 12.818359375,
+      "baseline": 20.5,
+      "p10": 0.0,
+      "p90": 37.0
+    },
+    "carries": {
+      "actual": 0.0,
+      "mean": 2.96875,
+      "unadjustedMean": 2.96875,
+      "baseline": 3.5,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.083984375,
+      "unadjustedMean": 0.083984375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040784",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 42.0,
+      "mean": 52.017578125,
+      "unadjustedMean": 52.017578125,
+      "baseline": 49.833333333333336,
+      "p10": 12.100000000000001,
+      "p90": 100.0
+    },
+    "carries": {
+      "actual": 12.0,
+      "mean": 12.298828125,
+      "unadjustedMean": 12.298828125,
+      "baseline": 14.0,
+      "p10": 5.0,
+      "p90": 20.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.392578125,
+      "unadjustedMean": 0.392578125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040878",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "RB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 19.0,
+      "mean": 34.892578125,
+      "unadjustedMean": 34.892578125,
+      "baseline": 35.833333333333336,
+      "p10": 2.0,
+      "p90": 76.0
+    },
+    "carries": {
+      "actual": 9.0,
+      "mean": 8.4921875,
+      "unadjustedMean": 8.4921875,
+      "baseline": 10.5,
+      "p10": 2.0,
+      "p90": 17.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.28125,
+      "unadjustedMean": 0.28125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0041562",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 10.0,
+      "mean": 18.724609375,
+      "unadjustedMean": 18.724609375,
+      "baseline": 15.666666666666666,
+      "p10": 0.0,
+      "p90": 49.900000000000034
+    },
+    "carries": {
+      "actual": 8.0,
+      "mean": 3.951171875,
+      "unadjustedMean": 3.951171875,
+      "baseline": 3.6666666666666665,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.158203125,
+      "unadjustedMean": 0.158203125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
     "game_id": "2026_01_NE_SEA",
     "player_id": "00-0034869",
     "week": 1,
@@ -210338,6 +214832,406 @@
       "mean": 0.630859375,
       "unadjustedMean": 0.630859375,
       "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_NE_LAC",
+    "player_id": "00-0038476",
+    "week": 12,
+    "team": "NE",
+    "opponent": "LAC",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:05:00+00:00",
+    "passing_yards": {
+      "actual": 188.0,
+      "mean": 95.173828125,
+      "unadjustedMean": 95.173828125,
+      "baseline": 64.83333333333333,
+      "p10": 0.0,
+      "p90": 228.80000000000007
+    },
+    "attempts": {
+      "actual": 22.0,
+      "mean": 14.861328125,
+      "unadjustedMean": 14.861328125,
+      "baseline": 12.666666666666666,
+      "p10": 0.0,
+      "p90": 35.900000000000034
+    },
+    "completions": {
+      "actual": 17.0,
+      "mean": 9.072265625,
+      "unadjustedMean": 9.072265625,
+      "baseline": 7.833333333333333,
+      "p10": 0.0,
+      "p90": 22.0
+    },
+    "passing_tds": {
+      "actual": 2.0,
+      "mean": 0.4140625,
+      "unadjustedMean": 0.4140625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "passing_interceptions": {
+      "actual": 1.0,
+      "mean": 0.41015625,
+      "unadjustedMean": 0.41015625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0026300",
+    "week": 12,
+    "team": "ARI",
+    "opponent": "WAS",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "passing_yards": {
+      "actual": 66.0,
+      "mean": 184.548828125,
+      "unadjustedMean": 184.548828125,
+      "baseline": 87.83333333333333,
+      "p10": 54.1,
+      "p90": 291.90000000000003
+    },
+    "attempts": {
+      "actual": 16.0,
+      "mean": 27.833984375,
+      "unadjustedMean": 27.833984375,
+      "baseline": 14.166666666666666,
+      "p10": 10.0,
+      "p90": 41.0
+    },
+    "completions": {
+      "actual": 7.0,
+      "mean": 17.412109375,
+      "unadjustedMean": 17.412109375,
+      "baseline": 8.666666666666666,
+      "p10": 6.100000000000001,
+      "p90": 27.0
+    },
+    "passing_tds": {
+      "actual": 1.0,
+      "mean": 0.982421875,
+      "unadjustedMean": 0.982421875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "passing_interceptions": {
+      "actual": 3.0,
+      "mean": 0.708984375,
+      "unadjustedMean": 0.708984375,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0032268",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "passing_yards": {
+      "actual": 0.0,
+      "mean": 75.0703125,
+      "unadjustedMean": 75.0703125,
+      "baseline": 112.66666666666667,
+      "p10": 0.0,
+      "p90": 216.0
+    },
+    "attempts": {
+      "actual": 0.0,
+      "mean": 11.458984375,
+      "unadjustedMean": 11.458984375,
+      "baseline": 14.666666666666666,
+      "p10": 0.0,
+      "p90": 30.900000000000034
+    },
+    "completions": {
+      "actual": 0.0,
+      "mean": 7.107421875,
+      "unadjustedMean": 7.107421875,
+      "baseline": 8.666666666666666,
+      "p10": 0.0,
+      "p90": 20.0
+    },
+    "passing_tds": {
+      "actual": 0.0,
+      "mean": 0.3671875,
+      "unadjustedMean": 0.3671875,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.3046875,
+      "unadjustedMean": 0.3046875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_SEA_SF",
+    "player_id": "00-0034869",
+    "week": 12,
+    "team": "SEA",
+    "opponent": "SF",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "passing_yards": {
+      "actual": 211.0,
+      "mean": 194.212890625,
+      "unadjustedMean": 194.212890625,
+      "baseline": 244.16666666666666,
+      "p10": 14.400000000000006,
+      "p90": 311.90000000000003
+    },
+    "attempts": {
+      "actual": 27.0,
+      "mean": 28.046875,
+      "unadjustedMean": 28.046875,
+      "baseline": 34.833333333333336,
+      "p10": 3.0,
+      "p90": 41.0
+    },
+    "completions": {
+      "actual": 19.0,
+      "mean": 17.93359375,
+      "unadjustedMean": 17.93359375,
+      "baseline": 21.0,
+      "p10": 1.1000000000000014,
+      "p90": 27.0
+    },
+    "passing_tds": {
+      "actual": 2.0,
+      "mean": 1.140625,
+      "unadjustedMean": 1.140625,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 2.900000000000034
+    },
+    "passing_interceptions": {
+      "actual": 2.0,
+      "mean": 0.623046875,
+      "unadjustedMean": 0.623046875,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_WAS_ARI",
+    "player_id": "00-0039910",
+    "week": 12,
+    "team": "WAS",
+    "opponent": "ARI",
+    "position": "QB",
+    "kickoff": "2026-11-29T21:25:00+00:00",
+    "passing_yards": {
+      "actual": 160.0,
+      "mean": 218.1640625,
+      "unadjustedMean": 218.1640625,
+      "baseline": 254.66666666666666,
+      "p10": 122.0,
+      "p90": 318.90000000000003
+    },
+    "attempts": {
+      "actual": 30.0,
+      "mean": 30.2578125,
+      "unadjustedMean": 30.2578125,
+      "baseline": 32.833333333333336,
+      "p10": 19.0,
+      "p90": 40.0
+    },
+    "completions": {
+      "actual": 21.0,
+      "mean": 19.45703125,
+      "unadjustedMean": 19.45703125,
+      "baseline": 22.0,
+      "p10": 12.0,
+      "p90": 27.0
+    },
+    "passing_tds": {
+      "actual": 0.0,
+      "mean": 1.388671875,
+      "unadjustedMean": 1.388671875,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "passing_interceptions": {
+      "actual": 1.0,
+      "mean": 0.642578125,
+      "unadjustedMean": 0.642578125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0033537",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "passing_yards": {
+      "actual": 270.0,
+      "mean": 209.392578125,
+      "unadjustedMean": 209.392578125,
+      "baseline": 255.16666666666666,
+      "p10": 105.30000000000001,
+      "p90": 312.0
+    },
+    "attempts": {
+      "actual": 37.0,
+      "mean": 29.712890625,
+      "unadjustedMean": 29.712890625,
+      "baseline": 34.5,
+      "p10": 18.0,
+      "p90": 42.0
+    },
+    "completions": {
+      "actual": 24.0,
+      "mean": 19.10546875,
+      "unadjustedMean": 19.10546875,
+      "baseline": 22.0,
+      "p10": 10.100000000000001,
+      "p90": 27.0
+    },
+    "passing_tds": {
+      "actual": 1.0,
+      "mean": 1.294921875,
+      "unadjustedMean": 1.294921875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.662109375,
+      "unadjustedMean": 0.662109375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0040668",
+    "week": 12,
+    "team": "CLE",
+    "opponent": "LV",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "passing_yards": {
+      "actual": 0.0,
+      "mean": 80.166015625,
+      "unadjustedMean": 80.166015625,
+      "baseline": 125.5,
+      "p10": 0.0,
+      "p90": 224.0
+    },
+    "attempts": {
+      "actual": 1.0,
+      "mean": 11.9453125,
+      "unadjustedMean": 11.9453125,
+      "baseline": 18.0,
+      "p10": 0.0,
+      "p90": 32.0
+    },
+    "completions": {
+      "actual": 0.0,
+      "mean": 7.419921875,
+      "unadjustedMean": 7.419921875,
+      "baseline": 11.666666666666666,
+      "p10": 0.0,
+      "p90": 21.0
+    },
+    "passing_tds": {
+      "actual": 0.0,
+      "mean": 0.349609375,
+      "unadjustedMean": 0.349609375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.3125,
+      "unadjustedMean": 0.3125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_12_LV_CLE",
+    "player_id": "00-0041562",
+    "week": 12,
+    "team": "LV",
+    "opponent": "CLE",
+    "position": "QB",
+    "kickoff": "2026-11-30T01:20:00+00:00",
+    "passing_yards": {
+      "actual": 174.0,
+      "mean": 164.3125,
+      "unadjustedMean": 164.3125,
+      "baseline": 152.66666666666666,
+      "p10": 4.0,
+      "p90": 281.90000000000003
+    },
+    "attempts": {
+      "actual": 15.0,
+      "mean": 24.763671875,
+      "unadjustedMean": 24.763671875,
+      "baseline": 24.666666666666668,
+      "p10": 1.0,
+      "p90": 41.0
+    },
+    "completions": {
+      "actual": 11.0,
+      "mean": 14.896484375,
+      "unadjustedMean": 14.896484375,
+      "baseline": 13.666666666666666,
+      "p10": 1.0,
+      "p90": 25.0
+    },
+    "passing_tds": {
+      "actual": 1.0,
+      "mean": 0.87109375,
+      "unadjustedMean": 0.87109375,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.658203125,
+      "unadjustedMean": 0.658203125,
+      "baseline": 0.3333333333333333,
       "p10": 0.0,
       "p90": 2.0
     },
