@@ -1,6 +1,6 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-30T05:28:21.489063+00:00
-Current-season tests: 3264; Brier 0.1475 vs baseline 0.1612.
+Generated 2026-11-30T06:52:55.005607+00:00
+Current-season tests: 3281; Brier 0.1474 vs baseline 0.1610.
 
 ## GB at LAR
 2026-11-26T01:00:00+00:00
@@ -70,14 +70,14 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Tetairoa McMillan (CAR WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.24, actual TD 2.
 ### 2. Position matchup & leverage
 - TB: opponent RZ EPA 0.3325250905802321; pass EPA 0.03718394068133608; rush EPA -0.04741940288682625. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CAR: opponent RZ EPA -0.008566604368975009; pass EPA -0.1656931906019047; rush EPA 0.06540163570212905. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- CAR: opponent RZ EPA -0.008566604368975009; pass EPA -0.1656931906019047; rush EPA 0.06540163570212904. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - TB: recent RZ pass rate 0.35294117647058826, RZ pass-over-expected -20.305919528007507 percentage points, neutral seconds/play 37.85507246376812. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CAR: recent RZ pass rate 0.5, RZ pass-over-expected -2.151456135122672 percentage points, neutral seconds/play 30.847457627118644. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 73.2%; fair odds -274; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Bucky Irving — Additional research candidate**: estimated ATTD 65.8%; fair odds -193; opponent allows 1.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 73.2%; fair odds -273; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Bucky Irving — Additional research candidate**: estimated ATTD 65.8%; fair odds -192; opponent allows 1.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Tetairoa McMillan — Additional research candidate**: estimated ATTD 33.5%; fair odds 199; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
