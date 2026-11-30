@@ -1,5 +1,5 @@
 # Week 12 Anytime Touchdown Research
-Generated 2026-11-30T00:18:14.756749+00:00
+Generated 2026-11-30T01:48:12.103291+00:00
 Current-season tests: 3211; Brier 0.1480 vs baseline 0.1614.
 
 ## GB at LAR
@@ -60,21 +60,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## LV at CLE
 2026-11-30T01:20:00+00:00
-### 1. Red zone & opportunity
-- Quinshon Judkins (CLE RB): 13 RZ carries, 0 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.88, actual TD 3.
-- Ashton Jeanty (LV RB): 6 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.11, actual TD 1.
-- KC Concepcion (CLE WR): 3 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.09, actual TD 2.
-### 2. Position matchup & leverage
-- CLE: opponent RZ EPA 0.2219025873467259; pass EPA 0.2153938495163584; rush EPA 0.09292518461978044. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- LV: opponent RZ EPA 0.0188203057050818; pass EPA -0.035164239278723065; rush EPA -0.0004197668834968164. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- CLE: recent RZ pass rate 0.47368421052631576, RZ pass-over-expected -11.760954196388656 percentage points, neutral seconds/play 30.215686274509803. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- LV: recent RZ pass rate 0.42105263157894735, RZ pass-over-expected -12.695109216790451 percentage points, neutral seconds/play 33.059701492537314. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Quinshon Judkins — Core research · highest estimated probability**: estimated ATTD 35.9%; fair odds 179; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Ashton Jeanty — Additional research candidate**: estimated ATTD 32.4%; fair odds 209; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **KC Concepcion — Additional research candidate**: estimated ATTD 26.4%; fair odds 279; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CAR at TB
 2026-12-01T01:15:00+00:00
