@@ -1,5 +1,5 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-01T02:57:34.750694+00:00
+Generated 2026-12-01T04:57:19.975840+00:00
 Current-season tests: 3296; Brier 0.1468 vs baseline 0.1604.
 
 ## KC at LAR
@@ -118,14 +118,14 @@ Current-season tests: 3296; Brier 0.1468 vs baseline 0.1604.
 - Emeka Egbuka (TB WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.36, actual TD 0.
 ### 2. Position matchup & leverage
 - TB: opponent RZ EPA 0.21086124396876182; pass EPA 0.15571806284786208; rush EPA 0.07688043662317448. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- LAC: opponent RZ EPA -0.008566604368975009; pass EPA -0.1656931906019047; rush EPA 0.06540163570212904. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- LAC: opponent RZ EPA -0.04043042385541417; pass EPA -0.18689810506206472; rush EPA 0.06220315012044778. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - TB: recent RZ pass rate 0.35294117647058826, RZ pass-over-expected -20.305919528007507 percentage points, neutral seconds/play 37.85507246376812. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAC: recent RZ pass rate 0.5, RZ pass-over-expected -22.809612980255714 percentage points, neutral seconds/play 33.16494845360825. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Bucky Irving — Core research · highest estimated probability**: estimated ATTD 65.5%; fair odds -189; opponent allows 1.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Omarion Hampton — Additional research candidate**: estimated ATTD 34.7%; fair odds 188; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Omarion Hampton — Additional research candidate**: estimated ATTD 34.5%; fair odds 190; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Emeka Egbuka — Additional research candidate**: estimated ATTD 33.0%; fair odds 203; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## WAS at TEN
@@ -189,7 +189,7 @@ Current-season tests: 3296; Brier 0.1468 vs baseline 0.1604.
 - Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.02, actual TD 0.
 - Tetairoa McMillan (CAR WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.24, actual TD 2.
 ### 2. Position matchup & leverage
-- MIN: opponent RZ EPA 0.3325250905802321; pass EPA 0.03718394068133608; rush EPA -0.04741940288682625. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- MIN: opponent RZ EPA 0.2955212645503483; pass EPA 0.08270132421997851; rush EPA -0.04331907874639657. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CAR: opponent RZ EPA 0.141148433173241; pass EPA -0.03679879024622947; rush EPA 0.0013092349304993426. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -197,7 +197,7 @@ Current-season tests: 3296; Brier 0.1468 vs baseline 0.1604.
 - CAR: recent RZ pass rate 0.5, RZ pass-over-expected -2.151456135122672 percentage points, neutral seconds/play 30.847457627118644. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 73.3%; fair odds -275; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Justin Jefferson — Additional research candidate**: estimated ATTD 36.1%; fair odds 177; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Justin Jefferson — Additional research candidate**: estimated ATTD 35.8%; fair odds 179; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Tetairoa McMillan — Additional research candidate**: estimated ATTD 33.5%; fair odds 199; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## BUF at NE
