@@ -1,5 +1,5 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-03T07:50:44.892260+00:00
+Generated 2026-12-03T09:03:16.535454+00:00
 Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 
 ## KC at LAR
