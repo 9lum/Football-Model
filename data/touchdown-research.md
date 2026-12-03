@@ -1,5 +1,5 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-03T10:41:08.027481+00:00
+Generated 2026-12-03T13:04:36.274316+00:00
 Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 
 ## KC at LAR
@@ -9,7 +9,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Emmett Johnson (KC RB): 11 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.88, actual TD 5.
 - Blake Corum (LAR RB): 13 RZ carries, 1 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.38, actual TD 4.
 ### 2. Position matchup & leverage
-- LAR: opponent RZ EPA -0.41221364437524227; pass EPA -0.10788507152753458; rush EPA -0.01985136655365124. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- LAR: opponent RZ EPA -0.41221364437524227; pass EPA -0.10788507152753457; rush EPA -0.019851366553651252. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - KC: opponent RZ EPA -0.3879392629907406; pass EPA -0.19200040759788212; rush EPA -0.17889684855901772. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -64,7 +64,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Tee Higgins (CIN WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.04, actual TD 3.
 ### 2. Position matchup & leverage
 - CLE: opponent RZ EPA -0.2784511455128051; pass EPA 0.046186189439933696; rush EPA 0.03621701093301312. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CIN: opponent RZ EPA 0.05801654773002474; pass EPA 0.013059413123898932; rush EPA -0.053413989674957654. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- CIN: opponent RZ EPA 0.05801654773002474; pass EPA 0.01305941312389894; rush EPA -0.05341398967495767. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - CLE: recent RZ pass rate 0.5161290322580645, RZ pass-over-expected -11.704331288735071 percentage points, neutral seconds/play 29.69607843137255. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -82,7 +82,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Travis Etienne (NO RB): 9 RZ carries, 1 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.99, actual TD 0.
 ### 2. Position matchup & leverage
 - NO: opponent RZ EPA -0.16014016471678968; pass EPA -0.038176483213007116; rush EPA -0.03988357242398111. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- GB: opponent RZ EPA -0.17282962304210572; pass EPA 0.012916962047462496; rush EPA -0.03418729226561333. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- GB: opponent RZ EPA -0.17282962304210572; pass EPA 0.012916962047462505; rush EPA -0.03418729226561333. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - NO: recent RZ pass rate 0.6097560975609756, RZ pass-over-expected 4.248330108821392 percentage points, neutral seconds/play 30.617021276595743. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -99,8 +99,8 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Cam Skattebo (NYG RB): 9 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.55, actual TD 2.
 - Mike Evans (SF WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.71, actual TD 1.
 ### 2. Position matchup & leverage
-- NYG: opponent RZ EPA -0.10850616974952447; pass EPA -0.010211530264886371; rush EPA -0.04120067736347948. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- SF: opponent RZ EPA 0.08835271176658119; pass EPA -0.02189322319947111; rush EPA -0.02645935318701799. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- NYG: opponent RZ EPA -0.10850616974952447; pass EPA -0.010211530264886373; rush EPA -0.04120067736347948. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- SF: opponent RZ EPA 0.08835271176658119; pass EPA -0.021893223199471106; rush EPA -0.02645935318701799. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - NYG: recent RZ pass rate 0.46875, RZ pass-over-expected -4.773234063759446 percentage points, neutral seconds/play 32.71544715447155. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -117,7 +117,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Omarion Hampton (LAC RB): 15 RZ carries, 0 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.24, actual TD 2.
 - Emeka Egbuka (TB WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.98, actual TD 1.
 ### 2. Position matchup & leverage
-- TB: opponent RZ EPA 0.21086124396876182; pass EPA 0.15571806284786208; rush EPA 0.07688043662317448. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- TB: opponent RZ EPA 0.21086124396876182; pass EPA 0.15571806284786205; rush EPA 0.07688043662317448. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAC: opponent RZ EPA -0.007666026646708825; pass EPA -0.12091971313568294; rush EPA 0.10717667661173907. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -172,7 +172,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Caleb Douglas (MIA WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.81, actual TD 0.
 ### 2. Position matchup & leverage
 - DEN: opponent RZ EPA 0.10769684554344736; pass EPA 0.027767926723204432; rush EPA 0.0038003534805920638. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- MIA: opponent RZ EPA -0.05609352706129588; pass EPA 0.03997311890404153; rush EPA -0.061867714442448. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- MIA: opponent RZ EPA -0.05609352706129588; pass EPA 0.03997311890404153; rush EPA -0.06186771444244799. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - DEN: recent RZ pass rate 0.48717948717948717, RZ pass-over-expected -1.5590566235619623 percentage points, neutral seconds/play 30.933333333333334. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -190,7 +190,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Tetairoa McMillan (CAR WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.97, actual TD 2.
 ### 2. Position matchup & leverage
 - MIN: opponent RZ EPA 0.23214419844463463; pass EPA 0.03720017008697865; rush EPA 0.011316345358620932. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CAR: opponent RZ EPA 0.141148433173241; pass EPA -0.03679879024622947; rush EPA 0.0013092349304993426. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- CAR: opponent RZ EPA 0.141148433173241; pass EPA -0.036798790246229465; rush EPA 0.0013092349304993426. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - MIN: recent RZ pass rate 0.6486486486486487, RZ pass-over-expected 11.927879420486656 percentage points, neutral seconds/play 28.202380952380953. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -207,7 +207,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Rhamondre Stevenson (NE RB): 8 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.86, actual TD 5.
 - DJ Moore (BUF WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.64, actual TD 2.
 ### 2. Position matchup & leverage
-- NE: opponent RZ EPA -0.18064634622857254; pass EPA -0.22890142454869183; rush EPA -0.06757425238522466. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- NE: opponent RZ EPA -0.18064634622857254; pass EPA -0.22890142454869183; rush EPA -0.06757425238522465. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - BUF: opponent RZ EPA -0.1495530453199055; pass EPA 0.16153542939243282; rush EPA -0.06662661488819016. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -225,7 +225,7 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - Nico Collins (HOU WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.79, actual TD 3.
 - Jaylen Warren (PIT RB): 4 RZ carries, 1 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.34, actual TD 1.
 ### 2. Position matchup & leverage
-- PIT: opponent RZ EPA 0.011617397162817055; pass EPA 0.010647132991517073; rush EPA 0.009489574090417384. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- PIT: opponent RZ EPA 0.011617397162817055; pass EPA 0.010647132991517065; rush EPA 0.009489574090417395. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - HOU: opponent RZ EPA -0.19274341375022333; pass EPA -0.06015098039885769; rush EPA -0.11144932441631909. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -243,8 +243,8 @@ Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 - CeeDee Lamb (DAL WR): 0 RZ carries, 8 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 3.09, actual TD 3.
 - George Pickens (DAL WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.65, actual TD 4.
 ### 2. Position matchup & leverage
-- SEA: opponent RZ EPA 0.06158493472542933; pass EPA 0.09772894594056114; rush EPA 0.07873422739176462. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- DAL: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.010436917016538925. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- SEA: opponent RZ EPA 0.06158493472542933; pass EPA 0.09772894594056114; rush EPA 0.07873422739176461. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- DAL: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.01043691701653893. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - SEA: recent RZ pass rate 0.5769230769230769, RZ pass-over-expected -3.998304605484009 percentage points, neutral seconds/play 30.770114942528735. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
