@@ -1,6 +1,6 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-04T12:00:29.878738+00:00
-Current-season tests: 3331; Brier 0.1463 vs baseline 0.1602.
+Generated 2026-12-04T13:22:30.638742+00:00
+Current-season tests: 3332; Brier 0.1463 vs baseline 0.1602.
 
 ## KC at LAR
 2026-12-04T01:15:00+00:00
@@ -40,7 +40,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **D'Andre Swift — Core research · highest estimated probability**: estimated ATTD 56.3%; fair odds -129; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Bhayshul Tuten — Additional research candidate**: estimated ATTD 50.2%; fair odds -101; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Kyle Monangai — Additional research candidate**: estimated ATTD 41.9%; fair odds 139; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Kyle Monangai — Additional research candidate**: estimated ATTD 41.8%; fair odds 139; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CIN at CLE
 2026-12-06T18:00:00+00:00
@@ -75,7 +75,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - GB: recent RZ pass rate 0.45454545454545453, RZ pass-over-expected -8.4097595885396 percentage points, neutral seconds/play 31.60655737704918. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Josh Jacobs — Core research · highest estimated probability**: estimated ATTD 39.4%; fair odds 154; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Matthew Golden — Additional research candidate**: estimated ATTD 35.5%; fair odds 182; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Matthew Golden — Additional research candidate**: estimated ATTD 35.4%; fair odds 182; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Travis Etienne — Additional research candidate**: estimated ATTD 32.5%; fair odds 208; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## SF at NYG
