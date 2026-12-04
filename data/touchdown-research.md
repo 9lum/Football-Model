@@ -1,24 +1,10 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-03T23:41:43.262152+00:00
+Generated 2026-12-04T01:47:35.127887+00:00
 Current-season tests: 3314; Brier 0.1467 vs baseline 0.1607.
 
 ## KC at LAR
 2026-12-04T01:15:00+00:00
-### 1. Red zone & opportunity
-- Kenneth Walker III (KC RB): 4 RZ carries, 1 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.23, actual TD 3.
-- Emmett Johnson (KC RB): 11 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.88, actual TD 5.
-- Blake Corum (LAR RB): 13 RZ carries, 1 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.38, actual TD 4.
-### 2. Position matchup & leverage
-- LAR: opponent RZ EPA -0.41221364437524227; pass EPA -0.10788507152753457; rush EPA -0.019851366553651252. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- KC: opponent RZ EPA -0.3879392629907406; pass EPA -0.19200040759788212; rush EPA -0.17889684855901772. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- LAR: recent RZ pass rate 0.45454545454545453, RZ pass-over-expected 0.09730952283875509 percentage points, neutral seconds/play 31.5472972972973. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- KC: recent RZ pass rate 0.5526315789473685, RZ pass-over-expected 7.445220139465834 percentage points, neutral seconds/play 28.68421052631579. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 65.9%; fair odds -193; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Emmett Johnson — Additional research candidate**: estimated ATTD 56.6%; fair odds -130; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Blake Corum — Additional research candidate**: estimated ATTD 51.7%; fair odds -107; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## DET at ATL
 2026-12-06T18:00:00+00:00
