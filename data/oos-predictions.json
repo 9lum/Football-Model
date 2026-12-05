@@ -52157,7 +52157,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03227364340527364,
+    "routeSignal": -0.03227364340527363,
     "receiving_yards": {
       "actual": 75.0,
       "mean": 70.6171875,
@@ -52499,7 +52499,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.001967394153781156,
+    "routeSignal": 0.001967394153781159,
     "receiving_yards": {
       "actual": 31.0,
       "mean": 37.92578125,
@@ -59624,7 +59624,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.005299453760424372,
+    "routeSignal": -0.005299453760424373,
     "receiving_yards": {
       "actual": 121.0,
       "mean": 63.1171875,
@@ -81037,7 +81037,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.0394387691220551,
+    "routeSignal": 0.039438769122055094,
     "receiving_yards": {
       "actual": 56.0,
       "mean": 63.501953125,
@@ -81284,7 +81284,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.028989679624549517,
+    "routeSignal": 0.028989679624549514,
     "receiving_yards": {
       "actual": 20.0,
       "mean": 35.587890625,
@@ -82253,7 +82253,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.030392507074122263,
+    "routeSignal": -0.030392507074122256,
     "receiving_yards": {
       "actual": 61.0,
       "mean": 33.208984375,
@@ -82310,7 +82310,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0043330467707936695,
+    "routeSignal": 0.004333046770793672,
     "receiving_yards": {
       "actual": 88.0,
       "mean": 58.453125,
@@ -85217,7 +85217,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00242159791148107,
+    "routeSignal": -0.0024215979114810696,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 25.6484375,
@@ -92551,7 +92551,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.008396682887142057,
+    "routeSignal": 0.00839668288714205,
     "receiving_yards": {
       "actual": 74.0,
       "mean": 79.65234375,
@@ -92836,7 +92836,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.006042420678452254,
+    "routeSignal": 0.006042420678452247,
     "receiving_yards": {
       "actual": 57.0,
       "mean": 63.533203125,
@@ -93121,7 +93121,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.023531335661534362,
+    "routeSignal": -0.023531335661534366,
     "receiving_yards": {
       "actual": 70.0,
       "mean": 38.26171875,
@@ -93976,7 +93976,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00901970303575838,
+    "routeSignal": -0.009019703035758378,
     "receiving_yards": {
       "actual": 36.0,
       "mean": 52.994140625,
@@ -94147,7 +94147,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02634767293740438,
+    "routeSignal": -0.026347672937404372,
     "receiving_yards": {
       "actual": 58.0,
       "mean": 61.982421875,
@@ -95344,7 +95344,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.007749339282022038,
+    "routeSignal": 0.0077493392820220395,
     "receiving_yards": {
       "actual": 58.0,
       "mean": 37.86328125,
@@ -95952,7 +95952,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0010640644782628737,
+    "routeSignal": -0.0010640644782628726,
     "receiving_yards": {
       "actual": 33.0,
       "mean": 52.748046875,
@@ -96313,7 +96313,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01601709176409454,
+    "routeSignal": 0.016017091764094542,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 27.462890625,
@@ -98897,7 +98897,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0034615540946565434,
+    "routeSignal": 0.003461554094656545,
     "receiving_yards": {
       "actual": 66.0,
       "mean": 35.69921875,
@@ -99125,7 +99125,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.008323616692490453,
+    "routeSignal": -0.00832361669249045,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 76.099609375,
@@ -105072,7 +105072,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006716572262039084,
+    "routeSignal": -0.006716572262039088,
     "receiving_yards": {
       "actual": 30.0,
       "mean": 43.41796875,
@@ -107086,7 +107086,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.015795338264112804,
+    "routeSignal": 0.0157953382641128,
     "receiving_yards": {
       "actual": 61.0,
       "mean": 61.314453125,
@@ -107846,7 +107846,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.010669637355034869,
+    "routeSignal": 0.01066963735503487,
     "receiving_yards": {
       "actual": 11.0,
       "mean": 26.88671875,
@@ -116605,7 +116605,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0008980863494351546,
+    "routeSignal": 0.000898086349435156,
     "receiving_yards": {
       "actual": 46.0,
       "mean": 22.787109375,
@@ -117194,7 +117194,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010697975529859372,
+    "routeSignal": -0.01069797552985937,
     "receiving_yards": {
       "actual": 102.0,
       "mean": 34.919921875,
@@ -120633,7 +120633,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.07290022794601562,
+    "routeSignal": -0.07290022794601561,
     "receiving_yards": {
       "actual": 24.0,
       "mean": 35.123046875,
@@ -123749,7 +123749,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010208004767579614,
+    "routeSignal": -0.010208004767579612,
     "receiving_yards": {
       "actual": 50.0,
       "mean": 34.283203125,
@@ -124471,7 +124471,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.06365722828602262,
+    "routeSignal": -0.0636572282860226,
     "receiving_yards": {
       "actual": 106.0,
       "mean": 54.44140625,
@@ -124908,7 +124908,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010004428533991323,
+    "routeSignal": -0.010004428533991321,
     "receiving_yards": {
       "actual": 6.0,
       "mean": 29.779296875,
@@ -125782,7 +125782,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.018298639535867994,
+    "routeSignal": 0.018298639535867998,
     "receiving_yards": {
       "actual": 82.0,
       "mean": 53.84375,
@@ -131729,7 +131729,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.019717965862557814,
+    "routeSignal": 0.01971796586255781,
     "receiving_yards": {
       "actual": 35.0,
       "mean": 29.17578125,
@@ -131881,7 +131881,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.12333195848265721,
+    "routeSignal": 0.12333195848265718,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 27.908203125,
@@ -131957,7 +131957,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.0575182303484288,
+    "routeSignal": 0.057518230348428796,
     "receiving_yards": {
       "actual": 5.0,
       "mean": 29.986328125,
@@ -134009,7 +134009,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004420779789278337,
+    "routeSignal": -0.00442077978927834,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 43.7265625,
@@ -134313,7 +134313,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.049648427581641875,
+    "routeSignal": 0.04964842758164188,
     "receiving_yards": {
       "actual": 14.0,
       "mean": 28.95703125,
@@ -137277,7 +137277,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.04595241139903236,
+    "routeSignal": -0.04595241139903237,
     "receiving_yards": {
       "actual": 54.0,
       "mean": 63.84765625,
@@ -137828,7 +137828,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.03378936148469914,
+    "routeSignal": -0.033789361484699146,
     "receiving_yards": {
       "actual": 62.0,
       "mean": 43.421875,
@@ -141647,7 +141647,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01727462675661971,
+    "routeSignal": 0.017274626756619713,
     "receiving_yards": {
       "actual": 37.0,
       "mean": 24.181640625,
@@ -151945,7 +151945,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.009518854569324801,
+    "routeSignal": 0.0095188545693248,
     "receiving_yards": {
       "actual": 24.0,
       "mean": 21.416015625,
@@ -161065,7 +161065,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011217536477629375,
+    "routeSignal": -0.011217536477629377,
     "receiving_yards": {
       "actual": 14.0,
       "mean": 29.48046875,
@@ -162148,7 +162148,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.003982038423710654,
+    "routeSignal": -0.003982038423710651,
     "receiving_yards": {
       "actual": 29.0,
       "mean": 21.376953125,
@@ -162376,7 +162376,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.018495996920094963,
+    "routeSignal": -0.018495996920094956,
     "receiving_yards": {
       "actual": 1.0,
       "mean": 29.048828125,
