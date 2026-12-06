@@ -1,6 +1,6 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-06T21:21:43.605620+00:00
-Current-season tests: 3332; Brier 0.1463 vs baseline 0.1602.
+Generated 2026-12-06T23:15:01.657081+00:00
+Current-season tests: 3463; Brier 0.1470 vs baseline 0.1607.
 
 ## KC at LAR
 2026-12-04T01:15:00+00:00
@@ -44,39 +44,11 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## CAR at MIN
 2026-12-06T21:25:00+00:00
-### 1. Red zone & opportunity
-- Chuba Hubbard (CAR RB): 26 RZ carries, 2 RZ targets, 13 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 6.30, actual TD 7.
-- Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.02, actual TD 0.
-- Tetairoa McMillan (CAR WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.97, actual TD 2.
-### 2. Position matchup & leverage
-- MIN: opponent RZ EPA 0.23214419844463463; pass EPA 0.03720017008697865; rush EPA 0.011316345358620932. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CAR: opponent RZ EPA 0.141148433173241; pass EPA -0.036798790246229465; rush EPA 0.0013092349304993426. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- MIN: recent RZ pass rate 0.6486486486486487, RZ pass-over-expected 11.927879420486656 percentage points, neutral seconds/play 28.202380952380953. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- CAR: recent RZ pass rate 0.47368421052631576, RZ pass-over-expected -3.859467205724546 percentage points, neutral seconds/play 32.603305785123965. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 77.7%; fair odds -348; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Justin Jefferson — Additional research candidate**: estimated ATTD 35.8%; fair odds 179; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Tetairoa McMillan — Additional research candidate**: estimated ATTD 29.8%; fair odds 235; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## BUF at NE
 2026-12-06T21:25:00+00:00
-### 1. Red zone & opportunity
-- James Cook (BUF RB): 20 RZ carries, 1 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.68, actual TD 4.
-- Rhamondre Stevenson (NE RB): 8 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.86, actual TD 5.
-- DJ Moore (BUF WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.64, actual TD 2.
-### 2. Position matchup & leverage
-- NE: opponent RZ EPA -0.18064634622857254; pass EPA -0.22890142454869183; rush EPA -0.06757425238522465. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- BUF: opponent RZ EPA -0.1495530453199055; pass EPA 0.16153542939243282; rush EPA -0.06662661488819016. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- NE: recent RZ pass rate 0.6428571428571429, RZ pass-over-expected 2.130443078500253 percentage points, neutral seconds/play 33.0735294117647. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- BUF: recent RZ pass rate 0.391304347826087, RZ pass-over-expected -7.853581813042578 percentage points, neutral seconds/play 33.04054054054054. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **James Cook — Core research · highest estimated probability**: estimated ATTD 62.3%; fair odds -166; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Rhamondre Stevenson — Additional research candidate**: estimated ATTD 46.7%; fair odds 114; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **DJ Moore — Additional research candidate**: estimated ATTD 28.8%; fair odds 247; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## HOU at PIT
 2026-12-07T01:20:00+00:00
@@ -92,9 +64,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - PIT: recent RZ pass rate 0.6764705882352942, RZ pass-over-expected 2.34684506149003 percentage points, neutral seconds/play 33.857142857142854. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - HOU: recent RZ pass rate 0.4827586206896552, RZ pass-over-expected -14.031589442285998 percentage points, neutral seconds/play 30.851063829787233. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Woody Marks — Core research · highest estimated probability**: estimated ATTD 36.7%; fair odds 172; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Nico Collins — Additional research candidate**: estimated ATTD 32.9%; fair odds 204; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jaylen Warren — Additional research candidate**: estimated ATTD 32.6%; fair odds 207; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Woody Marks — Core research · highest estimated probability**: estimated ATTD 36.7%; fair odds 173; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Nico Collins — Additional research candidate**: estimated ATTD 33.1%; fair odds 203; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jaylen Warren — Additional research candidate**: estimated ATTD 32.5%; fair odds 208; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## DAL at SEA
 2026-12-08T01:15:00+00:00
@@ -110,9 +82,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - SEA: recent RZ pass rate 0.5769230769230769, RZ pass-over-expected -3.998304605484009 percentage points, neutral seconds/play 30.770114942528735. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - DAL: recent RZ pass rate 0.6122448979591837, RZ pass-over-expected 5.76529583853224 percentage points, neutral seconds/play 30.00990099009901. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 71.1%; fair odds -246; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **CeeDee Lamb — Additional research candidate**: estimated ATTD 61.1%; fair odds -157; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **George Pickens — Additional research candidate**: estimated ATTD 55.1%; fair odds -123; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 71.0%; fair odds -245; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **CeeDee Lamb — Additional research candidate**: estimated ATTD 61.3%; fair odds -158; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **George Pickens — Additional research candidate**: estimated ATTD 55.2%; fair odds -123; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
