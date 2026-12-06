@@ -1,5 +1,5 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-06T20:43:15.252830+00:00
+Generated 2026-12-06T21:21:43.605620+00:00
 Current-season tests: 3332; Brier 0.1463 vs baseline 0.1602.
 
 ## KC at LAR
@@ -36,39 +36,11 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## PHI at ARI
 2026-12-06T21:05:00+00:00
-### 1. Red zone & opportunity
-- DeVonta Smith (PHI WR): 0 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.61, actual TD 2.
-- Saquon Barkley (PHI RB): 5 RZ carries, 0 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.83, actual TD 3.
-- Trey McBride (ARI TE): 1 RZ carries, 3 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.29, actual TD 1.
-### 2. Position matchup & leverage
-- ARI: opponent RZ EPA 0.3411004933820574; pass EPA 0.10480273277791187; rush EPA 0.05073113436578822. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- PHI: opponent RZ EPA 0.10473713941841342; pass EPA 0.24766367677138268; rush EPA 0.02751124079124935. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- ARI: recent RZ pass rate 0.6818181818181818, RZ pass-over-expected 3.2772293145006355 percentage points, neutral seconds/play 34.14666666666667. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- PHI: recent RZ pass rate 0.4, RZ pass-over-expected -24.5267353951931 percentage points, neutral seconds/play 31.581632653061224. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **DeVonta Smith — Core research · highest estimated probability**: estimated ATTD 46.4%; fair odds 115; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Saquon Barkley — Additional research candidate**: estimated ATTD 29.5%; fair odds 240; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Trey McBride — Additional research candidate**: estimated ATTD 26.3%; fair odds 280; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## MIA at DEN
 2026-12-06T21:05:00+00:00
-### 1. Red zone & opportunity
-- Jonah Coleman (DEN RB): 14 RZ carries, 1 RZ targets, 7 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 4.01, actual TD 5.
-- Ollie Gordon II (MIA RB): 5 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.71, actual TD 0.
-- Caleb Douglas (MIA WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.81, actual TD 0.
-### 2. Position matchup & leverage
-- DEN: opponent RZ EPA 0.10769684554344736; pass EPA 0.027767926723204432; rush EPA 0.0038003534805920638. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- MIA: opponent RZ EPA -0.05609352706129588; pass EPA 0.03997311890404153; rush EPA -0.06186771444244799. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- DEN: recent RZ pass rate 0.48717948717948717, RZ pass-over-expected -1.5590566235619623 percentage points, neutral seconds/play 30.933333333333334. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- MIA: recent RZ pass rate 0.6956521739130435, RZ pass-over-expected -4.000586271286011 percentage points, neutral seconds/play 29.764705882352942. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Jonah Coleman — Core research · highest estimated probability**: estimated ATTD 66.6%; fair odds -199; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Ollie Gordon II — Additional research candidate**: estimated ATTD 33.2%; fair odds 201; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Caleb Douglas — Additional research candidate**: estimated ATTD 29.7%; fair odds 236; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CAR at MIN
 2026-12-06T21:25:00+00:00
