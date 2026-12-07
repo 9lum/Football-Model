@@ -1,6 +1,6 @@
 # Week 13 Anytime Touchdown Research
-Generated 2026-12-07T04:21:27.221963+00:00
-Current-season tests: 3544; Brier 0.1476 vs baseline 0.1615.
+Generated 2026-12-07T06:57:43.775819+00:00
+Current-season tests: 3563; Brier 0.1474 vs baseline 0.1613.
 
 ## KC at LAR
 2026-12-04T01:15:00+00:00
@@ -61,15 +61,15 @@ Archived pregame projections retained during play; these are not live scoring pr
 - CeeDee Lamb (DAL WR): 0 RZ carries, 8 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 3.09, actual TD 3.
 - George Pickens (DAL WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.65, actual TD 4.
 ### 2. Position matchup & leverage
-- SEA: opponent RZ EPA 0.06158493472542933; pass EPA 0.09772894594056114; rush EPA 0.07873422739176462. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- DAL: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.010436917016538925. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- SEA: opponent RZ EPA 0.06158493472542933; pass EPA 0.09772894594056114; rush EPA 0.07873422739176461. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- DAL: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.01043691701653893. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - SEA: recent RZ pass rate 0.5769230769230769, RZ pass-over-expected -3.998304605484009 percentage points, neutral seconds/play 30.770114942528735. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - DAL: recent RZ pass rate 0.6122448979591837, RZ pass-over-expected 5.76529583853224 percentage points, neutral seconds/play 30.00990099009901. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 71.0%; fair odds -244; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **CeeDee Lamb — Additional research candidate**: estimated ATTD 61.3%; fair odds -158; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 71.0%; fair odds -245; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **CeeDee Lamb — Additional research candidate**: estimated ATTD 61.2%; fair odds -158; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **George Pickens — Additional research candidate**: estimated ATTD 55.2%; fair odds -123; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
