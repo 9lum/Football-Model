@@ -1,5 +1,5 @@
 # Week 14 Anytime Touchdown Research
-Generated 2026-12-08T03:01:05.623050+00:00
+Generated 2026-12-08T04:59:14.814425+00:00
 Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 
 ## MIN at NE
@@ -208,7 +208,7 @@ Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 - Malik Nabers (NYG WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.21, actual TD 1.
 ### 2. Position matchup & leverage
 - SEA: opponent RZ EPA 0.01772470917444452; pass EPA 0.02733828212843921; rush EPA -0.008994863999070707. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- NYG: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.010436917016538925. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- NYG: opponent RZ EPA 0.026640654971546843; pass EPA -0.06607344253823416; rush EPA -0.005881196536562987. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - SEA: recent RZ pass rate 0.5769230769230769, RZ pass-over-expected -3.998304605484009 percentage points, neutral seconds/play 30.770114942528735. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -216,7 +216,7 @@ Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 ### 4. Value selections · research only unless all gates pass
 - **Jaxon Smith-Njigba — Core research · highest estimated probability**: estimated ATTD 37.1%; fair odds 170; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Zach Charbonnet — Additional research candidate**: estimated ATTD 29.9%; fair odds 235; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Malik Nabers — Additional research candidate**: estimated ATTD 28.6%; fair odds 250; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Malik Nabers — Additional research candidate**: estimated ATTD 28.4%; fair odds 253; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## LAR at SF
 2026-12-13T21:25:00+00:00
