@@ -1,5 +1,5 @@
 # Week 14 Anytime Touchdown Research
-Generated 2026-12-08T02:18:49.839981+00:00
+Generated 2026-12-08T03:01:05.623050+00:00
 Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 
 ## MIN at NE
@@ -203,9 +203,9 @@ Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 ## NYG at SEA
 2026-12-13T21:25:00+00:00
 ### 1. Red zone & opportunity
-- Cam Skattebo (NYG RB): 9 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.55, actual TD 2.
 - Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.06, actual TD 3.
 - Zach Charbonnet (SEA RB): 3 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.93, actual TD 0.
+- Malik Nabers (NYG WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.21, actual TD 1.
 ### 2. Position matchup & leverage
 - SEA: opponent RZ EPA 0.01772470917444452; pass EPA 0.02733828212843921; rush EPA -0.008994863999070707. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NYG: opponent RZ EPA 0.07146996159442677; pass EPA -0.07955661070989714; rush EPA -0.010436917016538925. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -214,9 +214,9 @@ Current-season tests: 3576; Brier 0.1470 vs baseline 0.1608.
 - SEA: recent RZ pass rate 0.5769230769230769, RZ pass-over-expected -3.998304605484009 percentage points, neutral seconds/play 30.770114942528735. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NYG: recent RZ pass rate 0.47368421052631576, RZ pass-over-expected -2.3319029102199957 percentage points, neutral seconds/play 31.926829268292682. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Cam Skattebo — Core research · highest estimated probability**: estimated ATTD 44.2%; fair odds 126; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 37.1%; fair odds 170; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jaxon Smith-Njigba — Core research · highest estimated probability**: estimated ATTD 37.1%; fair odds 170; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Zach Charbonnet — Additional research candidate**: estimated ATTD 29.9%; fair odds 235; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Malik Nabers — Additional research candidate**: estimated ATTD 28.6%; fair odds 250; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## LAR at SF
 2026-12-13T21:25:00+00:00
