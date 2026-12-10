@@ -565,7 +565,7 @@
       "coverage80": 0.888851121685928,
       "meanWidth80": 5.823691366417404,
       "fixedThresholdBrier": 0.12347374344909377,
-      "fixedThresholdLogLoss": 0.3847785253459416,
+      "fixedThresholdLogLoss": 0.38477852534594154,
       "probability70Cohort": {
         "n": 8835,
         "meanEstimated": 0.8931011690011319,
@@ -12847,7 +12847,7 @@
           "coverage80": 0.888851121685928,
           "meanWidth80": 5.823691366417404,
           "fixedThresholdBrier": 0.12347374344909377,
-          "fixedThresholdLogLoss": 0.3847785253459416,
+          "fixedThresholdLogLoss": 0.38477852534594154,
           "probability70Cohort": {
             "n": 8835,
             "meanEstimated": 0.8931011690011319,
@@ -38807,7 +38807,7 @@
               "coverage80": 0.8333333333333334,
               "meanWidth80": 24.370000000000008,
               "fixedThresholdBrier": 0.15762831370035807,
-              "fixedThresholdLogLoss": 0.4817475988395476,
+              "fixedThresholdLogLoss": 0.48174759883954754,
               "probability70Cohort": {
                 "n": 68,
                 "meanEstimated": 0.8104319852941176,
@@ -39282,7 +39282,7 @@
               "coverage80": 0.7096774193548387,
               "meanWidth80": 201.9258064516129,
               "fixedThresholdBrier": 0.15982790916196762,
-              "fixedThresholdLogLoss": 0.4778404547404412,
+              "fixedThresholdLogLoss": 0.4778404547404411,
               "probability70Cohort": {
                 "n": 80,
                 "meanEstimated": 0.8417236328125,
