@@ -1,5 +1,5 @@
 # Week 14 Anytime Touchdown Research
-Generated 2026-12-11T16:14:30.283992+00:00
+Generated 2026-12-12T04:15:30.213021+00:00
 Current-season tests: 3614; Brier 0.1464 vs baseline 0.1600.
 
 ## MIN at NE
@@ -46,8 +46,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 2026-12-13T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Bijan Robinson (ATL RB): 13 RZ carries, 3 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.91, actual TD 3.
-- Quinshon Judkins (CLE RB): 8 RZ carries, 1 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.81, actual TD 1.
 - Drake London (ATL WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.31, actual TD 1.
+- KC Concepcion (CLE WR): 2 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.94, actual TD 3.
 ### 2. Position matchup & leverage
 - CLE: opponent RZ EPA 0.17746629109507847; pass EPA 0.15377599809170606; rush EPA -0.00870970445091225. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - ATL: opponent RZ EPA 0.0672385883044871; pass EPA -0.03474334957250001; rush EPA -0.028129675805901262. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -57,8 +57,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - ATL: recent RZ pass rate 0.5909090909090909, RZ pass-over-expected -5.741785195740786 percentage points, neutral seconds/play 33.702127659574465. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Bijan Robinson — Core research · highest estimated probability**: estimated ATTD 60.1%; fair odds -150; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Quinshon Judkins — Additional research candidate**: estimated ATTD 31.1%; fair odds 221; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Drake London — Additional research candidate**: estimated ATTD 28.9%; fair odds 246; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **KC Concepcion — Additional research candidate**: estimated ATTD 26.4%; fair odds 279; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## TEN at DET
 2026-12-13T18:00:00+00:00
