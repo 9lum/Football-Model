@@ -1,5 +1,5 @@
 # Week 14 Anytime Touchdown Research
-Generated 2026-12-13T04:42:16.659923+00:00
+Generated 2026-12-13T05:12:18.755648+00:00
 Current-season tests: 3614; Brier 0.1464 vs baseline 0.1600.
 
 ## MIN at NE
@@ -245,7 +245,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 1. Red zone & opportunity
 - Bhayshul Tuten (JAX RB): 12 RZ carries, 1 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.29, actual TD 1.
 - Jakobi Meyers (JAX WR): 0 RZ carries, 10 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.76, actual TD 0.
-- Parker Washington (JAX WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.57, actual TD 1.
+- Jaylen Warren (PIT RB): 2 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.75, actual TD 0.
 ### 2. Position matchup & leverage
 - JAX: opponent RZ EPA -0.24439923518337411; pass EPA 0.009081085621812679; rush EPA -0.12981213947524234. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - PIT: opponent RZ EPA -0.2539556723198424; pass EPA -0.11664932018106841; rush EPA -0.05561140374348248. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -256,7 +256,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Bhayshul Tuten — Core research · highest estimated probability**: estimated ATTD 47.1%; fair odds 112; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Jakobi Meyers — Additional research candidate**: estimated ATTD 40.7%; fair odds 146; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Parker Washington — Additional research candidate**: estimated ATTD 37.9%; fair odds 164; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jaylen Warren — Additional research candidate**: estimated ATTD 30.6%; fair odds 226; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
