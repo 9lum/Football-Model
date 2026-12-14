@@ -1,5 +1,5 @@
 # Week 14 Anytime Touchdown Research
-Generated 2026-12-14T14:11:28.967523+00:00
+Generated 2026-12-14T14:31:51.123301+00:00
 Current-season tests: 3865; Brier 0.1477 vs baseline 0.1615.
 
 ## MIN at NE
