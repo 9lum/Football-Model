@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-15T14:10:49.748854+00:00
+Generated 2026-12-15T14:45:59.829612+00:00
 Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -43,7 +43,7 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 ### 1. Red zone & opportunity
 - James Cook (BUF RB): 17 RZ carries, 2 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.39, actual TD 5.
 - Kyle Monangai (CHI RB): 9 RZ carries, 0 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.51, actual TD 3.
-- Khalil Shakir (BUF WR): 2 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.64, actual TD 2.
+- D'Andre Swift (CHI RB): 3 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.19, actual TD 2.
 ### 2. Position matchup & leverage
 - BUF: opponent RZ EPA 0.01073447957089897; pass EPA -0.15296324988579874; rush EPA 0.02730720290231863. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CHI: opponent RZ EPA -0.26755987642863827; pass EPA -0.10899350075910398; rush EPA 0.03956046563992285. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -54,7 +54,7 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 ### 4. Value selections · research only unless all gates pass
 - **James Cook — Core research · highest estimated probability**: estimated ATTD 58.5%; fair odds -141; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Kyle Monangai — Additional research candidate**: estimated ATTD 36.7%; fair odds 173; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Khalil Shakir — Additional research candidate**: estimated ATTD 33.2%; fair odds 202; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **D'Andre Swift — Additional research candidate**: estimated ATTD 35.0%; fair odds 186; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CIN at CAR
 2026-12-20T18:00:00+00:00
@@ -114,8 +114,8 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 2026-12-20T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Cam Skattebo (NYG RB): 3 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.83, actual TD 0.
+- Quinshon Judkins (CLE RB): 4 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.88, actual TD 1.
 - Malik Nabers (NYG WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.43, actual TD 1.
-- KC Concepcion (CLE WR): 1 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.01, actual TD 2.
 ### 2. Position matchup & leverage
 - NYG: opponent RZ EPA 0.1739197102039554; pass EPA -0.017275521391000262; rush EPA -0.02293995536139527. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CLE: opponent RZ EPA 0.04752177805358107; pass EPA 0.09257185993330705; rush EPA -0.01167094738611997. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -125,8 +125,8 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 - CLE: recent RZ pass rate 0.4642857142857143, RZ pass-over-expected -3.620194617126669 percentage points, neutral seconds/play 31.79047619047619. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Cam Skattebo — Core research · highest estimated probability**: estimated ATTD 37.6%; fair odds 166; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Quinshon Judkins — Additional research candidate**: estimated ATTD 31.1%; fair odds 222; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Malik Nabers — Additional research candidate**: estimated ATTD 30.1%; fair odds 232; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **KC Concepcion — Additional research candidate**: estimated ATTD 27.9%; fair odds 258; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## BAL at PIT
 2026-12-20T18:00:00+00:00
@@ -257,9 +257,9 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 ## DET at MIN
 2026-12-21T01:20:00+00:00
 ### 1. Red zone & opportunity
+- Jahmyr Gibbs (DET RB): 16 RZ carries, 1 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.70, actual TD 6.
 - Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.99, actual TD 1.
 - Amon-Ra St. Brown (DET WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.13, actual TD 2.
-- Jameson Williams (DET WR): 2 RZ carries, 2 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.65, actual TD 3.
 ### 2. Position matchup & leverage
 - MIN: opponent RZ EPA 0.20001083411797943; pass EPA -0.029934072692859182; rush EPA -0.0047512569925441655. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - DET: opponent RZ EPA 0.14502069943024182; pass EPA -0.04216631085489294; rush EPA -0.046181562050268604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -268,9 +268,9 @@ Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 - MIN: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 14.774445558173788 percentage points, neutral seconds/play 32.73831775700935. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - DET: recent RZ pass rate 0.3829787234042553, RZ pass-over-expected -5.508117433241073 percentage points, neutral seconds/play 31.4. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Justin Jefferson — Core research · highest estimated probability**: estimated ATTD 48.7%; fair odds 105; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 80.0%; fair odds -401; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Justin Jefferson — Additional research candidate**: estimated ATTD 48.7%; fair odds 105; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Amon-Ra St. Brown — Additional research candidate**: estimated ATTD 39.2%; fair odds 155; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jameson Williams — Additional research candidate**: estimated ATTD 31.7%; fair odds 216; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## NE at KC
 2026-12-22T01:15:00+00:00
