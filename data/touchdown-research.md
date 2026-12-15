@@ -1,6 +1,6 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-15T11:31:14.474167+00:00
-Current-season tests: 3886; Brier 0.1473 vs baseline 0.1613.
+Generated 2026-12-15T14:10:49.748854+00:00
+Current-season tests: 3888; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
 2026-12-18T01:15:00+00:00
@@ -179,7 +179,7 @@ Current-season tests: 3886; Brier 0.1473 vs baseline 0.1613.
 - IND: recent RZ pass rate 0.3939393939393939, RZ pass-over-expected -14.625452910408828 percentage points, neutral seconds/play 34.679245283018865. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 59.6%; fair odds -147; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jonathan Taylor — Additional research candidate**: estimated ATTD 59.1%; fair odds -145; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jonathan Taylor — Additional research candidate**: estimated ATTD 59.2%; fair odds -145; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Carnell Tate — Additional research candidate**: estimated ATTD 34.4%; fair odds 191; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## ATL at WAS
