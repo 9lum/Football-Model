@@ -46668,7 +46668,7 @@
               "coverage80": 1.0,
               "meanWidth80": 1.9333333333333333,
               "fixedThresholdBrier": 0.17308349609375,
-              "fixedThresholdLogLoss": 0.5193868860604316,
+              "fixedThresholdLogLoss": 0.5193868860604317,
               "probability70Cohort": {
                 "n": 31,
                 "meanEstimated": 0.8438760080645161,
@@ -47387,7 +47387,7 @@
             "coverage80": 1.0,
             "meanWidth80": 1.9333333333333333,
             "fixedThresholdBrier": 0.17308349609375,
-            "fixedThresholdLogLoss": 0.5193868860604316,
+            "fixedThresholdLogLoss": 0.5193868860604317,
             "probability70Cohort": {
               "n": 31,
               "meanEstimated": 0.8438760080645161,
