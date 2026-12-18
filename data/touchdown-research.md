@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-18T17:46:42.198082+00:00
+Generated 2026-12-18T21:22:34.495932+00:00
 Current-season tests: 3907; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -100,8 +100,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 2026-12-20T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Cam Skattebo (NYG RB): 3 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.83, actual TD 0.
-- Quinshon Judkins (CLE RB): 4 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.88, actual TD 1.
 - Malik Nabers (NYG WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.43, actual TD 1.
+- KC Concepcion (CLE WR): 1 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.01, actual TD 2.
 ### 2. Position matchup & leverage
 - NYG: opponent RZ EPA 0.1739197102039554; pass EPA -0.017275521391000255; rush EPA -0.02293995536139527. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CLE: opponent RZ EPA 0.04752177805358107; pass EPA 0.09257185993330705; rush EPA -0.01167094738611997. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -111,8 +111,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - CLE: recent RZ pass rate 0.4642857142857143, RZ pass-over-expected -3.620194617126669 percentage points, neutral seconds/play 31.79047619047619. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Cam Skattebo — Core research · highest estimated probability**: estimated ATTD 37.6%; fair odds 166; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Quinshon Judkins — Additional research candidate**: estimated ATTD 31.0%; fair odds 222; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Malik Nabers — Additional research candidate**: estimated ATTD 30.1%; fair odds 233; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **KC Concepcion — Additional research candidate**: estimated ATTD 27.9%; fair odds 258; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## BAL at PIT
 2026-12-20T18:00:00+00:00
