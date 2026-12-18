@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-18T13:52:50.922886+00:00
+Generated 2026-12-18T17:46:42.198082+00:00
 Current-season tests: 3907; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -135,9 +135,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 ## NO at TB
 2026-12-20T18:00:00+00:00
 ### 1. Red zone & opportunity
-- Bucky Irving (TB RB): 21 RZ carries, 3 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.10, actual TD 4.
 - Chris Olave (NO WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.30, actual TD 1.
 - Travis Etienne (NO RB): 13 RZ carries, 1 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.59, actual TD 1.
+- Ted Hurst III (TB WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.96, actual TD 4.
 ### 2. Position matchup & leverage
 - TB: opponent RZ EPA -0.009024370041912639; pass EPA 0.12381353709086668; rush EPA -0.019135462008008988. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NO: opponent RZ EPA 0.0050285097812369246; pass EPA -0.028352254325244894; rush EPA 0.05230996418188585. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -146,9 +146,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - TB: recent RZ pass rate 0.5510204081632653, RZ pass-over-expected -9.496358595788479 percentage points, neutral seconds/play 35.1978021978022. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NO: recent RZ pass rate 0.5777777777777777, RZ pass-over-expected 1.893908293409781 percentage points, neutral seconds/play 32.56962025316456. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Bucky Irving — Core research · highest estimated probability**: estimated ATTD 59.1%; fair odds -144; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Chris Olave — Additional research candidate**: estimated ATTD 37.4%; fair odds 167; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Chris Olave — Core research · highest estimated probability**: estimated ATTD 37.4%; fair odds 167; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Travis Etienne — Additional research candidate**: estimated ATTD 35.4%; fair odds 182; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Ted Hurst III — Additional research candidate**: estimated ATTD 29.5%; fair odds 239; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## IND at TEN
 2026-12-20T18:00:00+00:00
