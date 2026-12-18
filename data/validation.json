@@ -3,19 +3,19 @@
   "evaluation": "Reconstructed historical features; final-corrected public outcomes. Not a point-in-time odds backtest.",
   "aggregate": {
     "receiving_yards": {
-      "n": 3176,
-      "mae": 18.851194751653022,
-      "rmse": 26.23467255288308,
-      "rollingBaselineMae": 19.483821368597816,
-      "crps": 12.870329883296783,
-      "coverage80": 0.8589420654911839,
-      "meanWidth80": 56.928967254408086,
-      "fixedThresholdBrier": 0.12332177642610871,
-      "fixedThresholdLogLoss": 0.38485775773198105,
+      "n": 3190,
+      "mae": 18.879022580329153,
+      "rmse": 26.25743791486147,
+      "rollingBaselineMae": 19.504791013584118,
+      "crps": 12.890362622969576,
+      "coverage80": 0.8589341692789969,
+      "meanWidth80": 56.94987460815048,
+      "fixedThresholdBrier": 0.1236234790479128,
+      "fixedThresholdLogLoss": 0.38554205152005044,
       "probability70Cohort": {
-        "n": 9636,
-        "meanEstimated": 0.8940780341946866,
-        "observedWinRate": 0.8938356164383562,
+        "n": 9676,
+        "meanEstimated": 0.8940290409260024,
+        "observedWinRate": 0.8933443571723853,
         "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
       },
       "reliability": [
@@ -29,58 +29,58 @@
         {
           "line": 19.5,
           "bin": 0.1,
-          "n": 468,
-          "predicted": 0.15465995592948717,
-          "observed": 0.14957264957264957
+          "n": 469,
+          "predicted": 0.15474247068230276,
+          "observed": 0.14925373134328357
         },
         {
           "line": 19.5,
           "bin": 0.2,
-          "n": 507,
-          "predicted": 0.24906773915187377,
-          "observed": 0.23076923076923078
+          "n": 510,
+          "predicted": 0.24893535539215686,
+          "observed": 0.23333333333333334
         },
         {
           "line": 19.5,
           "bin": 0.3,
-          "n": 501,
-          "predicted": 0.35103620883233533,
-          "observed": 0.3652694610778443
+          "n": 503,
+          "predicted": 0.3509917060139165,
+          "observed": 0.3658051689860835
         },
         {
           "line": 19.5,
           "bin": 0.4,
-          "n": 339,
-          "predicted": 0.4446153668879056,
-          "observed": 0.4778761061946903
+          "n": 340,
+          "predicted": 0.4445657169117647,
+          "observed": 0.47941176470588237
         },
         {
           "line": 19.5,
           "bin": 0.5,
-          "n": 292,
-          "predicted": 0.5539584225171232,
-          "observed": 0.541095890410959
+          "n": 293,
+          "predicted": 0.5540942299488054,
+          "observed": 0.5426621160409556
         },
         {
           "line": 19.5,
           "bin": 0.6,
-          "n": 326,
-          "predicted": 0.6536438362730062,
-          "observed": 0.6687116564417178
+          "n": 327,
+          "predicted": 0.653663751911315,
+          "observed": 0.6697247706422018
         },
         {
           "line": 19.5,
           "bin": 0.7,
-          "n": 277,
-          "predicted": 0.7468693592057761,
-          "observed": 0.7617328519855595
+          "n": 279,
+          "predicted": 0.7469548051075269,
+          "observed": 0.7598566308243727
         },
         {
           "line": 19.5,
           "bin": 0.8,
-          "n": 300,
-          "predicted": 0.8521549479166667,
-          "observed": 0.8533333333333334
+          "n": 303,
+          "predicted": 0.851962149339934,
+          "observed": 0.8547854785478548
         },
         {
           "line": 19.5,
@@ -92,16 +92,16 @@
         {
           "line": 39.5,
           "bin": 0.0,
-          "n": 897,
-          "predicted": 0.057988433667781496,
-          "observed": 0.04905239687848383
+          "n": 900,
+          "predicted": 0.058046875,
+          "observed": 0.04888888888888889
         },
         {
           "line": 39.5,
           "bin": 0.1,
-          "n": 800,
-          "predicted": 0.14543212890625,
-          "observed": 0.15375
+          "n": 804,
+          "predicted": 0.1454227884017413,
+          "observed": 0.15547263681592038
         },
         {
           "line": 39.5,
@@ -113,30 +113,30 @@
         {
           "line": 39.5,
           "bin": 0.3,
-          "n": 346,
-          "predicted": 0.349581150650289,
-          "observed": 0.37572254335260113
+          "n": 347,
+          "predicted": 0.34945740273775217,
+          "observed": 0.37752161383285304
         },
         {
           "line": 39.5,
           "bin": 0.4,
-          "n": 268,
-          "predicted": 0.44242653917910446,
-          "observed": 0.44402985074626866
+          "n": 270,
+          "predicted": 0.44223090277777777,
+          "observed": 0.44814814814814813
         },
         {
           "line": 39.5,
           "bin": 0.5,
-          "n": 160,
-          "predicted": 0.5473388671875,
-          "observed": 0.56875
+          "n": 162,
+          "predicted": 0.5476104359567902,
+          "observed": 0.5617283950617284
         },
         {
           "line": 39.5,
           "bin": 0.6,
-          "n": 193,
-          "predicted": 0.6475064766839378,
-          "observed": 0.694300518134715
+          "n": 195,
+          "predicted": 0.6473557692307692,
+          "observed": 0.6923076923076923
         },
         {
           "line": 39.5,
@@ -155,37 +155,37 @@
         {
           "line": 59.5,
           "bin": 0.0,
-          "n": 1827,
-          "predicted": 0.038938492063492064,
-          "observed": 0.04707170224411604
+          "n": 1834,
+          "predicted": 0.03893257565430752,
+          "observed": 0.04689203925845147
         },
         {
           "line": 59.5,
           "bin": 0.1,
-          "n": 524,
-          "predicted": 0.146872018129771,
-          "observed": 0.14122137404580154
+          "n": 525,
+          "predicted": 0.14687872023809523,
+          "observed": 0.14095238095238094
         },
         {
           "line": 59.5,
           "bin": 0.2,
-          "n": 330,
-          "predicted": 0.23883167613636364,
-          "observed": 0.2636363636363636
+          "n": 332,
+          "predicted": 0.23878129706325302,
+          "observed": 0.2680722891566265
         },
         {
           "line": 59.5,
           "bin": 0.3,
-          "n": 196,
-          "predicted": 0.35190130739795916,
-          "observed": 0.3163265306122449
+          "n": 199,
+          "predicted": 0.3520630496231156,
+          "observed": 0.3165829145728643
         },
         {
           "line": 59.5,
           "bin": 0.4,
-          "n": 181,
-          "predicted": 0.44294932665745856,
-          "observed": 0.4972375690607735
+          "n": 182,
+          "predicted": 0.4427262190934066,
+          "observed": 0.4945054945054945
         },
         {
           "line": 59.5,
@@ -211,23 +211,23 @@
         {
           "line": 79.5,
           "bin": 0.0,
-          "n": 2426,
-          "predicted": 0.027225403184253916,
-          "observed": 0.030502885408079144
+          "n": 2435,
+          "predicted": 0.027223434291581108,
+          "observed": 0.030390143737166326
         },
         {
           "line": 79.5,
           "bin": 0.1,
-          "n": 365,
-          "predicted": 0.1389126712328767,
-          "observed": 0.13150684931506848
+          "n": 368,
+          "predicted": 0.13902216372282608,
+          "observed": 0.1331521739130435
         },
         {
           "line": 79.5,
           "bin": 0.2,
-          "n": 227,
-          "predicted": 0.24955258810572686,
-          "observed": 0.2643171806167401
+          "n": 229,
+          "predicted": 0.24947973526200873,
+          "observed": 0.2663755458515284
         },
         {
           "line": 79.5,
@@ -253,19 +253,19 @@
       ]
     },
     "receptions": {
-      "n": 3176,
-      "mae": 1.4190830643891688,
-      "rmse": 1.8679592622240042,
-      "rollingBaselineMae": 1.450666456759026,
-      "crps": 0.9628518366393274,
-      "coverage80": 0.9115239294710328,
-      "meanWidth80": 4.45214105793451,
-      "fixedThresholdBrier": 0.10962515273682717,
-      "fixedThresholdLogLoss": 0.3445261682340443,
+      "n": 3190,
+      "mae": 1.4198551381269593,
+      "rmse": 1.8682838390204868,
+      "rollingBaselineMae": 1.4521368861024035,
+      "crps": 0.9636197667136835,
+      "coverage80": 0.9109717868338558,
+      "meanWidth80": 4.452915360501568,
+      "fixedThresholdBrier": 0.10976030445397834,
+      "fixedThresholdLogLoss": 0.34487372048399273,
       "probability70Cohort": {
-        "n": 9821,
-        "meanEstimated": 0.9077841010334996,
-        "observedWinRate": 0.9120252520109968,
+        "n": 9862,
+        "meanEstimated": 0.9077711877027986,
+        "observedWinRate": 0.9118839991888055,
         "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
       },
       "reliability": [
@@ -293,23 +293,23 @@
         {
           "line": 1.5,
           "bin": 0.3,
-          "n": 428,
-          "predicted": 0.34826774240654207,
-          "observed": 0.3294392523364486
+          "n": 431,
+          "predicted": 0.34817738544083526,
+          "observed": 0.3271461716937355
         },
         {
           "line": 1.5,
           "bin": 0.4,
-          "n": 363,
-          "predicted": 0.4490788567493113,
-          "observed": 0.42424242424242425
+          "n": 366,
+          "predicted": 0.4489199112021858,
+          "observed": 0.4262295081967213
         },
         {
           "line": 1.5,
           "bin": 0.5,
-          "n": 320,
-          "predicted": 0.551318359375,
-          "observed": 0.54375
+          "n": 321,
+          "predicted": 0.5514322916666666,
+          "observed": 0.5451713395638629
         },
         {
           "line": 1.5,
@@ -321,72 +321,72 @@
         {
           "line": 1.5,
           "bin": 0.7,
-          "n": 381,
-          "predicted": 0.7517275672572179,
-          "observed": 0.7585301837270341
+          "n": 383,
+          "predicted": 0.7516777496736292,
+          "observed": 0.7597911227154047
         },
         {
           "line": 1.5,
           "bin": 0.8,
-          "n": 471,
-          "predicted": 0.8501650411358811,
-          "observed": 0.8641188959660298
+          "n": 475,
+          "predicted": 0.8502837171052632,
+          "observed": 0.8652631578947368
         },
         {
           "line": 1.5,
           "bin": 0.9,
-          "n": 319,
-          "predicted": 0.9347815438871473,
-          "observed": 0.9341692789968652
+          "n": 320,
+          "predicted": 0.93472900390625,
+          "observed": 0.934375
         },
         {
           "line": 3.5,
           "bin": 0.0,
-          "n": 905,
-          "predicted": 0.05417386049723757,
-          "observed": 0.051933701657458566
+          "n": 908,
+          "predicted": 0.05424654116189427,
+          "observed": 0.051762114537444934
         },
         {
           "line": 3.5,
           "bin": 0.1,
-          "n": 596,
-          "predicted": 0.1444099989513423,
-          "observed": 0.13087248322147652
+          "n": 599,
+          "predicted": 0.14428344115191988,
+          "observed": 0.1335559265442404
         },
         {
           "line": 3.5,
           "bin": 0.2,
-          "n": 513,
-          "predicted": 0.24807352582846004,
-          "observed": 0.2378167641325536
+          "n": 514,
+          "predicted": 0.24798227748054474,
+          "observed": 0.23929961089494164
         },
         {
           "line": 3.5,
           "bin": 0.3,
-          "n": 313,
-          "predicted": 0.34738792931309903,
-          "observed": 0.38977635782747605
+          "n": 315,
+          "predicted": 0.3472408234126984,
+          "observed": 0.39365079365079364
         },
         {
           "line": 3.5,
           "bin": 0.4,
-          "n": 260,
-          "predicted": 0.4519005408653846,
-          "observed": 0.4307692307692308
+          "n": 261,
+          "predicted": 0.4520324473180077,
+          "observed": 0.4329501915708812
         },
         {
           "line": 3.5,
           "bin": 0.5,
-          "n": 244,
-          "predicted": 0.547027087602459,
-          "observed": 0.5450819672131147
+          "n": 246,
+          "predicted": 0.5472005208333334,
+          "observed": 0.5447154471544715
         },
         {
           "line": 3.5,
           "bin": 0.6,
-          "n": 193,
-          "predicted": 0.6469195272020726,
-          "observed": 0.6373056994818653
+          "n": 195,
+          "predicted": 0.6466646634615385,
+          "observed": 0.6358974358974359
         },
         {
           "line": 3.5,
@@ -412,30 +412,30 @@
         {
           "line": 5.5,
           "bin": 0.0,
-          "n": 2060,
-          "predicted": 0.03238205400485437,
-          "observed": 0.025728155339805825
+          "n": 2068,
+          "predicted": 0.03237956358800774,
+          "observed": 0.02611218568665377
         },
         {
           "line": 5.5,
           "bin": 0.1,
-          "n": 471,
-          "predicted": 0.14513667728237792,
-          "observed": 0.14225053078556263
+          "n": 472,
+          "predicted": 0.14508160090042374,
+          "observed": 0.1419491525423729
         },
         {
           "line": 5.5,
           "bin": 0.2,
-          "n": 328,
-          "predicted": 0.24680830792682926,
-          "observed": 0.25914634146341464
+          "n": 332,
+          "predicted": 0.24694088855421686,
+          "observed": 0.25903614457831325
         },
         {
           "line": 5.5,
           "bin": 0.3,
-          "n": 187,
-          "predicted": 0.34242354612299464,
-          "observed": 0.3689839572192513
+          "n": 188,
+          "predicted": 0.34234749002659576,
+          "observed": 0.3670212765957447
         },
         {
           "line": 5.5,
@@ -461,16 +461,16 @@
         {
           "line": 7.5,
           "bin": 0.0,
-          "n": 2824,
-          "predicted": 0.019419899743271955,
-          "observed": 0.019121813031161474
+          "n": 2837,
+          "predicted": 0.01948099334684526,
+          "observed": 0.01903419104688051
         },
         {
           "line": 7.5,
           "bin": 0.1,
-          "n": 251,
-          "predicted": 0.13481231324701196,
-          "observed": 0.12350597609561753
+          "n": 252,
+          "predicted": 0.13487413194444445,
+          "observed": 0.12301587301587301
         },
         {
           "line": 7.5,
@@ -496,49 +496,49 @@
       ]
     },
     "receiving_tds": {
-      "n": 3176,
-      "mae": 0.2717998514247481,
-      "rmse": 0.42108753419905015,
-      "rollingBaselineMae": 0.2799013434089001,
-      "crps": 0.1440895702736804,
-      "coverage80": 0.9499370277078085,
-      "meanWidth80": 0.5777078085642321,
-      "fixedThresholdBrier": 0.07157163656028152,
-      "fixedThresholdLogLoss": 0.2500822329938224,
+      "n": 3190,
+      "mae": 0.27193316516457683,
+      "rmse": 0.4209822050424651,
+      "rollingBaselineMae": 0.279717868338558,
+      "crps": 0.14415399079038804,
+      "coverage80": 0.9498432601880877,
+      "meanWidth80": 0.5779937304075239,
+      "fixedThresholdBrier": 0.07160591197238073,
+      "fixedThresholdLogLoss": 0.2501299292158012,
       "probability70Cohort": {
-        "n": 6068,
-        "meanEstimated": 0.9286774627142387,
-        "observedWinRate": 0.9251812788398154,
+        "n": 6093,
+        "meanEstimated": 0.9286719903988183,
+        "observedWinRate": 0.9251600196947316,
         "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
       },
       "reliability": [
         {
           "line": 0.5,
           "bin": 0.0,
-          "n": 1371,
-          "predicted": 0.06470385439460248,
-          "observed": 0.07585703865791393
+          "n": 1376,
+          "predicted": 0.06471997638081395,
+          "observed": 0.07630813953488372
         },
         {
           "line": 0.5,
           "bin": 0.1,
-          "n": 885,
-          "predicted": 0.14538974223163842,
-          "observed": 0.16045197740112993
+          "n": 889,
+          "predicted": 0.14540125843644544,
+          "observed": 0.1597300337457818
         },
         {
           "line": 0.5,
           "bin": 0.2,
-          "n": 636,
-          "predicted": 0.24367384040880502,
-          "observed": 0.2248427672955975
+          "n": 638,
+          "predicted": 0.24375489811912227,
+          "observed": 0.22570532915360503
         },
         {
           "line": 0.5,
           "bin": 0.3,
-          "n": 217,
-          "predicted": 0.3331923243087558,
-          "observed": 0.3870967741935484
+          "n": 220,
+          "predicted": 0.3331853693181818,
+          "observed": 0.38636363636363635
         },
         {
           "line": 0.5,
@@ -557,9 +557,9 @@
         {
           "line": 1.5,
           "bin": 0.0,
-          "n": 3143,
-          "predicted": 0.01805164751034044,
-          "observed": 0.019726376073814826
+          "n": 3157,
+          "predicted": 0.01807924354608806,
+          "observed": 0.019638897687678177
         },
         {
           "line": 1.5,
@@ -571,19 +571,19 @@
       ]
     },
     "targets": {
-      "n": 3176,
-      "mae": 1.8518140201904911,
-      "rmse": 2.4333781618337715,
-      "rollingBaselineMae": 1.9047386649874054,
-      "crps": 1.2755806187838692,
-      "coverage80": 0.8904282115869018,
-      "meanWidth80": 5.811397984886651,
-      "fixedThresholdBrier": 0.1236279875565536,
-      "fixedThresholdLogLoss": 0.38445056552743007,
+      "n": 3190,
+      "mae": 1.8520327194357367,
+      "rmse": 2.433042825154264,
+      "rollingBaselineMae": 1.9053657262277952,
+      "crps": 1.276151966824427,
+      "coverage80": 0.890282131661442,
+      "meanWidth80": 5.813448275862069,
+      "fixedThresholdBrier": 0.12383890391143512,
+      "fixedThresholdLogLoss": 0.3849797689489556,
       "probability70Cohort": {
-        "n": 9529,
-        "meanEstimated": 0.8938651091405184,
-        "observedWinRate": 0.8956868506663869,
+        "n": 9572,
+        "meanEstimated": 0.8937558765148349,
+        "observedWinRate": 0.8954241537818638,
         "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
       },
       "reliability": [
@@ -604,30 +604,30 @@
         {
           "line": 2.5,
           "bin": 0.2,
-          "n": 391,
-          "predicted": 0.25171335517902815,
-          "observed": 0.2506393861892583
+          "n": 394,
+          "predicted": 0.2518985961294416,
+          "observed": 0.2512690355329949
         },
         {
           "line": 2.5,
           "bin": 0.3,
-          "n": 354,
-          "predicted": 0.3475238347457627,
-          "observed": 0.3361581920903955
+          "n": 356,
+          "predicted": 0.34753006495786515,
+          "observed": 0.3398876404494382
         },
         {
           "line": 2.5,
           "bin": 0.4,
-          "n": 314,
-          "predicted": 0.45225417993630573,
-          "observed": 0.4840764331210191
+          "n": 315,
+          "predicted": 0.4521639384920635,
+          "observed": 0.48253968253968255
         },
         {
           "line": 2.5,
           "bin": 0.5,
-          "n": 345,
-          "predicted": 0.5514266304347826,
-          "observed": 0.5391304347826087
+          "n": 346,
+          "predicted": 0.5514304100433526,
+          "observed": 0.5404624277456648
         },
         {
           "line": 2.5,
@@ -639,44 +639,44 @@
         {
           "line": 2.5,
           "bin": 0.7,
-          "n": 292,
-          "predicted": 0.752394584760274,
-          "observed": 0.7773972602739726
+          "n": 294,
+          "predicted": 0.7522587159863946,
+          "observed": 0.7789115646258503
         },
         {
           "line": 2.5,
           "bin": 0.8,
-          "n": 419,
-          "predicted": 0.8517676014319809,
-          "observed": 0.847255369928401
+          "n": 422,
+          "predicted": 0.851965158471564,
+          "observed": 0.8483412322274881
         },
         {
           "line": 2.5,
           "bin": 0.9,
-          "n": 423,
-          "predicted": 0.9463560135933806,
-          "observed": 0.9550827423167849
+          "n": 425,
+          "predicted": 0.9462867647058824,
+          "observed": 0.9552941176470588
         },
         {
           "line": 4.5,
           "bin": 0.0,
-          "n": 770,
-          "predicted": 0.06038961038961039,
-          "observed": 0.05194805194805195
+          "n": 773,
+          "predicted": 0.06048370795601552,
+          "observed": 0.0517464424320828
         },
         {
           "line": 4.5,
           "bin": 0.1,
-          "n": 589,
-          "predicted": 0.14715089134125636,
-          "observed": 0.15449915110356535
+          "n": 592,
+          "predicted": 0.14711782094594594,
+          "observed": 0.1570945945945946
         },
         {
           "line": 4.5,
           "bin": 0.2,
-          "n": 424,
-          "predicted": 0.24567917158018868,
-          "observed": 0.25943396226415094
+          "n": 425,
+          "predicted": 0.24564797794117646,
+          "observed": 0.2611764705882353
         },
         {
           "line": 4.5,
@@ -688,30 +688,30 @@
         {
           "line": 4.5,
           "bin": 0.4,
-          "n": 230,
-          "predicted": 0.4503226902173913,
-          "observed": 0.5304347826086957
+          "n": 232,
+          "predicted": 0.45012796336206895,
+          "observed": 0.5344827586206896
         },
         {
           "line": 4.5,
           "bin": 0.5,
-          "n": 256,
-          "predicted": 0.5512161254882812,
-          "observed": 0.5390625
+          "n": 257,
+          "predicted": 0.5513132295719845,
+          "observed": 0.5408560311284046
         },
         {
           "line": 4.5,
           "bin": 0.6,
-          "n": 223,
-          "predicted": 0.6461427970852018,
-          "observed": 0.6278026905829597
+          "n": 224,
+          "predicted": 0.6462315150669643,
+          "observed": 0.625
         },
         {
           "line": 4.5,
           "bin": 0.7,
-          "n": 189,
-          "predicted": 0.7503513558201058,
-          "observed": 0.7566137566137566
+          "n": 192,
+          "predicted": 0.7503255208333334,
+          "observed": 0.7552083333333334
         },
         {
           "line": 4.5,
@@ -730,44 +730,44 @@
         {
           "line": 6.5,
           "bin": 0.0,
-          "n": 1711,
-          "predicted": 0.038035140268848626,
-          "observed": 0.04266510812390415
+          "n": 1718,
+          "predicted": 0.03804842112922002,
+          "observed": 0.042491268917345754
         },
         {
           "line": 6.5,
           "bin": 0.1,
-          "n": 442,
-          "predicted": 0.14360771351809956,
-          "observed": 0.11990950226244344
+          "n": 443,
+          "predicted": 0.1437112020316027,
+          "observed": 0.11963882618510158
         },
         {
           "line": 6.5,
           "bin": 0.2,
-          "n": 292,
-          "predicted": 0.24760541523972604,
-          "observed": 0.25
+          "n": 293,
+          "predicted": 0.24746693686006827,
+          "observed": 0.2525597269624573
         },
         {
           "line": 6.5,
           "bin": 0.3,
-          "n": 250,
-          "predicted": 0.34728125,
-          "observed": 0.364
+          "n": 251,
+          "predicted": 0.34731386952191234,
+          "observed": 0.3665338645418327
         },
         {
           "line": 6.5,
           "bin": 0.4,
-          "n": 184,
-          "predicted": 0.4503014605978261,
-          "observed": 0.45108695652173914
+          "n": 187,
+          "predicted": 0.4506078709893048,
+          "observed": 0.44919786096256686
         },
         {
           "line": 6.5,
           "bin": 0.5,
-          "n": 147,
-          "predicted": 0.5442442602040817,
-          "observed": 0.5918367346938775
+          "n": 148,
+          "predicted": 0.5439849028716216,
+          "observed": 0.5878378378378378
         },
         {
           "line": 6.5,
@@ -793,23 +793,23 @@
         {
           "line": 8.5,
           "bin": 0.0,
-          "n": 2290,
-          "predicted": 0.02279015420305677,
-          "observed": 0.021397379912663755
+          "n": 2299,
+          "predicted": 0.022782493747281425,
+          "observed": 0.02174858634188778
         },
         {
           "line": 8.5,
           "bin": 0.1,
-          "n": 399,
-          "predicted": 0.14616130169172933,
-          "observed": 0.13784461152882205
+          "n": 400,
+          "predicted": 0.14623046875,
+          "observed": 0.1375
         },
         {
           "line": 8.5,
           "bin": 0.2,
-          "n": 241,
-          "predicted": 0.24962720435684646,
-          "observed": 0.25311203319502074
+          "n": 245,
+          "predicted": 0.24979272959183674,
+          "observed": 0.24897959183673468
         },
         {
           "line": 8.5,
@@ -12336,6 +12336,572 @@
           ]
         }
       }
+    },
+    {
+      "week": 15,
+      "trainRows": 22980,
+      "testRows": 14,
+      "metrics": {
+        "receiving_yards": {
+          "n": 14,
+          "mae": 25.191964285714285,
+          "rmse": 30.992704974632915,
+          "rollingBaselineMae": 24.261904761904763,
+          "crps": 17.434932708740234,
+          "coverage80": 0.8571428571428571,
+          "meanWidth80": 61.69285714285714,
+          "fixedThresholdBrier": 0.19206687382289342,
+          "fixedThresholdLogLoss": 0.5407789851563551,
+          "probability70Cohort": {
+            "n": 40,
+            "meanEstimated": 0.8822265625,
+            "observedWinRate": 0.775,
+            "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+          },
+          "reliability": [
+            {
+              "line": 19.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.193359375,
+              "observed": 0.0
+            },
+            {
+              "line": 19.5,
+              "bin": 0.2,
+              "n": 3,
+              "predicted": 0.2265625,
+              "observed": 0.6666666666666666
+            },
+            {
+              "line": 19.5,
+              "bin": 0.3,
+              "n": 2,
+              "predicted": 0.33984375,
+              "observed": 0.5
+            },
+            {
+              "line": 19.5,
+              "bin": 0.4,
+              "n": 1,
+              "predicted": 0.427734375,
+              "observed": 1.0
+            },
+            {
+              "line": 19.5,
+              "bin": 0.5,
+              "n": 1,
+              "predicted": 0.59375,
+              "observed": 1.0
+            },
+            {
+              "line": 19.5,
+              "bin": 0.6,
+              "n": 1,
+              "predicted": 0.66015625,
+              "observed": 1.0
+            },
+            {
+              "line": 19.5,
+              "bin": 0.7,
+              "n": 2,
+              "predicted": 0.7587890625,
+              "observed": 0.5
+            },
+            {
+              "line": 19.5,
+              "bin": 0.8,
+              "n": 3,
+              "predicted": 0.8326822916666666,
+              "observed": 1.0
+            },
+            {
+              "line": 39.5,
+              "bin": 0.0,
+              "n": 3,
+              "predicted": 0.07552083333333333,
+              "observed": 0.0
+            },
+            {
+              "line": 39.5,
+              "bin": 0.1,
+              "n": 4,
+              "predicted": 0.1435546875,
+              "observed": 0.5
+            },
+            {
+              "line": 39.5,
+              "bin": 0.3,
+              "n": 1,
+              "predicted": 0.306640625,
+              "observed": 1.0
+            },
+            {
+              "line": 39.5,
+              "bin": 0.4,
+              "n": 2,
+              "predicted": 0.416015625,
+              "observed": 1.0
+            },
+            {
+              "line": 39.5,
+              "bin": 0.5,
+              "n": 2,
+              "predicted": 0.5693359375,
+              "observed": 0.0
+            },
+            {
+              "line": 39.5,
+              "bin": 0.6,
+              "n": 2,
+              "predicted": 0.6328125,
+              "observed": 0.5
+            },
+            {
+              "line": 59.5,
+              "bin": 0.0,
+              "n": 7,
+              "predicted": 0.037388392857142856,
+              "observed": 0.0
+            },
+            {
+              "line": 59.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.150390625,
+              "observed": 0.0
+            },
+            {
+              "line": 59.5,
+              "bin": 0.2,
+              "n": 2,
+              "predicted": 0.23046875,
+              "observed": 1.0
+            },
+            {
+              "line": 59.5,
+              "bin": 0.3,
+              "n": 3,
+              "predicted": 0.3626302083333333,
+              "observed": 0.3333333333333333
+            },
+            {
+              "line": 59.5,
+              "bin": 0.4,
+              "n": 1,
+              "predicted": 0.40234375,
+              "observed": 0.0
+            },
+            {
+              "line": 79.5,
+              "bin": 0.0,
+              "n": 9,
+              "predicted": 0.026692708333333332,
+              "observed": 0.0
+            },
+            {
+              "line": 79.5,
+              "bin": 0.1,
+              "n": 3,
+              "predicted": 0.15234375,
+              "observed": 0.3333333333333333
+            },
+            {
+              "line": 79.5,
+              "bin": 0.2,
+              "n": 2,
+              "predicted": 0.2412109375,
+              "observed": 0.5
+            }
+          ]
+        },
+        "receptions": {
+          "n": 14,
+          "mae": 1.5950055803571428,
+          "rmse": 1.9405137631531364,
+          "rollingBaselineMae": 1.785714285714286,
+          "crps": 1.1378301892961775,
+          "coverage80": 0.7857142857142857,
+          "meanWidth80": 4.628571428571433,
+          "fixedThresholdBrier": 0.14042043685913086,
+          "fixedThresholdLogLoss": 0.4237184309008635,
+          "probability70Cohort": {
+            "n": 41,
+            "meanEstimated": 0.9046779725609756,
+            "observedWinRate": 0.8780487804878049,
+            "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+          },
+          "reliability": [
+            {
+              "line": 1.5,
+              "bin": 0.3,
+              "n": 3,
+              "predicted": 0.3352864583333333,
+              "observed": 0.0
+            },
+            {
+              "line": 1.5,
+              "bin": 0.4,
+              "n": 3,
+              "predicted": 0.4296875,
+              "observed": 0.6666666666666666
+            },
+            {
+              "line": 1.5,
+              "bin": 0.5,
+              "n": 1,
+              "predicted": 0.587890625,
+              "observed": 1.0
+            },
+            {
+              "line": 1.5,
+              "bin": 0.7,
+              "n": 2,
+              "predicted": 0.7421875,
+              "observed": 1.0
+            },
+            {
+              "line": 1.5,
+              "bin": 0.8,
+              "n": 4,
+              "predicted": 0.8642578125,
+              "observed": 1.0
+            },
+            {
+              "line": 1.5,
+              "bin": 0.9,
+              "n": 1,
+              "predicted": 0.91796875,
+              "observed": 1.0
+            },
+            {
+              "line": 3.5,
+              "bin": 0.0,
+              "n": 3,
+              "predicted": 0.076171875,
+              "observed": 0.0
+            },
+            {
+              "line": 3.5,
+              "bin": 0.1,
+              "n": 3,
+              "predicted": 0.119140625,
+              "observed": 0.6666666666666666
+            },
+            {
+              "line": 3.5,
+              "bin": 0.2,
+              "n": 1,
+              "predicted": 0.201171875,
+              "observed": 1.0
+            },
+            {
+              "line": 3.5,
+              "bin": 0.3,
+              "n": 2,
+              "predicted": 0.32421875,
+              "observed": 1.0
+            },
+            {
+              "line": 3.5,
+              "bin": 0.4,
+              "n": 1,
+              "predicted": 0.486328125,
+              "observed": 1.0
+            },
+            {
+              "line": 3.5,
+              "bin": 0.5,
+              "n": 2,
+              "predicted": 0.568359375,
+              "observed": 0.5
+            },
+            {
+              "line": 3.5,
+              "bin": 0.6,
+              "n": 2,
+              "predicted": 0.6220703125,
+              "observed": 0.5
+            },
+            {
+              "line": 5.5,
+              "bin": 0.0,
+              "n": 8,
+              "predicted": 0.03173828125,
+              "observed": 0.125
+            },
+            {
+              "line": 5.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.119140625,
+              "observed": 0.0
+            },
+            {
+              "line": 5.5,
+              "bin": 0.2,
+              "n": 4,
+              "predicted": 0.2578125,
+              "observed": 0.25
+            },
+            {
+              "line": 5.5,
+              "bin": 0.3,
+              "n": 1,
+              "predicted": 0.328125,
+              "observed": 0.0
+            },
+            {
+              "line": 7.5,
+              "bin": 0.0,
+              "n": 13,
+              "predicted": 0.03275240384615385,
+              "observed": 0.0
+            },
+            {
+              "line": 7.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.150390625,
+              "observed": 0.0
+            }
+          ]
+        },
+        "receiving_tds": {
+          "n": 14,
+          "mae": 0.3021763392857143,
+          "rmse": 0.39636477788049257,
+          "rollingBaselineMae": 0.23809523809523808,
+          "crps": 0.15876824515206472,
+          "coverage80": 0.9285714285714286,
+          "meanWidth80": 0.6428571428571429,
+          "fixedThresholdBrier": 0.07938153403145927,
+          "fixedThresholdLogLoss": 0.2609501578589936,
+          "probability70Cohort": {
+            "n": 25,
+            "meanEstimated": 0.92734375,
+            "observedWinRate": 0.92,
+            "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+          },
+          "reliability": [
+            {
+              "line": 0.5,
+              "bin": 0.0,
+              "n": 5,
+              "predicted": 0.069140625,
+              "observed": 0.2
+            },
+            {
+              "line": 0.5,
+              "bin": 0.1,
+              "n": 4,
+              "predicted": 0.14794921875,
+              "observed": 0.0
+            },
+            {
+              "line": 0.5,
+              "bin": 0.2,
+              "n": 2,
+              "predicted": 0.26953125,
+              "observed": 0.5
+            },
+            {
+              "line": 0.5,
+              "bin": 0.3,
+              "n": 3,
+              "predicted": 0.3326822916666667,
+              "observed": 0.3333333333333333
+            },
+            {
+              "line": 1.5,
+              "bin": 0.0,
+              "n": 14,
+              "predicted": 0.024274553571428572,
+              "observed": 0.0
+            }
+          ]
+        },
+        "targets": {
+          "n": 14,
+          "mae": 1.9016462053571428,
+          "rmse": 2.3557358956058385,
+          "rollingBaselineMae": 2.047619047619048,
+          "crps": 1.4057663508823939,
+          "coverage80": 0.8571428571428571,
+          "meanWidth80": 6.278571428571429,
+          "fixedThresholdBrier": 0.17168678556169784,
+          "fixedThresholdLogLoss": 0.5050333451464525,
+          "probability70Cohort": {
+            "n": 43,
+            "meanEstimated": 0.8695494186046512,
+            "observedWinRate": 0.8372093023255814,
+            "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+          },
+          "reliability": [
+            {
+              "line": 2.5,
+              "bin": 0.2,
+              "n": 3,
+              "predicted": 0.2760416666666667,
+              "observed": 0.3333333333333333
+            },
+            {
+              "line": 2.5,
+              "bin": 0.3,
+              "n": 2,
+              "predicted": 0.3486328125,
+              "observed": 1.0
+            },
+            {
+              "line": 2.5,
+              "bin": 0.4,
+              "n": 1,
+              "predicted": 0.423828125,
+              "observed": 0.0
+            },
+            {
+              "line": 2.5,
+              "bin": 0.5,
+              "n": 1,
+              "predicted": 0.552734375,
+              "observed": 1.0
+            },
+            {
+              "line": 2.5,
+              "bin": 0.7,
+              "n": 2,
+              "predicted": 0.732421875,
+              "observed": 1.0
+            },
+            {
+              "line": 2.5,
+              "bin": 0.8,
+              "n": 3,
+              "predicted": 0.8795572916666666,
+              "observed": 1.0
+            },
+            {
+              "line": 2.5,
+              "bin": 0.9,
+              "n": 2,
+              "predicted": 0.931640625,
+              "observed": 1.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.0,
+              "n": 3,
+              "predicted": 0.08463541666666667,
+              "observed": 0.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.1,
+              "n": 3,
+              "predicted": 0.140625,
+              "observed": 0.6666666666666666
+            },
+            {
+              "line": 4.5,
+              "bin": 0.2,
+              "n": 1,
+              "predicted": 0.232421875,
+              "observed": 1.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.4,
+              "n": 2,
+              "predicted": 0.427734375,
+              "observed": 1.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.5,
+              "n": 1,
+              "predicted": 0.576171875,
+              "observed": 1.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.6,
+              "n": 1,
+              "predicted": 0.666015625,
+              "observed": 0.0
+            },
+            {
+              "line": 4.5,
+              "bin": 0.7,
+              "n": 3,
+              "predicted": 0.7486979166666666,
+              "observed": 0.6666666666666666
+            },
+            {
+              "line": 6.5,
+              "bin": 0.0,
+              "n": 7,
+              "predicted": 0.041294642857142856,
+              "observed": 0.0
+            },
+            {
+              "line": 6.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.189453125,
+              "observed": 0.0
+            },
+            {
+              "line": 6.5,
+              "bin": 0.2,
+              "n": 1,
+              "predicted": 0.20703125,
+              "observed": 1.0
+            },
+            {
+              "line": 6.5,
+              "bin": 0.3,
+              "n": 1,
+              "predicted": 0.35546875,
+              "observed": 1.0
+            },
+            {
+              "line": 6.5,
+              "bin": 0.4,
+              "n": 3,
+              "predicted": 0.4694010416666667,
+              "observed": 0.3333333333333333
+            },
+            {
+              "line": 6.5,
+              "bin": 0.5,
+              "n": 1,
+              "predicted": 0.505859375,
+              "observed": 0.0
+            },
+            {
+              "line": 8.5,
+              "bin": 0.0,
+              "n": 9,
+              "predicted": 0.020833333333333332,
+              "observed": 0.1111111111111111
+            },
+            {
+              "line": 8.5,
+              "bin": 0.1,
+              "n": 1,
+              "predicted": 0.173828125,
+              "observed": 0.0
+            },
+            {
+              "line": 8.5,
+              "bin": 0.2,
+              "n": 4,
+              "predicted": 0.259765625,
+              "observed": 0.0
+            }
+          ]
+        }
+      }
     }
   ],
   "latestWeekHoldout": {
@@ -13163,8 +13729,10 @@
       }
     }
   },
-  "latestObservedWeek": 14,
-  "partialWeeks": [],
+  "latestObservedWeek": 15,
+  "partialWeeks": [
+    15
+  ],
   "configurationTunedOnLatestWeek": false,
   "roi": null,
   "closingLineValue": null,
@@ -13222,19 +13790,19 @@
       "evaluation": "Reconstructed historical features; final-corrected public outcomes. Not a point-in-time odds backtest.",
       "aggregate": {
         "receiving_yards": {
-          "n": 3176,
-          "mae": 18.851194751653022,
-          "rmse": 26.23467255288308,
-          "rollingBaselineMae": 19.483821368597816,
-          "crps": 12.870329883296783,
-          "coverage80": 0.8589420654911839,
-          "meanWidth80": 56.928967254408086,
-          "fixedThresholdBrier": 0.12332177642610871,
-          "fixedThresholdLogLoss": 0.38485775773198105,
+          "n": 3190,
+          "mae": 18.879022580329153,
+          "rmse": 26.25743791486147,
+          "rollingBaselineMae": 19.504791013584118,
+          "crps": 12.890362622969576,
+          "coverage80": 0.8589341692789969,
+          "meanWidth80": 56.94987460815048,
+          "fixedThresholdBrier": 0.1236234790479128,
+          "fixedThresholdLogLoss": 0.38554205152005044,
           "probability70Cohort": {
-            "n": 9636,
-            "meanEstimated": 0.8940780341946866,
-            "observedWinRate": 0.8938356164383562,
+            "n": 9676,
+            "meanEstimated": 0.8940290409260024,
+            "observedWinRate": 0.8933443571723853,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -13248,58 +13816,58 @@
             {
               "line": 19.5,
               "bin": 0.1,
-              "n": 468,
-              "predicted": 0.15465995592948717,
-              "observed": 0.14957264957264957
+              "n": 469,
+              "predicted": 0.15474247068230276,
+              "observed": 0.14925373134328357
             },
             {
               "line": 19.5,
               "bin": 0.2,
-              "n": 507,
-              "predicted": 0.24906773915187377,
-              "observed": 0.23076923076923078
+              "n": 510,
+              "predicted": 0.24893535539215686,
+              "observed": 0.23333333333333334
             },
             {
               "line": 19.5,
               "bin": 0.3,
-              "n": 501,
-              "predicted": 0.35103620883233533,
-              "observed": 0.3652694610778443
+              "n": 503,
+              "predicted": 0.3509917060139165,
+              "observed": 0.3658051689860835
             },
             {
               "line": 19.5,
               "bin": 0.4,
-              "n": 339,
-              "predicted": 0.4446153668879056,
-              "observed": 0.4778761061946903
+              "n": 340,
+              "predicted": 0.4445657169117647,
+              "observed": 0.47941176470588237
             },
             {
               "line": 19.5,
               "bin": 0.5,
-              "n": 292,
-              "predicted": 0.5539584225171232,
-              "observed": 0.541095890410959
+              "n": 293,
+              "predicted": 0.5540942299488054,
+              "observed": 0.5426621160409556
             },
             {
               "line": 19.5,
               "bin": 0.6,
-              "n": 326,
-              "predicted": 0.6536438362730062,
-              "observed": 0.6687116564417178
+              "n": 327,
+              "predicted": 0.653663751911315,
+              "observed": 0.6697247706422018
             },
             {
               "line": 19.5,
               "bin": 0.7,
-              "n": 277,
-              "predicted": 0.7468693592057761,
-              "observed": 0.7617328519855595
+              "n": 279,
+              "predicted": 0.7469548051075269,
+              "observed": 0.7598566308243727
             },
             {
               "line": 19.5,
               "bin": 0.8,
-              "n": 300,
-              "predicted": 0.8521549479166667,
-              "observed": 0.8533333333333334
+              "n": 303,
+              "predicted": 0.851962149339934,
+              "observed": 0.8547854785478548
             },
             {
               "line": 19.5,
@@ -13311,16 +13879,16 @@
             {
               "line": 39.5,
               "bin": 0.0,
-              "n": 897,
-              "predicted": 0.057988433667781496,
-              "observed": 0.04905239687848383
+              "n": 900,
+              "predicted": 0.058046875,
+              "observed": 0.04888888888888889
             },
             {
               "line": 39.5,
               "bin": 0.1,
-              "n": 800,
-              "predicted": 0.14543212890625,
-              "observed": 0.15375
+              "n": 804,
+              "predicted": 0.1454227884017413,
+              "observed": 0.15547263681592038
             },
             {
               "line": 39.5,
@@ -13332,30 +13900,30 @@
             {
               "line": 39.5,
               "bin": 0.3,
-              "n": 346,
-              "predicted": 0.349581150650289,
-              "observed": 0.37572254335260113
+              "n": 347,
+              "predicted": 0.34945740273775217,
+              "observed": 0.37752161383285304
             },
             {
               "line": 39.5,
               "bin": 0.4,
-              "n": 268,
-              "predicted": 0.44242653917910446,
-              "observed": 0.44402985074626866
+              "n": 270,
+              "predicted": 0.44223090277777777,
+              "observed": 0.44814814814814813
             },
             {
               "line": 39.5,
               "bin": 0.5,
-              "n": 160,
-              "predicted": 0.5473388671875,
-              "observed": 0.56875
+              "n": 162,
+              "predicted": 0.5476104359567902,
+              "observed": 0.5617283950617284
             },
             {
               "line": 39.5,
               "bin": 0.6,
-              "n": 193,
-              "predicted": 0.6475064766839378,
-              "observed": 0.694300518134715
+              "n": 195,
+              "predicted": 0.6473557692307692,
+              "observed": 0.6923076923076923
             },
             {
               "line": 39.5,
@@ -13374,37 +13942,37 @@
             {
               "line": 59.5,
               "bin": 0.0,
-              "n": 1827,
-              "predicted": 0.038938492063492064,
-              "observed": 0.04707170224411604
+              "n": 1834,
+              "predicted": 0.03893257565430752,
+              "observed": 0.04689203925845147
             },
             {
               "line": 59.5,
               "bin": 0.1,
-              "n": 524,
-              "predicted": 0.146872018129771,
-              "observed": 0.14122137404580154
+              "n": 525,
+              "predicted": 0.14687872023809523,
+              "observed": 0.14095238095238094
             },
             {
               "line": 59.5,
               "bin": 0.2,
-              "n": 330,
-              "predicted": 0.23883167613636364,
-              "observed": 0.2636363636363636
+              "n": 332,
+              "predicted": 0.23878129706325302,
+              "observed": 0.2680722891566265
             },
             {
               "line": 59.5,
               "bin": 0.3,
-              "n": 196,
-              "predicted": 0.35190130739795916,
-              "observed": 0.3163265306122449
+              "n": 199,
+              "predicted": 0.3520630496231156,
+              "observed": 0.3165829145728643
             },
             {
               "line": 59.5,
               "bin": 0.4,
-              "n": 181,
-              "predicted": 0.44294932665745856,
-              "observed": 0.4972375690607735
+              "n": 182,
+              "predicted": 0.4427262190934066,
+              "observed": 0.4945054945054945
             },
             {
               "line": 59.5,
@@ -13430,23 +13998,23 @@
             {
               "line": 79.5,
               "bin": 0.0,
-              "n": 2426,
-              "predicted": 0.027225403184253916,
-              "observed": 0.030502885408079144
+              "n": 2435,
+              "predicted": 0.027223434291581108,
+              "observed": 0.030390143737166326
             },
             {
               "line": 79.5,
               "bin": 0.1,
-              "n": 365,
-              "predicted": 0.1389126712328767,
-              "observed": 0.13150684931506848
+              "n": 368,
+              "predicted": 0.13902216372282608,
+              "observed": 0.1331521739130435
             },
             {
               "line": 79.5,
               "bin": 0.2,
-              "n": 227,
-              "predicted": 0.24955258810572686,
-              "observed": 0.2643171806167401
+              "n": 229,
+              "predicted": 0.24947973526200873,
+              "observed": 0.2663755458515284
             },
             {
               "line": 79.5,
@@ -13472,19 +14040,19 @@
           ]
         },
         "receptions": {
-          "n": 3176,
-          "mae": 1.4190830643891688,
-          "rmse": 1.8679592622240042,
-          "rollingBaselineMae": 1.450666456759026,
-          "crps": 0.9628518366393274,
-          "coverage80": 0.9115239294710328,
-          "meanWidth80": 4.45214105793451,
-          "fixedThresholdBrier": 0.10962515273682717,
-          "fixedThresholdLogLoss": 0.3445261682340443,
+          "n": 3190,
+          "mae": 1.4198551381269593,
+          "rmse": 1.8682838390204868,
+          "rollingBaselineMae": 1.4521368861024035,
+          "crps": 0.9636197667136835,
+          "coverage80": 0.9109717868338558,
+          "meanWidth80": 4.452915360501568,
+          "fixedThresholdBrier": 0.10976030445397834,
+          "fixedThresholdLogLoss": 0.34487372048399273,
           "probability70Cohort": {
-            "n": 9821,
-            "meanEstimated": 0.9077841010334996,
-            "observedWinRate": 0.9120252520109968,
+            "n": 9862,
+            "meanEstimated": 0.9077711877027986,
+            "observedWinRate": 0.9118839991888055,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -13512,23 +14080,23 @@
             {
               "line": 1.5,
               "bin": 0.3,
-              "n": 428,
-              "predicted": 0.34826774240654207,
-              "observed": 0.3294392523364486
+              "n": 431,
+              "predicted": 0.34817738544083526,
+              "observed": 0.3271461716937355
             },
             {
               "line": 1.5,
               "bin": 0.4,
-              "n": 363,
-              "predicted": 0.4490788567493113,
-              "observed": 0.42424242424242425
+              "n": 366,
+              "predicted": 0.4489199112021858,
+              "observed": 0.4262295081967213
             },
             {
               "line": 1.5,
               "bin": 0.5,
-              "n": 320,
-              "predicted": 0.551318359375,
-              "observed": 0.54375
+              "n": 321,
+              "predicted": 0.5514322916666666,
+              "observed": 0.5451713395638629
             },
             {
               "line": 1.5,
@@ -13540,72 +14108,72 @@
             {
               "line": 1.5,
               "bin": 0.7,
-              "n": 381,
-              "predicted": 0.7517275672572179,
-              "observed": 0.7585301837270341
+              "n": 383,
+              "predicted": 0.7516777496736292,
+              "observed": 0.7597911227154047
             },
             {
               "line": 1.5,
               "bin": 0.8,
-              "n": 471,
-              "predicted": 0.8501650411358811,
-              "observed": 0.8641188959660298
+              "n": 475,
+              "predicted": 0.8502837171052632,
+              "observed": 0.8652631578947368
             },
             {
               "line": 1.5,
               "bin": 0.9,
-              "n": 319,
-              "predicted": 0.9347815438871473,
-              "observed": 0.9341692789968652
+              "n": 320,
+              "predicted": 0.93472900390625,
+              "observed": 0.934375
             },
             {
               "line": 3.5,
               "bin": 0.0,
-              "n": 905,
-              "predicted": 0.05417386049723757,
-              "observed": 0.051933701657458566
+              "n": 908,
+              "predicted": 0.05424654116189427,
+              "observed": 0.051762114537444934
             },
             {
               "line": 3.5,
               "bin": 0.1,
-              "n": 596,
-              "predicted": 0.1444099989513423,
-              "observed": 0.13087248322147652
+              "n": 599,
+              "predicted": 0.14428344115191988,
+              "observed": 0.1335559265442404
             },
             {
               "line": 3.5,
               "bin": 0.2,
-              "n": 513,
-              "predicted": 0.24807352582846004,
-              "observed": 0.2378167641325536
+              "n": 514,
+              "predicted": 0.24798227748054474,
+              "observed": 0.23929961089494164
             },
             {
               "line": 3.5,
               "bin": 0.3,
-              "n": 313,
-              "predicted": 0.34738792931309903,
-              "observed": 0.38977635782747605
+              "n": 315,
+              "predicted": 0.3472408234126984,
+              "observed": 0.39365079365079364
             },
             {
               "line": 3.5,
               "bin": 0.4,
-              "n": 260,
-              "predicted": 0.4519005408653846,
-              "observed": 0.4307692307692308
+              "n": 261,
+              "predicted": 0.4520324473180077,
+              "observed": 0.4329501915708812
             },
             {
               "line": 3.5,
               "bin": 0.5,
-              "n": 244,
-              "predicted": 0.547027087602459,
-              "observed": 0.5450819672131147
+              "n": 246,
+              "predicted": 0.5472005208333334,
+              "observed": 0.5447154471544715
             },
             {
               "line": 3.5,
               "bin": 0.6,
-              "n": 193,
-              "predicted": 0.6469195272020726,
-              "observed": 0.6373056994818653
+              "n": 195,
+              "predicted": 0.6466646634615385,
+              "observed": 0.6358974358974359
             },
             {
               "line": 3.5,
@@ -13631,30 +14199,30 @@
             {
               "line": 5.5,
               "bin": 0.0,
-              "n": 2060,
-              "predicted": 0.03238205400485437,
-              "observed": 0.025728155339805825
+              "n": 2068,
+              "predicted": 0.03237956358800774,
+              "observed": 0.02611218568665377
             },
             {
               "line": 5.5,
               "bin": 0.1,
-              "n": 471,
-              "predicted": 0.14513667728237792,
-              "observed": 0.14225053078556263
+              "n": 472,
+              "predicted": 0.14508160090042374,
+              "observed": 0.1419491525423729
             },
             {
               "line": 5.5,
               "bin": 0.2,
-              "n": 328,
-              "predicted": 0.24680830792682926,
-              "observed": 0.25914634146341464
+              "n": 332,
+              "predicted": 0.24694088855421686,
+              "observed": 0.25903614457831325
             },
             {
               "line": 5.5,
               "bin": 0.3,
-              "n": 187,
-              "predicted": 0.34242354612299464,
-              "observed": 0.3689839572192513
+              "n": 188,
+              "predicted": 0.34234749002659576,
+              "observed": 0.3670212765957447
             },
             {
               "line": 5.5,
@@ -13680,16 +14248,16 @@
             {
               "line": 7.5,
               "bin": 0.0,
-              "n": 2824,
-              "predicted": 0.019419899743271955,
-              "observed": 0.019121813031161474
+              "n": 2837,
+              "predicted": 0.01948099334684526,
+              "observed": 0.01903419104688051
             },
             {
               "line": 7.5,
               "bin": 0.1,
-              "n": 251,
-              "predicted": 0.13481231324701196,
-              "observed": 0.12350597609561753
+              "n": 252,
+              "predicted": 0.13487413194444445,
+              "observed": 0.12301587301587301
             },
             {
               "line": 7.5,
@@ -13715,49 +14283,49 @@
           ]
         },
         "receiving_tds": {
-          "n": 3176,
-          "mae": 0.2717998514247481,
-          "rmse": 0.42108753419905015,
-          "rollingBaselineMae": 0.2799013434089001,
-          "crps": 0.1440895702736804,
-          "coverage80": 0.9499370277078085,
-          "meanWidth80": 0.5777078085642321,
-          "fixedThresholdBrier": 0.07157163656028152,
-          "fixedThresholdLogLoss": 0.2500822329938224,
+          "n": 3190,
+          "mae": 0.27193316516457683,
+          "rmse": 0.4209822050424651,
+          "rollingBaselineMae": 0.279717868338558,
+          "crps": 0.14415399079038804,
+          "coverage80": 0.9498432601880877,
+          "meanWidth80": 0.5779937304075239,
+          "fixedThresholdBrier": 0.07160591197238073,
+          "fixedThresholdLogLoss": 0.2501299292158012,
           "probability70Cohort": {
-            "n": 6068,
-            "meanEstimated": 0.9286774627142387,
-            "observedWinRate": 0.9251812788398154,
+            "n": 6093,
+            "meanEstimated": 0.9286719903988183,
+            "observedWinRate": 0.9251600196947316,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
             {
               "line": 0.5,
               "bin": 0.0,
-              "n": 1371,
-              "predicted": 0.06470385439460248,
-              "observed": 0.07585703865791393
+              "n": 1376,
+              "predicted": 0.06471997638081395,
+              "observed": 0.07630813953488372
             },
             {
               "line": 0.5,
               "bin": 0.1,
-              "n": 885,
-              "predicted": 0.14538974223163842,
-              "observed": 0.16045197740112993
+              "n": 889,
+              "predicted": 0.14540125843644544,
+              "observed": 0.1597300337457818
             },
             {
               "line": 0.5,
               "bin": 0.2,
-              "n": 636,
-              "predicted": 0.24367384040880502,
-              "observed": 0.2248427672955975
+              "n": 638,
+              "predicted": 0.24375489811912227,
+              "observed": 0.22570532915360503
             },
             {
               "line": 0.5,
               "bin": 0.3,
-              "n": 217,
-              "predicted": 0.3331923243087558,
-              "observed": 0.3870967741935484
+              "n": 220,
+              "predicted": 0.3331853693181818,
+              "observed": 0.38636363636363635
             },
             {
               "line": 0.5,
@@ -13776,9 +14344,9 @@
             {
               "line": 1.5,
               "bin": 0.0,
-              "n": 3143,
-              "predicted": 0.01805164751034044,
-              "observed": 0.019726376073814826
+              "n": 3157,
+              "predicted": 0.01807924354608806,
+              "observed": 0.019638897687678177
             },
             {
               "line": 1.5,
@@ -13790,19 +14358,19 @@
           ]
         },
         "targets": {
-          "n": 3176,
-          "mae": 1.8518140201904911,
-          "rmse": 2.4333781618337715,
-          "rollingBaselineMae": 1.9047386649874054,
-          "crps": 1.2755806187838692,
-          "coverage80": 0.8904282115869018,
-          "meanWidth80": 5.811397984886651,
-          "fixedThresholdBrier": 0.1236279875565536,
-          "fixedThresholdLogLoss": 0.38445056552743007,
+          "n": 3190,
+          "mae": 1.8520327194357367,
+          "rmse": 2.433042825154264,
+          "rollingBaselineMae": 1.9053657262277952,
+          "crps": 1.276151966824427,
+          "coverage80": 0.890282131661442,
+          "meanWidth80": 5.813448275862069,
+          "fixedThresholdBrier": 0.12383890391143512,
+          "fixedThresholdLogLoss": 0.3849797689489556,
           "probability70Cohort": {
-            "n": 9529,
-            "meanEstimated": 0.8938651091405184,
-            "observedWinRate": 0.8956868506663869,
+            "n": 9572,
+            "meanEstimated": 0.8937558765148349,
+            "observedWinRate": 0.8954241537818638,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -13823,30 +14391,30 @@
             {
               "line": 2.5,
               "bin": 0.2,
-              "n": 391,
-              "predicted": 0.25171335517902815,
-              "observed": 0.2506393861892583
+              "n": 394,
+              "predicted": 0.2518985961294416,
+              "observed": 0.2512690355329949
             },
             {
               "line": 2.5,
               "bin": 0.3,
-              "n": 354,
-              "predicted": 0.3475238347457627,
-              "observed": 0.3361581920903955
+              "n": 356,
+              "predicted": 0.34753006495786515,
+              "observed": 0.3398876404494382
             },
             {
               "line": 2.5,
               "bin": 0.4,
-              "n": 314,
-              "predicted": 0.45225417993630573,
-              "observed": 0.4840764331210191
+              "n": 315,
+              "predicted": 0.4521639384920635,
+              "observed": 0.48253968253968255
             },
             {
               "line": 2.5,
               "bin": 0.5,
-              "n": 345,
-              "predicted": 0.5514266304347826,
-              "observed": 0.5391304347826087
+              "n": 346,
+              "predicted": 0.5514304100433526,
+              "observed": 0.5404624277456648
             },
             {
               "line": 2.5,
@@ -13858,44 +14426,44 @@
             {
               "line": 2.5,
               "bin": 0.7,
-              "n": 292,
-              "predicted": 0.752394584760274,
-              "observed": 0.7773972602739726
+              "n": 294,
+              "predicted": 0.7522587159863946,
+              "observed": 0.7789115646258503
             },
             {
               "line": 2.5,
               "bin": 0.8,
-              "n": 419,
-              "predicted": 0.8517676014319809,
-              "observed": 0.847255369928401
+              "n": 422,
+              "predicted": 0.851965158471564,
+              "observed": 0.8483412322274881
             },
             {
               "line": 2.5,
               "bin": 0.9,
-              "n": 423,
-              "predicted": 0.9463560135933806,
-              "observed": 0.9550827423167849
+              "n": 425,
+              "predicted": 0.9462867647058824,
+              "observed": 0.9552941176470588
             },
             {
               "line": 4.5,
               "bin": 0.0,
-              "n": 770,
-              "predicted": 0.06038961038961039,
-              "observed": 0.05194805194805195
+              "n": 773,
+              "predicted": 0.06048370795601552,
+              "observed": 0.0517464424320828
             },
             {
               "line": 4.5,
               "bin": 0.1,
-              "n": 589,
-              "predicted": 0.14715089134125636,
-              "observed": 0.15449915110356535
+              "n": 592,
+              "predicted": 0.14711782094594594,
+              "observed": 0.1570945945945946
             },
             {
               "line": 4.5,
               "bin": 0.2,
-              "n": 424,
-              "predicted": 0.24567917158018868,
-              "observed": 0.25943396226415094
+              "n": 425,
+              "predicted": 0.24564797794117646,
+              "observed": 0.2611764705882353
             },
             {
               "line": 4.5,
@@ -13907,30 +14475,30 @@
             {
               "line": 4.5,
               "bin": 0.4,
-              "n": 230,
-              "predicted": 0.4503226902173913,
-              "observed": 0.5304347826086957
+              "n": 232,
+              "predicted": 0.45012796336206895,
+              "observed": 0.5344827586206896
             },
             {
               "line": 4.5,
               "bin": 0.5,
-              "n": 256,
-              "predicted": 0.5512161254882812,
-              "observed": 0.5390625
+              "n": 257,
+              "predicted": 0.5513132295719845,
+              "observed": 0.5408560311284046
             },
             {
               "line": 4.5,
               "bin": 0.6,
-              "n": 223,
-              "predicted": 0.6461427970852018,
-              "observed": 0.6278026905829597
+              "n": 224,
+              "predicted": 0.6462315150669643,
+              "observed": 0.625
             },
             {
               "line": 4.5,
               "bin": 0.7,
-              "n": 189,
-              "predicted": 0.7503513558201058,
-              "observed": 0.7566137566137566
+              "n": 192,
+              "predicted": 0.7503255208333334,
+              "observed": 0.7552083333333334
             },
             {
               "line": 4.5,
@@ -13949,44 +14517,44 @@
             {
               "line": 6.5,
               "bin": 0.0,
-              "n": 1711,
-              "predicted": 0.038035140268848626,
-              "observed": 0.04266510812390415
+              "n": 1718,
+              "predicted": 0.03804842112922002,
+              "observed": 0.042491268917345754
             },
             {
               "line": 6.5,
               "bin": 0.1,
-              "n": 442,
-              "predicted": 0.14360771351809956,
-              "observed": 0.11990950226244344
+              "n": 443,
+              "predicted": 0.1437112020316027,
+              "observed": 0.11963882618510158
             },
             {
               "line": 6.5,
               "bin": 0.2,
-              "n": 292,
-              "predicted": 0.24760541523972604,
-              "observed": 0.25
+              "n": 293,
+              "predicted": 0.24746693686006827,
+              "observed": 0.2525597269624573
             },
             {
               "line": 6.5,
               "bin": 0.3,
-              "n": 250,
-              "predicted": 0.34728125,
-              "observed": 0.364
+              "n": 251,
+              "predicted": 0.34731386952191234,
+              "observed": 0.3665338645418327
             },
             {
               "line": 6.5,
               "bin": 0.4,
-              "n": 184,
-              "predicted": 0.4503014605978261,
-              "observed": 0.45108695652173914
+              "n": 187,
+              "predicted": 0.4506078709893048,
+              "observed": 0.44919786096256686
             },
             {
               "line": 6.5,
               "bin": 0.5,
-              "n": 147,
-              "predicted": 0.5442442602040817,
-              "observed": 0.5918367346938775
+              "n": 148,
+              "predicted": 0.5439849028716216,
+              "observed": 0.5878378378378378
             },
             {
               "line": 6.5,
@@ -14012,23 +14580,23 @@
             {
               "line": 8.5,
               "bin": 0.0,
-              "n": 2290,
-              "predicted": 0.02279015420305677,
-              "observed": 0.021397379912663755
+              "n": 2299,
+              "predicted": 0.022782493747281425,
+              "observed": 0.02174858634188778
             },
             {
               "line": 8.5,
               "bin": 0.1,
-              "n": 399,
-              "predicted": 0.14616130169172933,
-              "observed": 0.13784461152882205
+              "n": 400,
+              "predicted": 0.14623046875,
+              "observed": 0.1375
             },
             {
               "line": 8.5,
               "bin": 0.2,
-              "n": 241,
-              "predicted": 0.24962720435684646,
-              "observed": 0.25311203319502074
+              "n": 245,
+              "predicted": 0.24979272959183674,
+              "observed": 0.24897959183673468
             },
             {
               "line": 8.5,
@@ -25555,6 +26123,572 @@
               ]
             }
           }
+        },
+        {
+          "week": 15,
+          "trainRows": 22980,
+          "testRows": 14,
+          "metrics": {
+            "receiving_yards": {
+              "n": 14,
+              "mae": 25.191964285714285,
+              "rmse": 30.992704974632915,
+              "rollingBaselineMae": 24.261904761904763,
+              "crps": 17.434932708740234,
+              "coverage80": 0.8571428571428571,
+              "meanWidth80": 61.69285714285714,
+              "fixedThresholdBrier": 0.19206687382289342,
+              "fixedThresholdLogLoss": 0.5407789851563551,
+              "probability70Cohort": {
+                "n": 40,
+                "meanEstimated": 0.8822265625,
+                "observedWinRate": 0.775,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 19.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.193359375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.2,
+                  "n": 3,
+                  "predicted": 0.2265625,
+                  "observed": 0.6666666666666666
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.3,
+                  "n": 2,
+                  "predicted": 0.33984375,
+                  "observed": 0.5
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.427734375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.59375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.6,
+                  "n": 1,
+                  "predicted": 0.66015625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.7,
+                  "n": 2,
+                  "predicted": 0.7587890625,
+                  "observed": 0.5
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.8,
+                  "n": 3,
+                  "predicted": 0.8326822916666666,
+                  "observed": 1.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.0,
+                  "n": 3,
+                  "predicted": 0.07552083333333333,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.1,
+                  "n": 4,
+                  "predicted": 0.1435546875,
+                  "observed": 0.5
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.306640625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.4,
+                  "n": 2,
+                  "predicted": 0.416015625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.5,
+                  "n": 2,
+                  "predicted": 0.5693359375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.6,
+                  "n": 2,
+                  "predicted": 0.6328125,
+                  "observed": 0.5
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.0,
+                  "n": 7,
+                  "predicted": 0.037388392857142856,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.150390625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.2,
+                  "n": 2,
+                  "predicted": 0.23046875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.3,
+                  "n": 3,
+                  "predicted": 0.3626302083333333,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.40234375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.0,
+                  "n": 9,
+                  "predicted": 0.026692708333333332,
+                  "observed": 0.0
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.1,
+                  "n": 3,
+                  "predicted": 0.15234375,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.2,
+                  "n": 2,
+                  "predicted": 0.2412109375,
+                  "observed": 0.5
+                }
+              ]
+            },
+            "receptions": {
+              "n": 14,
+              "mae": 1.5950055803571428,
+              "rmse": 1.9405137631531364,
+              "rollingBaselineMae": 1.785714285714286,
+              "crps": 1.1378301892961775,
+              "coverage80": 0.7857142857142857,
+              "meanWidth80": 4.628571428571433,
+              "fixedThresholdBrier": 0.14042043685913086,
+              "fixedThresholdLogLoss": 0.4237184309008635,
+              "probability70Cohort": {
+                "n": 41,
+                "meanEstimated": 0.9046779725609756,
+                "observedWinRate": 0.8780487804878049,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 1.5,
+                  "bin": 0.3,
+                  "n": 3,
+                  "predicted": 0.3352864583333333,
+                  "observed": 0.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.4,
+                  "n": 3,
+                  "predicted": 0.4296875,
+                  "observed": 0.6666666666666666
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.587890625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.7,
+                  "n": 2,
+                  "predicted": 0.7421875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.8,
+                  "n": 4,
+                  "predicted": 0.8642578125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.9,
+                  "n": 1,
+                  "predicted": 0.91796875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.0,
+                  "n": 3,
+                  "predicted": 0.076171875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.1,
+                  "n": 3,
+                  "predicted": 0.119140625,
+                  "observed": 0.6666666666666666
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.201171875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.3,
+                  "n": 2,
+                  "predicted": 0.32421875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.486328125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.5,
+                  "n": 2,
+                  "predicted": 0.568359375,
+                  "observed": 0.5
+                },
+                {
+                  "line": 3.5,
+                  "bin": 0.6,
+                  "n": 2,
+                  "predicted": 0.6220703125,
+                  "observed": 0.5
+                },
+                {
+                  "line": 5.5,
+                  "bin": 0.0,
+                  "n": 8,
+                  "predicted": 0.03173828125,
+                  "observed": 0.125
+                },
+                {
+                  "line": 5.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.119140625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 5.5,
+                  "bin": 0.2,
+                  "n": 4,
+                  "predicted": 0.2578125,
+                  "observed": 0.25
+                },
+                {
+                  "line": 5.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.328125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 7.5,
+                  "bin": 0.0,
+                  "n": 13,
+                  "predicted": 0.03275240384615385,
+                  "observed": 0.0
+                },
+                {
+                  "line": 7.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.150390625,
+                  "observed": 0.0
+                }
+              ]
+            },
+            "receiving_tds": {
+              "n": 14,
+              "mae": 0.3021763392857143,
+              "rmse": 0.39636477788049257,
+              "rollingBaselineMae": 0.23809523809523808,
+              "crps": 0.15876824515206472,
+              "coverage80": 0.9285714285714286,
+              "meanWidth80": 0.6428571428571429,
+              "fixedThresholdBrier": 0.07938153403145927,
+              "fixedThresholdLogLoss": 0.2609501578589936,
+              "probability70Cohort": {
+                "n": 25,
+                "meanEstimated": 0.92734375,
+                "observedWinRate": 0.92,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 0.5,
+                  "bin": 0.0,
+                  "n": 5,
+                  "predicted": 0.069140625,
+                  "observed": 0.2
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.1,
+                  "n": 4,
+                  "predicted": 0.14794921875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.2,
+                  "n": 2,
+                  "predicted": 0.26953125,
+                  "observed": 0.5
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.3,
+                  "n": 3,
+                  "predicted": 0.3326822916666667,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.0,
+                  "n": 14,
+                  "predicted": 0.024274553571428572,
+                  "observed": 0.0
+                }
+              ]
+            },
+            "targets": {
+              "n": 14,
+              "mae": 1.9016462053571428,
+              "rmse": 2.3557358956058385,
+              "rollingBaselineMae": 2.047619047619048,
+              "crps": 1.4057663508823939,
+              "coverage80": 0.8571428571428571,
+              "meanWidth80": 6.278571428571429,
+              "fixedThresholdBrier": 0.17168678556169784,
+              "fixedThresholdLogLoss": 0.5050333451464525,
+              "probability70Cohort": {
+                "n": 43,
+                "meanEstimated": 0.8695494186046512,
+                "observedWinRate": 0.8372093023255814,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 2.5,
+                  "bin": 0.2,
+                  "n": 3,
+                  "predicted": 0.2760416666666667,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.3,
+                  "n": 2,
+                  "predicted": 0.3486328125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.423828125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.552734375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.7,
+                  "n": 2,
+                  "predicted": 0.732421875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.8,
+                  "n": 3,
+                  "predicted": 0.8795572916666666,
+                  "observed": 1.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.9,
+                  "n": 2,
+                  "predicted": 0.931640625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.0,
+                  "n": 3,
+                  "predicted": 0.08463541666666667,
+                  "observed": 0.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.1,
+                  "n": 3,
+                  "predicted": 0.140625,
+                  "observed": 0.6666666666666666
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.232421875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.4,
+                  "n": 2,
+                  "predicted": 0.427734375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.576171875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.6,
+                  "n": 1,
+                  "predicted": 0.666015625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.7,
+                  "n": 3,
+                  "predicted": 0.7486979166666666,
+                  "observed": 0.6666666666666666
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.0,
+                  "n": 7,
+                  "predicted": 0.041294642857142856,
+                  "observed": 0.0
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.189453125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.20703125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.35546875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.4,
+                  "n": 3,
+                  "predicted": 0.4694010416666667,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 6.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.505859375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 8.5,
+                  "bin": 0.0,
+                  "n": 9,
+                  "predicted": 0.020833333333333332,
+                  "observed": 0.1111111111111111
+                },
+                {
+                  "line": 8.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.173828125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 8.5,
+                  "bin": 0.2,
+                  "n": 4,
+                  "predicted": 0.259765625,
+                  "observed": 0.0
+                }
+              ]
+            }
+          }
         }
       ],
       "latestWeekHoldout": {
@@ -26382,8 +27516,10 @@
           }
         }
       },
-      "latestObservedWeek": 14,
-      "partialWeeks": [],
+      "latestObservedWeek": 15,
+      "partialWeeks": [
+        15
+      ],
       "configurationTunedOnLatestWeek": false,
       "roi": null,
       "closingLineValue": null,
@@ -26441,19 +27577,19 @@
       "evaluation": "Reconstructed historical features; final-corrected public outcomes. Not a point-in-time odds backtest.",
       "aggregate": {
         "rushing_yards": {
-          "n": 1246,
-          "mae": 20.400647697632422,
-          "rmse": 27.477071154473332,
-          "rollingBaselineMae": 20.766867308721242,
-          "crps": 13.80066436596131,
-          "coverage80": 0.8443017656500803,
-          "meanWidth80": 63.13346709470308,
-          "fixedThresholdBrier": 0.12894055854834102,
-          "fixedThresholdLogLoss": 0.39974109328880486,
+          "n": 1252,
+          "mae": 20.35793979632588,
+          "rmse": 27.429866932640905,
+          "rollingBaselineMae": 20.740561767838127,
+          "crps": 13.772293962228794,
+          "coverage80": 0.8442492012779552,
+          "meanWidth80": 63.11357827476039,
+          "fixedThresholdBrier": 0.12876197857597765,
+          "fixedThresholdLogLoss": 0.3992521780896374,
           "probability70Cohort": {
-            "n": 3576,
-            "meanEstimated": 0.8852795765170581,
-            "observedWinRate": 0.8945749440715883,
+            "n": 3593,
+            "meanEstimated": 0.8853293295992207,
+            "observedWinRate": 0.8947954355691623,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -26467,9 +27603,9 @@
             {
               "line": 19.5,
               "bin": 0.1,
-              "n": 77,
-              "predicted": 0.14808238636363635,
-              "observed": 0.11688311688311688
+              "n": 78,
+              "predicted": 0.14768629807692307,
+              "observed": 0.11538461538461539
             },
             {
               "line": 19.5,
@@ -26481,9 +27617,9 @@
             {
               "line": 19.5,
               "bin": 0.3,
-              "n": 135,
-              "predicted": 0.34638310185185184,
-              "observed": 0.3037037037037037
+              "n": 136,
+              "predicted": 0.3463781020220588,
+              "observed": 0.3014705882352941
             },
             {
               "line": 19.5,
@@ -26495,9 +27631,9 @@
             {
               "line": 19.5,
               "bin": 0.5,
-              "n": 159,
-              "predicted": 0.5450815644654088,
-              "observed": 0.5094339622641509
+              "n": 161,
+              "predicted": 0.5449340062111802,
+              "observed": 0.5093167701863354
             },
             {
               "line": 19.5,
@@ -26516,23 +27652,23 @@
             {
               "line": 19.5,
               "bin": 0.8,
-              "n": 166,
-              "predicted": 0.8561746987951807,
-              "observed": 0.8734939759036144
+              "n": 167,
+              "predicted": 0.856217252994012,
+              "observed": 0.874251497005988
             },
             {
               "line": 19.5,
               "bin": 0.9,
-              "n": 177,
-              "predicted": 0.9351165254237288,
-              "observed": 0.9491525423728814
+              "n": 178,
+              "predicted": 0.9349872717696629,
+              "observed": 0.949438202247191
             },
             {
               "line": 39.5,
               "bin": 0.0,
-              "n": 255,
-              "predicted": 0.05544577205882353,
-              "observed": 0.06274509803921569
+              "n": 257,
+              "predicted": 0.055477869649805445,
+              "observed": 0.0622568093385214
             },
             {
               "line": 39.5,
@@ -26544,9 +27680,9 @@
             {
               "line": 39.5,
               "bin": 0.2,
-              "n": 184,
-              "predicted": 0.24417246942934784,
-              "observed": 0.22826086956521738
+              "n": 186,
+              "predicted": 0.24448714717741934,
+              "observed": 0.22580645161290322
             },
             {
               "line": 39.5,
@@ -26572,16 +27708,16 @@
             {
               "line": 39.5,
               "bin": 0.6,
-              "n": 115,
-              "predicted": 0.6481317934782609,
-              "observed": 0.6695652173913044
+              "n": 116,
+              "predicted": 0.6478650323275862,
+              "observed": 0.6724137931034483
             },
             {
               "line": 39.5,
               "bin": 0.7,
-              "n": 111,
-              "predicted": 0.7470615146396397,
-              "observed": 0.7747747747747747
+              "n": 112,
+              "predicted": 0.7471400669642857,
+              "observed": 0.7678571428571429
             },
             {
               "line": 39.5,
@@ -26600,16 +27736,16 @@
             {
               "line": 59.5,
               "bin": 0.0,
-              "n": 602,
-              "predicted": 0.041466595722591364,
-              "observed": 0.03156146179401993
+              "n": 605,
+              "predicted": 0.041441761363636365,
+              "observed": 0.03140495867768595
             },
             {
               "line": 59.5,
               "bin": 0.1,
-              "n": 183,
-              "predicted": 0.1425140881147541,
-              "observed": 0.1366120218579235
+              "n": 184,
+              "predicted": 0.1424507472826087,
+              "observed": 0.1358695652173913
             },
             {
               "line": 59.5,
@@ -26621,9 +27757,9 @@
             {
               "line": 59.5,
               "bin": 0.3,
-              "n": 103,
-              "predicted": 0.3511642900485437,
-              "observed": 0.2815533980582524
+              "n": 104,
+              "predicted": 0.35144981971153844,
+              "observed": 0.27884615384615385
             },
             {
               "line": 59.5,
@@ -26635,9 +27771,9 @@
             {
               "line": 59.5,
               "bin": 0.5,
-              "n": 87,
-              "predicted": 0.5456627155172413,
-              "observed": 0.5287356321839081
+              "n": 88,
+              "predicted": 0.545654296875,
+              "observed": 0.5227272727272727
             },
             {
               "line": 59.5,
@@ -26663,16 +27799,16 @@
             {
               "line": 79.5,
               "bin": 0.0,
-              "n": 797,
-              "predicted": 0.027429520859473023,
-              "observed": 0.02132998745294856
+              "n": 801,
+              "predicted": 0.027392517166042445,
+              "observed": 0.02122347066167291
             },
             {
               "line": 79.5,
               "bin": 0.1,
-              "n": 162,
-              "predicted": 0.14936583719135801,
-              "observed": 0.1419753086419753
+              "n": 163,
+              "predicted": 0.1496716832822086,
+              "observed": 0.1411042944785276
             },
             {
               "line": 79.5,
@@ -26684,9 +27820,9 @@
             {
               "line": 79.5,
               "bin": 0.3,
-              "n": 87,
-              "predicted": 0.3435255028735632,
-              "observed": 0.41379310344827586
+              "n": 88,
+              "predicted": 0.3434170809659091,
+              "observed": 0.4090909090909091
             },
             {
               "line": 79.5,
@@ -26705,19 +27841,19 @@
           ]
         },
         "carries": {
-          "n": 1246,
-          "mae": 3.462310644060995,
-          "rmse": 4.652414641064285,
-          "rollingBaselineMae": 3.5745853397538783,
-          "crps": 2.411300144838483,
-          "coverage80": 0.8739967897271268,
-          "meanWidth80": 11.189085072231142,
-          "fixedThresholdBrier": 0.10563461355757368,
-          "fixedThresholdLogLoss": 0.33118739336954667,
+          "n": 1252,
+          "mae": 3.4523574780351436,
+          "rmse": 4.642686140073822,
+          "rollingBaselineMae": 3.567838125665601,
+          "crps": 2.4055407466218113,
+          "coverage80": 0.8746006389776357,
+          "meanWidth80": 11.184185303514381,
+          "fixedThresholdBrier": 0.10537016048979836,
+          "fixedThresholdLogLoss": 0.3304978818336775,
           "probability70Cohort": {
-            "n": 3914,
-            "meanEstimated": 0.9095903727005621,
-            "observedWinRate": 0.9172202350536536,
+            "n": 3933,
+            "meanEstimated": 0.909647732329011,
+            "observedWinRate": 0.9176201372997712,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -26731,9 +27867,9 @@
             {
               "line": 4.5,
               "bin": 0.1,
-              "n": 101,
-              "predicted": 0.15522509282178218,
-              "observed": 0.21782178217821782
+              "n": 102,
+              "predicted": 0.15513939950980393,
+              "observed": 0.21568627450980393
             },
             {
               "line": 4.5,
@@ -26745,9 +27881,9 @@
             {
               "line": 4.5,
               "bin": 0.3,
-              "n": 137,
-              "predicted": 0.34332230839416056,
-              "observed": 0.35766423357664234
+              "n": 138,
+              "predicted": 0.3431980298913043,
+              "observed": 0.35507246376811596
             },
             {
               "line": 4.5,
@@ -26759,9 +27895,9 @@
             {
               "line": 4.5,
               "bin": 0.5,
-              "n": 131,
-              "predicted": 0.5465022662213741,
-              "observed": 0.5725190839694656
+              "n": 133,
+              "predicted": 0.5468015742481203,
+              "observed": 0.5714285714285714
             },
             {
               "line": 4.5,
@@ -26787,16 +27923,16 @@
             {
               "line": 4.5,
               "bin": 0.9,
-              "n": 333,
-              "predicted": 0.9576353697447447,
-              "observed": 0.96996996996997
+              "n": 335,
+              "predicted": 0.957666744402985,
+              "observed": 0.9701492537313433
             },
             {
               "line": 9.5,
               "bin": 0.0,
-              "n": 416,
-              "predicted": 0.04219876802884615,
-              "observed": 0.038461538461538464
+              "n": 419,
+              "predicted": 0.0421996196300716,
+              "observed": 0.03818615751789976
             },
             {
               "line": 9.5,
@@ -26808,9 +27944,9 @@
             {
               "line": 9.5,
               "bin": 0.2,
-              "n": 109,
-              "predicted": 0.24526949541284404,
-              "observed": 0.23853211009174313
+              "n": 110,
+              "predicted": 0.24524147727272727,
+              "observed": 0.23636363636363636
             },
             {
               "line": 9.5,
@@ -26843,16 +27979,16 @@
             {
               "line": 9.5,
               "bin": 0.7,
-              "n": 115,
-              "predicted": 0.7498471467391304,
-              "observed": 0.8434782608695652
+              "n": 116,
+              "predicted": 0.7499494881465517,
+              "observed": 0.8448275862068966
             },
             {
               "line": 9.5,
               "bin": 0.8,
-              "n": 127,
-              "predicted": 0.8441806102362205,
-              "observed": 0.8661417322834646
+              "n": 128,
+              "predicted": 0.8438720703125,
+              "observed": 0.8671875
             },
             {
               "line": 9.5,
@@ -26864,9 +28000,9 @@
             {
               "line": 14.5,
               "bin": 0.0,
-              "n": 723,
-              "predicted": 0.025806643326417703,
-              "observed": 0.015214384508990318
+              "n": 727,
+              "predicted": 0.0257962947042641,
+              "observed": 0.015130674002751032
             },
             {
               "line": 14.5,
@@ -26885,9 +28021,9 @@
             {
               "line": 14.5,
               "bin": 0.3,
-              "n": 100,
-              "predicted": 0.3498046875,
-              "observed": 0.38
+              "n": 101,
+              "predicted": 0.35018951113861385,
+              "observed": 0.37623762376237624
             },
             {
               "line": 14.5,
@@ -26899,9 +28035,9 @@
             {
               "line": 14.5,
               "bin": 0.5,
-              "n": 70,
-              "predicted": 0.5413504464285714,
-              "observed": 0.7
+              "n": 71,
+              "predicted": 0.5415107834507042,
+              "observed": 0.704225352112676
             },
             {
               "line": 14.5,
@@ -26927,23 +28063,23 @@
             {
               "line": 19.5,
               "bin": 0.0,
-              "n": 921,
-              "predicted": 0.018305510314875137,
-              "observed": 0.021715526601520086
+              "n": 925,
+              "predicted": 0.01824535472972973,
+              "observed": 0.021621621621621623
             },
             {
               "line": 19.5,
               "bin": 0.1,
-              "n": 171,
-              "predicted": 0.14772934941520469,
-              "observed": 0.15204678362573099
+              "n": 172,
+              "predicted": 0.14768804505813954,
+              "observed": 0.1511627906976744
             },
             {
               "line": 19.5,
               "bin": 0.2,
-              "n": 84,
-              "predicted": 0.24174572172619047,
-              "observed": 0.27380952380952384
+              "n": 85,
+              "predicted": 0.24142922794117647,
+              "observed": 0.27058823529411763
             },
             {
               "line": 19.5,
@@ -26969,42 +28105,42 @@
           ]
         },
         "rushing_tds": {
-          "n": 1246,
-          "mae": 0.3836401484751204,
-          "rmse": 0.5449812126457696,
-          "rollingBaselineMae": 0.3767255216693419,
-          "crps": 0.21181818072715503,
-          "coverage80": 0.9534510433386838,
-          "meanWidth80": 0.9173354735152491,
-          "fixedThresholdBrier": 0.10119008329094509,
-          "fixedThresholdLogLoss": 0.32640650803126076,
+          "n": 1252,
+          "mae": 0.383541021865016,
+          "rmse": 0.5445316364197904,
+          "rollingBaselineMae": 0.3767838125665602,
+          "crps": 0.2116094625795992,
+          "coverage80": 0.9536741214057508,
+          "meanWidth80": 0.9176517571884988,
+          "fixedThresholdBrier": 0.10110809703985342,
+          "fixedThresholdLogLoss": 0.3261214616258566,
           "probability70Cohort": {
-            "n": 2155,
-            "meanEstimated": 0.9092299883990719,
-            "observedWinRate": 0.9011600928074246,
+            "n": 2166,
+            "meanEstimated": 0.9091760806209603,
+            "observedWinRate": 0.9012003693444137,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
             {
               "line": 0.5,
               "bin": 0.0,
-              "n": 243,
-              "predicted": 0.06980613425925926,
-              "observed": 0.07818930041152264
+              "n": 244,
+              "predicted": 0.06974417264344263,
+              "observed": 0.0778688524590164
             },
             {
               "line": 0.5,
               "bin": 0.1,
-              "n": 408,
-              "predicted": 0.14734604779411764,
-              "observed": 0.15931372549019607
+              "n": 409,
+              "predicted": 0.14733916564792177,
+              "observed": 0.15892420537897312
             },
             {
               "line": 0.5,
               "bin": 0.2,
-              "n": 258,
-              "predicted": 0.24859193313953487,
-              "observed": 0.2751937984496124
+              "n": 261,
+              "predicted": 0.24842852011494254,
+              "observed": 0.27586206896551724
             },
             {
               "line": 0.5,
@@ -27016,9 +28152,9 @@
             {
               "line": 0.5,
               "bin": 0.4,
-              "n": 104,
-              "predicted": 0.44189453125,
-              "observed": 0.46153846153846156
+              "n": 105,
+              "predicted": 0.442094494047619,
+              "observed": 0.45714285714285713
             },
             {
               "line": 0.5,
@@ -27037,16 +28173,16 @@
             {
               "line": 1.5,
               "bin": 0.0,
-              "n": 1106,
-              "predicted": 0.03094625904159132,
-              "observed": 0.029837251356238697
+              "n": 1111,
+              "predicted": 0.030907192281728172,
+              "observed": 0.0297029702970297
             },
             {
               "line": 1.5,
               "bin": 0.1,
-              "n": 125,
-              "predicted": 0.133921875,
-              "observed": 0.184
+              "n": 126,
+              "predicted": 0.13366505456349206,
+              "observed": 0.18253968253968253
             },
             {
               "line": 1.5,
@@ -35276,6 +36412,322 @@
               ]
             }
           }
+        },
+        {
+          "week": 15,
+          "trainRows": 8896,
+          "testRows": 6,
+          "metrics": {
+            "rushing_yards": {
+              "n": 6,
+              "mae": 11.488932291666666,
+              "rmse": 14.634171482028405,
+              "rollingBaselineMae": 15.277777777777777,
+              "crps": 7.880706787109375,
+              "coverage80": 0.8333333333333334,
+              "meanWidth80": 58.98333333333334,
+              "fixedThresholdBrier": 0.09167687098185222,
+              "fixedThresholdLogLoss": 0.29772078839585536,
+              "probability70Cohort": {
+                "n": 17,
+                "meanEstimated": 0.8957950367647058,
+                "observedWinRate": 0.9411764705882353,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 19.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.1171875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.345703125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.5,
+                  "n": 2,
+                  "predicted": 0.533203125,
+                  "observed": 0.5
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.86328125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.9,
+                  "n": 1,
+                  "predicted": 0.912109375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.0,
+                  "n": 2,
+                  "predicted": 0.0595703125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.2,
+                  "n": 2,
+                  "predicted": 0.2734375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.6,
+                  "n": 1,
+                  "predicted": 0.6171875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.7,
+                  "n": 1,
+                  "predicted": 0.755859375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.0,
+                  "n": 3,
+                  "predicted": 0.036458333333333336,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.130859375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.380859375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 59.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.544921875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.0,
+                  "n": 4,
+                  "predicted": 0.02001953125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.19921875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 79.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.333984375,
+                  "observed": 0.0
+                }
+              ]
+            },
+            "carries": {
+              "n": 6,
+              "mae": 1.3854166666666667,
+              "rmse": 1.6660667611339404,
+              "rollingBaselineMae": 2.1666666666666665,
+              "crps": 1.2095057169596355,
+              "coverage80": 1.0,
+              "meanWidth80": 10.166666666666666,
+              "fixedThresholdBrier": 0.050452073415120445,
+              "fixedThresholdLogLoss": 0.18730931955150407,
+              "probability70Cohort": {
+                "n": 19,
+                "meanEstimated": 0.9214638157894737,
+                "observedWinRate": 1.0,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 4.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.146484375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.326171875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.5,
+                  "n": 2,
+                  "predicted": 0.56640625,
+                  "observed": 0.5
+                },
+                {
+                  "line": 4.5,
+                  "bin": 0.9,
+                  "n": 2,
+                  "predicted": 0.962890625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 9.5,
+                  "bin": 0.0,
+                  "n": 3,
+                  "predicted": 0.042317708333333336,
+                  "observed": 0.0
+                },
+                {
+                  "line": 9.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.2421875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 9.5,
+                  "bin": 0.7,
+                  "n": 1,
+                  "predicted": 0.76171875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 9.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.8046875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 14.5,
+                  "bin": 0.0,
+                  "n": 4,
+                  "predicted": 0.02392578125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 14.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.388671875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 14.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.552734375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.0,
+                  "n": 4,
+                  "predicted": 0.00439453125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.140625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.21484375,
+                  "observed": 0.0
+                }
+              ]
+            },
+            "rushing_tds": {
+              "n": 6,
+              "mae": 0.3629557291666667,
+              "rmse": 0.4413565548629677,
+              "rollingBaselineMae": 0.3888888888888889,
+              "crps": 0.16826566060384116,
+              "coverage80": 1.0,
+              "meanWidth80": 0.983333333333339,
+              "fixedThresholdBrier": 0.08408228556315105,
+              "fixedThresholdLogLoss": 0.2669268247702622,
+              "probability70Cohort": {
+                "n": 11,
+                "meanEstimated": 0.8986150568181818,
+                "observedWinRate": 0.9090909090909091,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 0.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.0546875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.14453125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.2,
+                  "n": 3,
+                  "predicted": 0.234375,
+                  "observed": 0.3333333333333333
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.462890625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.0,
+                  "n": 5,
+                  "predicted": 0.022265625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.1015625,
+                  "observed": 0.0
+                }
+              ]
+            }
+          }
         }
       ],
       "latestWeekHoldout": {
@@ -35881,8 +37333,10 @@
           }
         }
       },
-      "latestObservedWeek": 14,
-      "partialWeeks": [],
+      "latestObservedWeek": 15,
+      "partialWeeks": [
+        15
+      ],
       "configurationTunedOnLatestWeek": false,
       "roi": null,
       "closingLineValue": null,
@@ -35909,19 +37363,19 @@
       "evaluation": "Reconstructed historical features; final-corrected public outcomes. Not a point-in-time odds backtest.",
       "aggregate": {
         "passing_yards": {
-          "n": 433,
-          "mae": 65.33746211027713,
-          "rmse": 81.57361916954095,
-          "rollingBaselineMae": 70.3816012317167,
-          "crps": 45.164709853244986,
-          "coverage80": 0.8221709006928406,
-          "meanWidth80": 208.4189376443418,
-          "fixedThresholdBrier": 0.16265793595523262,
-          "fixedThresholdLogLoss": 0.4928864140151958,
+          "n": 436,
+          "mae": 65.47354769925458,
+          "rmse": 81.59872030354444,
+          "rollingBaselineMae": 70.30940366972476,
+          "crps": 45.16210710892984,
+          "coverage80": 0.823394495412844,
+          "meanWidth80": 208.4311926605505,
+          "fixedThresholdBrier": 0.1630192940388251,
+          "fixedThresholdLogLoss": 0.4937100496541064,
           "probability70Cohort": {
-            "n": 1071,
-            "meanEstimated": 0.8536378092903828,
-            "observedWinRate": 0.8571428571428571,
+            "n": 1079,
+            "meanEstimated": 0.8538867006487488,
+            "observedWinRate": 0.8563484708063022,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -35935,9 +37389,9 @@
             {
               "line": 174.5,
               "bin": 0.2,
-              "n": 16,
-              "predicted": 0.24267578125,
-              "observed": 0.1875
+              "n": 17,
+              "predicted": 0.24092371323529413,
+              "observed": 0.17647058823529413
             },
             {
               "line": 174.5,
@@ -35963,9 +37417,9 @@
             {
               "line": 174.5,
               "bin": 0.6,
-              "n": 91,
-              "predicted": 0.6577738667582418,
-              "observed": 0.7032967032967034
+              "n": 92,
+              "predicted": 0.6576936141304348,
+              "observed": 0.7065217391304348
             },
             {
               "line": 174.5,
@@ -35977,9 +37431,9 @@
             {
               "line": 174.5,
               "bin": 0.8,
-              "n": 110,
-              "predicted": 0.848046875,
-              "observed": 0.8636363636363636
+              "n": 111,
+              "predicted": 0.8480785472972973,
+              "observed": 0.8648648648648649
             },
             {
               "line": 174.5,
@@ -35998,9 +37452,9 @@
             {
               "line": 224.5,
               "bin": 0.1,
-              "n": 26,
-              "predicted": 0.13837139423076922,
-              "observed": 0.07692307692307693
+              "n": 27,
+              "predicted": 0.1378761574074074,
+              "observed": 0.07407407407407407
             },
             {
               "line": 224.5,
@@ -36019,16 +37473,16 @@
             {
               "line": 224.5,
               "bin": 0.4,
-              "n": 95,
-              "predicted": 0.4498560855263158,
-              "observed": 0.45263157894736844
+              "n": 96,
+              "predicted": 0.4497273763020833,
+              "observed": 0.4583333333333333
             },
             {
               "line": 224.5,
               "bin": 0.5,
-              "n": 93,
-              "predicted": 0.5519363239247311,
-              "observed": 0.5913978494623656
+              "n": 94,
+              "predicted": 0.5523188164893617,
+              "observed": 0.5957446808510638
             },
             {
               "line": 224.5,
@@ -36047,16 +37501,16 @@
             {
               "line": 274.5,
               "bin": 0.0,
-              "n": 54,
-              "predicted": 0.061089409722222224,
-              "observed": 0.07407407407407407
+              "n": 55,
+              "predicted": 0.060866477272727273,
+              "observed": 0.07272727272727272
             },
             {
               "line": 274.5,
               "bin": 0.1,
-              "n": 133,
-              "predicted": 0.15736607142857142,
-              "observed": 0.13533834586466165
+              "n": 134,
+              "predicted": 0.15754722481343283,
+              "observed": 0.1417910447761194
             },
             {
               "line": 274.5,
@@ -36068,9 +37522,9 @@
             {
               "line": 274.5,
               "bin": 0.3,
-              "n": 106,
-              "predicted": 0.34743514150943394,
-              "observed": 0.4716981132075472
+              "n": 107,
+              "predicted": 0.34730943341121495,
+              "observed": 0.4766355140186916
             },
             {
               "line": 274.5,
@@ -36089,16 +37543,16 @@
             {
               "line": 324.5,
               "bin": 0.0,
-              "n": 278,
-              "predicted": 0.05377416816546762,
-              "observed": 0.0539568345323741
+              "n": 280,
+              "predicted": 0.05362025669642857,
+              "observed": 0.05357142857142857
             },
             {
               "line": 324.5,
               "bin": 0.1,
-              "n": 143,
-              "predicted": 0.14107572115384615,
-              "observed": 0.14685314685314685
+              "n": 144,
+              "predicted": 0.1409369574652778,
+              "observed": 0.1527777777777778
             },
             {
               "line": 324.5,
@@ -36110,19 +37564,19 @@
           ]
         },
         "attempts": {
-          "n": 433,
-          "mae": 7.7927702800230945,
-          "rmse": 10.179316294105762,
-          "rollingBaselineMae": 8.800846805234796,
-          "crps": 5.50818385593335,
-          "coverage80": 0.8244803695150116,
-          "meanWidth80": 25.096766743648963,
-          "fixedThresholdBrier": 0.17751078352366528,
-          "fixedThresholdLogLoss": 0.5336426261507538,
+          "n": 436,
+          "mae": 7.806537593176605,
+          "rmse": 10.189384604755952,
+          "rollingBaselineMae": 8.807186544342509,
+          "crps": 5.51127553642343,
+          "coverage80": 0.823394495412844,
+          "meanWidth80": 25.08922018348624,
+          "fixedThresholdBrier": 0.177446030695504,
+          "fixedThresholdLogLoss": 0.53350413821346,
           "probability70Cohort": {
-            "n": 1028,
-            "meanEstimated": 0.8197216226896887,
-            "observedWinRate": 0.8287937743190662,
+            "n": 1037,
+            "meanEstimated": 0.8198717755544841,
+            "observedWinRate": 0.8283510125361621,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -36136,9 +37590,9 @@
             {
               "line": 24.5,
               "bin": 0.2,
-              "n": 13,
-              "predicted": 0.2420372596153846,
-              "observed": 0.23076923076923078
+              "n": 14,
+              "predicted": 0.24009486607142858,
+              "observed": 0.21428571428571427
             },
             {
               "line": 24.5,
@@ -36171,16 +37625,16 @@
             {
               "line": 24.5,
               "bin": 0.7,
-              "n": 135,
-              "predicted": 0.7588541666666667,
-              "observed": 0.7925925925925926
+              "n": 136,
+              "predicted": 0.7586023667279411,
+              "observed": 0.7941176470588235
             },
             {
               "line": 24.5,
               "bin": 0.8,
-              "n": 124,
-              "predicted": 0.8512159778225806,
-              "observed": 0.8870967741935484
+              "n": 125,
+              "predicted": 0.85096875,
+              "observed": 0.888
             },
             {
               "line": 24.5,
@@ -36192,9 +37646,9 @@
             {
               "line": 29.5,
               "bin": 0.1,
-              "n": 26,
-              "predicted": 0.14393028846153846,
-              "observed": 0.15384615384615385
+              "n": 27,
+              "predicted": 0.14388020833333334,
+              "observed": 0.14814814814814814
             },
             {
               "line": 29.5,
@@ -36220,9 +37674,9 @@
             {
               "line": 29.5,
               "bin": 0.5,
-              "n": 131,
-              "predicted": 0.5535096612595419,
-              "observed": 0.5572519083969466
+              "n": 133,
+              "predicted": 0.5533952067669173,
+              "observed": 0.5639097744360902
             },
             {
               "line": 29.5,
@@ -36248,9 +37702,9 @@
             {
               "line": 34.5,
               "bin": 0.0,
-              "n": 19,
-              "predicted": 0.07432154605263158,
-              "observed": 0.10526315789473684
+              "n": 20,
+              "predicted": 0.07431640625,
+              "observed": 0.1
             },
             {
               "line": 34.5,
@@ -36262,16 +37716,16 @@
             {
               "line": 34.5,
               "bin": 0.2,
-              "n": 118,
-              "predicted": 0.2544028072033898,
-              "observed": 0.211864406779661
+              "n": 119,
+              "predicted": 0.25462841386554624,
+              "observed": 0.2184873949579832
             },
             {
               "line": 34.5,
               "bin": 0.3,
-              "n": 134,
-              "predicted": 0.3440123600746269,
-              "observed": 0.3358208955223881
+              "n": 135,
+              "predicted": 0.34399594907407405,
+              "observed": 0.3333333333333333
             },
             {
               "line": 34.5,
@@ -36297,16 +37751,16 @@
             {
               "line": 39.5,
               "bin": 0.0,
-              "n": 80,
-              "predicted": 0.0733154296875,
-              "observed": 0.1
+              "n": 81,
+              "predicted": 0.07277199074074074,
+              "observed": 0.09876543209876543
             },
             {
               "line": 39.5,
               "bin": 0.1,
-              "n": 237,
-              "predicted": 0.14474551687763712,
-              "observed": 0.1350210970464135
+              "n": 239,
+              "predicted": 0.1446620031380753,
+              "observed": 0.13807531380753138
             },
             {
               "line": 39.5,
@@ -36325,19 +37779,19 @@
           ]
         },
         "completions": {
-          "n": 433,
-          "mae": 5.325905744803695,
-          "rmse": 6.804066477467591,
-          "rollingBaselineMae": 5.830254041570439,
-          "crps": 3.7328424079313565,
-          "coverage80": 0.859122401847575,
-          "meanWidth80": 17.54849884526559,
-          "fixedThresholdBrier": 0.14627306235579915,
-          "fixedThresholdLogLoss": 0.4525401572903031,
+          "n": 436,
+          "mae": 5.33685582712156,
+          "rmse": 6.809861513359898,
+          "rollingBaselineMae": 5.8306574923547405,
+          "crps": 3.7341244286353437,
+          "coverage80": 0.8577981651376146,
+          "meanWidth80": 17.550917431192662,
+          "fixedThresholdBrier": 0.1460295182849289,
+          "fixedThresholdLogLoss": 0.45186256421005694,
           "probability70Cohort": {
-            "n": 1207,
-            "meanEstimated": 0.862358896023198,
-            "observedWinRate": 0.8732394366197183,
+            "n": 1217,
+            "meanEstimated": 0.8623793138866064,
+            "observedWinRate": 0.8734593262119967,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
@@ -36351,9 +37805,9 @@
             {
               "line": 14.5,
               "bin": 0.2,
-              "n": 20,
-              "predicted": 0.24658203125,
-              "observed": 0.2
+              "n": 21,
+              "predicted": 0.24600074404761904,
+              "observed": 0.19047619047619047
             },
             {
               "line": 14.5,
@@ -36386,16 +37840,16 @@
             {
               "line": 14.5,
               "bin": 0.7,
-              "n": 88,
-              "predicted": 0.7611416903409091,
-              "observed": 0.7386363636363636
+              "n": 89,
+              "predicted": 0.7611701193820225,
+              "observed": 0.7415730337078652
             },
             {
               "line": 14.5,
               "bin": 0.8,
-              "n": 162,
-              "predicted": 0.8499590084876543,
-              "observed": 0.8580246913580247
+              "n": 163,
+              "predicted": 0.8501845283742331,
+              "observed": 0.8588957055214724
             },
             {
               "line": 14.5,
@@ -36414,9 +37868,9 @@
             {
               "line": 19.5,
               "bin": 0.1,
-              "n": 23,
-              "predicted": 0.14495584239130435,
-              "observed": 0.08695652173913043
+              "n": 24,
+              "predicted": 0.14388020833333334,
+              "observed": 0.08333333333333333
             },
             {
               "line": 19.5,
@@ -36435,16 +37889,16 @@
             {
               "line": 19.5,
               "bin": 0.4,
-              "n": 89,
-              "predicted": 0.4572287570224719,
-              "observed": 0.4943820224719101
+              "n": 90,
+              "predicted": 0.4573567708333333,
+              "observed": 0.5
             },
             {
               "line": 19.5,
               "bin": 0.5,
-              "n": 103,
-              "predicted": 0.5515587075242718,
-              "observed": 0.49514563106796117
+              "n": 104,
+              "predicted": 0.5519643930288461,
+              "observed": 0.5
             },
             {
               "line": 19.5,
@@ -36470,23 +37924,23 @@
             {
               "line": 24.5,
               "bin": 0.0,
-              "n": 49,
-              "predicted": 0.06465242346938775,
-              "observed": 0.04081632653061224
+              "n": 50,
+              "predicted": 0.0642578125,
+              "observed": 0.04
             },
             {
               "line": 24.5,
               "bin": 0.1,
-              "n": 147,
-              "predicted": 0.1578576743197279,
-              "observed": 0.1360544217687075
+              "n": 148,
+              "predicted": 0.15805796030405406,
+              "observed": 0.14189189189189189
             },
             {
               "line": 24.5,
               "bin": 0.2,
-              "n": 127,
-              "predicted": 0.24320250984251968,
-              "observed": 0.2125984251968504
+              "n": 128,
+              "predicted": 0.2433929443359375,
+              "observed": 0.2109375
             },
             {
               "line": 24.5,
@@ -36505,16 +37959,16 @@
             {
               "line": 29.5,
               "bin": 0.0,
-              "n": 331,
-              "predicted": 0.047341153700906344,
-              "observed": 0.04833836858006042
+              "n": 333,
+              "predicted": 0.04719758821321322,
+              "observed": 0.04804804804804805
             },
             {
               "line": 29.5,
               "bin": 0.1,
-              "n": 99,
-              "predicted": 0.13166824494949494,
-              "observed": 0.15151515151515152
+              "n": 100,
+              "predicted": 0.1313671875,
+              "observed": 0.15
             },
             {
               "line": 29.5,
@@ -36526,28 +37980,28 @@
           ]
         },
         "passing_tds": {
-          "n": 433,
-          "mae": 0.9006612658775982,
-          "rmse": 1.1239832158856768,
-          "rollingBaselineMae": 0.9474980754426482,
-          "crps": 0.6013684790349172,
-          "coverage80": 0.9214780600461894,
-          "meanWidth80": 2.6628175519630495,
-          "fixedThresholdBrier": 0.18116207577982163,
-          "fixedThresholdLogLoss": 0.5424848809376678,
+          "n": 436,
+          "mae": 0.8998306694380734,
+          "rmse": 1.1222262743831504,
+          "rollingBaselineMae": 0.9451834862385322,
+          "crps": 0.6002039690630152,
+          "coverage80": 0.9220183486238532,
+          "meanWidth80": 2.6605504587155973,
+          "fixedThresholdBrier": 0.18089820850150665,
+          "fixedThresholdLogLoss": 0.5416669556967704,
           "probability70Cohort": {
-            "n": 826,
-            "meanEstimated": 0.8251882188256658,
-            "observedWinRate": 0.801452784503632,
+            "n": 833,
+            "meanEstimated": 0.8252597914165666,
+            "observedWinRate": 0.801920768307323,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
             {
               "line": 0.5,
               "bin": 0.2,
-              "n": 17,
-              "predicted": 0.2590762867647059,
-              "observed": 0.17647058823529413
+              "n": 18,
+              "predicted": 0.2603081597222222,
+              "observed": 0.16666666666666666
             },
             {
               "line": 0.5,
@@ -36580,16 +38034,16 @@
             {
               "line": 0.5,
               "bin": 0.7,
-              "n": 134,
-              "predicted": 0.7504518423507462,
-              "observed": 0.746268656716418
+              "n": 135,
+              "predicted": 0.7501736111111111,
+              "observed": 0.7481481481481481
             },
             {
               "line": 0.5,
               "bin": 0.8,
-              "n": 134,
-              "predicted": 0.8439103311567164,
-              "observed": 0.8432835820895522
+              "n": 135,
+              "predicted": 0.8442274305555556,
+              "observed": 0.8444444444444444
             },
             {
               "line": 0.5,
@@ -36608,9 +38062,9 @@
             {
               "line": 1.5,
               "bin": 0.1,
-              "n": 30,
-              "predicted": 0.14134114583333332,
-              "observed": 0.13333333333333333
+              "n": 31,
+              "predicted": 0.14018397177419356,
+              "observed": 0.12903225806451613
             },
             {
               "line": 1.5,
@@ -36622,9 +38076,9 @@
             {
               "line": 1.5,
               "bin": 0.3,
-              "n": 100,
-              "predicted": 0.34734375,
-              "observed": 0.25
+              "n": 101,
+              "predicted": 0.34728883044554454,
+              "observed": 0.25742574257425743
             },
             {
               "line": 1.5,
@@ -36643,16 +38097,16 @@
             {
               "line": 1.5,
               "bin": 0.6,
-              "n": 9,
-              "predicted": 0.6276041666666666,
-              "observed": 0.5555555555555556
+              "n": 10,
+              "predicted": 0.626171875,
+              "observed": 0.6
             },
             {
               "line": 2.5,
               "bin": 0.0,
-              "n": 158,
-              "predicted": 0.05483583860759494,
-              "observed": 0.08860759493670886
+              "n": 160,
+              "predicted": 0.05472412109375,
+              "observed": 0.0875
             },
             {
               "line": 2.5,
@@ -36664,9 +38118,9 @@
             {
               "line": 2.5,
               "bin": 0.2,
-              "n": 137,
-              "predicted": 0.2430001140510949,
-              "observed": 0.291970802919708
+              "n": 138,
+              "predicted": 0.24330559329710144,
+              "observed": 0.2971014492753623
             },
             {
               "line": 2.5,
@@ -36678,28 +38132,28 @@
           ]
         },
         "passing_interceptions": {
-          "n": 433,
-          "mae": 0.6491141021939953,
-          "rmse": 0.7796325997312162,
-          "rollingBaselineMae": 0.6553502694380292,
-          "crps": 0.38772269374503826,
-          "coverage80": 0.9699769053117783,
-          "meanWidth80": 1.9048498845265591,
-          "fixedThresholdBrier": 0.18027408238646614,
-          "fixedThresholdLogLoss": 0.537552514919871,
+          "n": 436,
+          "mae": 0.6475057339449541,
+          "rmse": 0.7777646438480736,
+          "rollingBaselineMae": 0.6546636085626911,
+          "crps": 0.3864135392215274,
+          "coverage80": 0.9701834862385321,
+          "meanWidth80": 1.9032110091743122,
+          "fixedThresholdBrier": 0.17970859457593447,
+          "fixedThresholdLogLoss": 0.5361648165749283,
           "probability70Cohort": {
-            "n": 459,
-            "meanEstimated": 0.8494944852941176,
-            "observedWinRate": 0.8583877995642701,
+            "n": 463,
+            "meanEstimated": 0.849474385799136,
+            "observedWinRate": 0.8596112311015118,
             "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
           },
           "reliability": [
             {
               "line": 0.5,
               "bin": 0.2,
-              "n": 26,
-              "predicted": 0.24421574519230768,
-              "observed": 0.15384615384615385
+              "n": 27,
+              "predicted": 0.2449363425925926,
+              "observed": 0.14814814814814814
             },
             {
               "line": 0.5,
@@ -36711,9 +38165,9 @@
             {
               "line": 0.5,
               "bin": 0.4,
-              "n": 249,
-              "predicted": 0.4611022213855422,
-              "observed": 0.4779116465863454
+              "n": 251,
+              "predicted": 0.4610153137450199,
+              "observed": 0.47808764940239046
             },
             {
               "line": 0.5,
@@ -36725,16 +38179,16 @@
             {
               "line": 1.5,
               "bin": 0.0,
-              "n": 41,
-              "predicted": 0.072265625,
-              "observed": 0.07317073170731707
+              "n": 42,
+              "predicted": 0.07259114583333333,
+              "observed": 0.07142857142857142
             },
             {
               "line": 1.5,
               "bin": 0.1,
-              "n": 372,
-              "predicted": 0.14917779737903225,
-              "observed": 0.13709677419354838
+              "n": 374,
+              "predicted": 0.14907983790106952,
+              "observed": 0.13636363636363635
             },
             {
               "line": 1.5,
@@ -46728,6 +48182,416 @@
               ]
             }
           }
+        },
+        {
+          "week": 15,
+          "trainRows": 3134,
+          "testRows": 3,
+          "metrics": {
+            "passing_yards": {
+              "n": 3,
+              "mae": 85.115234375,
+              "rmse": 85.1440730450029,
+              "rollingBaselineMae": 59.88888888888889,
+              "crps": 44.786444346110024,
+              "coverage80": 1.0,
+              "meanWidth80": 210.20000000000002,
+              "fixedThresholdBrier": 0.21517531077067056,
+              "fixedThresholdLogLoss": 0.6125881268702124,
+              "probability70Cohort": {
+                "n": 8,
+                "meanEstimated": 0.88720703125,
+                "observedWinRate": 0.75,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 174.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.212890625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 174.5,
+                  "bin": 0.6,
+                  "n": 1,
+                  "predicted": 0.650390625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 174.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.8515625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 224.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 224.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.4375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 224.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.587890625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 274.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.048828125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 274.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.181640625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 274.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.333984375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 324.5,
+                  "bin": 0.0,
+                  "n": 2,
+                  "predicted": 0.0322265625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 324.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.12109375,
+                  "observed": 1.0
+                }
+              ]
+            },
+            "attempts": {
+              "n": 3,
+              "mae": 9.793619791666666,
+              "rmse": 11.550896453196922,
+              "rollingBaselineMae": 9.722222222222221,
+              "crps": 5.957508087158203,
+              "coverage80": 0.6666666666666666,
+              "meanWidth80": 24.0,
+              "fixedThresholdBrier": 0.16810003916422525,
+              "fixedThresholdLogLoss": 0.513515712597398,
+              "probability70Cohort": {
+                "n": 9,
+                "meanEstimated": 0.8370225694444444,
+                "observedWinRate": 0.7777777777777778,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 24.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.21484375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 24.5,
+                  "bin": 0.7,
+                  "n": 1,
+                  "predicted": 0.724609375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 24.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.8203125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 29.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.142578125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 29.5,
+                  "bin": 0.5,
+                  "n": 2,
+                  "predicted": 0.5458984375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 34.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.07421875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 34.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.28125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 34.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.341796875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.029296875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 39.5,
+                  "bin": 0.1,
+                  "n": 2,
+                  "predicted": 0.134765625,
+                  "observed": 0.5
+                }
+              ]
+            },
+            "completions": {
+              "n": 3,
+              "mae": 6.917317708333333,
+              "rmse": 7.600074510041783,
+              "rollingBaselineMae": 5.888888888888888,
+              "crps": 3.9191627502441406,
+              "coverage80": 0.6666666666666666,
+              "meanWidth80": 17.900000000000023,
+              "fixedThresholdBrier": 0.11087799072265625,
+              "fixedThresholdLogLoss": 0.35406329629453137,
+              "probability70Cohort": {
+                "n": 10,
+                "meanEstimated": 0.86484375,
+                "observedWinRate": 0.9,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 14.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.234375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 14.5,
+                  "bin": 0.7,
+                  "n": 1,
+                  "predicted": 0.763671875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 14.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.88671875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.119140625,
+                  "observed": 0.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.4,
+                  "n": 1,
+                  "predicted": 0.46875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 19.5,
+                  "bin": 0.5,
+                  "n": 1,
+                  "predicted": 0.59375,
+                  "observed": 1.0
+                },
+                {
+                  "line": 24.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.044921875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 24.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.1875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 24.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.267578125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 29.5,
+                  "bin": 0.0,
+                  "n": 2,
+                  "predicted": 0.0234375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 29.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.1015625,
+                  "observed": 0.0
+                }
+              ]
+            },
+            "passing_tds": {
+              "n": 3,
+              "mae": 0.7799479166666666,
+              "rmse": 0.8305337291331789,
+              "rollingBaselineMae": 0.611111111111111,
+              "crps": 0.43212636311848956,
+              "coverage80": 1.0,
+              "meanWidth80": 2.3333333333333335,
+              "fixedThresholdBrier": 0.14281336466471353,
+              "fixedThresholdLogLoss": 0.4236130792605788,
+              "probability70Cohort": {
+                "n": 7,
+                "meanEstimated": 0.8337053571428571,
+                "observedWinRate": 0.8571428571428571,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 0.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.28125,
+                  "observed": 0.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.7,
+                  "n": 1,
+                  "predicted": 0.712890625,
+                  "observed": 1.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.8,
+                  "n": 1,
+                  "predicted": 0.88671875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.1,
+                  "n": 1,
+                  "predicted": 0.10546875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.3,
+                  "n": 1,
+                  "predicted": 0.341796875,
+                  "observed": 1.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.6,
+                  "n": 1,
+                  "predicted": 0.61328125,
+                  "observed": 1.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.0,
+                  "n": 2,
+                  "predicted": 0.0458984375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 2.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.28515625,
+                  "observed": 1.0
+                }
+              ]
+            },
+            "passing_interceptions": {
+              "n": 3,
+              "mae": 0.4153645833333333,
+              "rmse": 0.4301518560966411,
+              "rollingBaselineMae": 0.5555555555555556,
+              "crps": 0.19745890299479166,
+              "coverage80": 1.0,
+              "meanWidth80": 1.6666666666666667,
+              "fixedThresholdBrier": 0.09808985392252605,
+              "fixedThresholdLogLoss": 0.33587368878819784,
+              "probability70Cohort": {
+                "n": 4,
+                "meanEstimated": 0.84716796875,
+                "observedWinRate": 1.0,
+                "scope": "Pooled fixed thresholds, both sides; not actual historical sportsbook wagers."
+              },
+              "reliability": [
+                {
+                  "line": 0.5,
+                  "bin": 0.2,
+                  "n": 1,
+                  "predicted": 0.263671875,
+                  "observed": 0.0
+                },
+                {
+                  "line": 0.5,
+                  "bin": 0.4,
+                  "n": 2,
+                  "predicted": 0.4501953125,
+                  "observed": 0.5
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.0,
+                  "n": 1,
+                  "predicted": 0.0859375,
+                  "observed": 0.0
+                },
+                {
+                  "line": 1.5,
+                  "bin": 0.1,
+                  "n": 2,
+                  "predicted": 0.130859375,
+                  "observed": 0.0
+                }
+              ]
+            }
+          }
         }
       ],
       "latestWeekHoldout": {
@@ -47448,8 +49312,10 @@
           }
         }
       },
-      "latestObservedWeek": 14,
-      "partialWeeks": [],
+      "latestObservedWeek": 15,
+      "partialWeeks": [
+        15
+      ],
       "configurationTunedOnLatestWeek": false,
       "roi": null,
       "closingLineValue": null,
