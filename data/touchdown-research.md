@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-19T21:30:01.143129+00:00
+Generated 2026-12-19T22:04:58.191394+00:00
 Current-season tests: 3907; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -8,21 +8,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## SEA at PHI
 2026-12-19T22:00:00+00:00
-### 1. Red zone & opportunity
-- Zach Charbonnet (SEA RB): 21 RZ carries, 1 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.00, actual TD 3.
-- Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.97, actual TD 5.
-- DeVonta Smith (PHI WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.27, actual TD 3.
-### 2. Position matchup & leverage
-- PHI: opponent RZ EPA -0.17007566376485167; pass EPA -0.08361269614519308; rush EPA -0.043595029102971875. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- SEA: opponent RZ EPA 0.09467773243545682; pass EPA 0.08508508543011813; rush EPA 0.03110977030734508. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- PHI: recent RZ pass rate 0.5294117647058824, RZ pass-over-expected -16.982340812683105 percentage points, neutral seconds/play 30.78125. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- SEA: recent RZ pass rate 0.3111111111111111, RZ pass-over-expected -19.032085753149456 percentage points, neutral seconds/play 33.24096385542169. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Zach Charbonnet — Core research · highest estimated probability**: estimated ATTD 50.8%; fair odds -103; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 36.5%; fair odds 174; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **DeVonta Smith — Additional research candidate**: estimated ATTD 36.0%; fair odds 178; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CHI at BUF
 2026-12-20T01:20:00+00:00
