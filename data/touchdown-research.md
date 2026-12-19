@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-19T06:13:58.770342+00:00
+Generated 2026-12-19T11:53:14.862733+00:00
 Current-season tests: 3907; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -31,7 +31,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Kyle Monangai (CHI RB): 9 RZ carries, 0 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.51, actual TD 3.
 - D'Andre Swift (CHI RB): 3 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.19, actual TD 2.
 ### 2. Position matchup & leverage
-- BUF: opponent RZ EPA 0.01073447957089897; pass EPA -0.15296324988579876; rush EPA 0.02730720290231863. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- BUF: opponent RZ EPA 0.01073447957089897; pass EPA -0.15296324988579874; rush EPA 0.02730720290231863. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CHI: opponent RZ EPA -0.26755987642863827; pass EPA -0.10899350075910398; rush EPA 0.03956046563992285. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -86,7 +86,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Parker Washington (JAX WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.06, actual TD 0.
 ### 2. Position matchup & leverage
 - HOU: opponent RZ EPA -0.08822423919033791; pass EPA -0.07542722507874394; rush EPA -0.06770019688236663. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- JAX: opponent RZ EPA -0.16321040139354293; pass EPA -0.03687172803573557; rush EPA 0.0013609902604793565. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- JAX: opponent RZ EPA -0.16321040139354293; pass EPA -0.036871728035735574; rush EPA 0.0013609902604793565. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - HOU: recent RZ pass rate 0.6111111111111112, RZ pass-over-expected -3.654014774494701 percentage points, neutral seconds/play 32.82962962962963. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -103,7 +103,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Malik Nabers (NYG WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.43, actual TD 1.
 - KC Concepcion (CLE WR): 1 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.01, actual TD 2.
 ### 2. Position matchup & leverage
-- NYG: opponent RZ EPA 0.1739197102039554; pass EPA -0.017275521391000255; rush EPA -0.02293995536139527. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- NYG: opponent RZ EPA 0.1739197102039554; pass EPA -0.017275521391000262; rush EPA -0.02293995536139527. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CLE: opponent RZ EPA 0.04752177805358107; pass EPA 0.09257185993330705; rush EPA -0.01167094738611997. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -122,7 +122,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Zay Flowers (BAL WR): 1 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.34, actual TD 2.
 ### 2. Position matchup & leverage
 - PIT: opponent RZ EPA 0.12368497106098368; pass EPA 0.11968105257669864; rush EPA -0.0077881322331025985. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- BAL: opponent RZ EPA -0.11309213843135833; pass EPA -0.021894895415243795; rush EPA -0.08927558650516854. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- BAL: opponent RZ EPA -0.11309213843135833; pass EPA -0.021894895415243802; rush EPA -0.08927558650516854. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - PIT: recent RZ pass rate 0.72, RZ pass-over-expected 4.820626199245453 percentage points, neutral seconds/play 32.861111111111114. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -140,7 +140,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Ted Hurst III (TB WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.96, actual TD 4.
 ### 2. Position matchup & leverage
 - TB: opponent RZ EPA -0.009024370041912639; pass EPA 0.12381353709086668; rush EPA -0.019135462008008988. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- NO: opponent RZ EPA 0.0050285097812369246; pass EPA -0.028352254325244894; rush EPA 0.05230996418188585. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- NO: opponent RZ EPA 0.0050285097812369246; pass EPA -0.028352254325244894; rush EPA 0.05230996418188583. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - TB: recent RZ pass rate 0.5510204081632653, RZ pass-over-expected -9.496358595788479 percentage points, neutral seconds/play 35.1978021978022. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -158,7 +158,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Carnell Tate (TEN WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.21, actual TD 3.
 ### 2. Position matchup & leverage
 - TEN: opponent RZ EPA -0.1547100101928448; pass EPA -0.001360199110248969; rush EPA 0.0004782431073240055. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- IND: opponent RZ EPA 0.2852066387407933; pass EPA 0.3317539662482589; rush EPA 0.06758529174544582. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- IND: opponent RZ EPA 0.2852066387407933; pass EPA 0.3317539662482589; rush EPA 0.06758529174544581. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - TEN: recent RZ pass rate 0.5476190476190477, RZ pass-over-expected -4.949813549007688 percentage points, neutral seconds/play 30.78787878787879. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -175,7 +175,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Drake London (ATL WR): 0 RZ carries, 9 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.08, actual TD 2.
 - Jacory Croskey-Merritt (WAS RB): 17 RZ carries, 0 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.36, actual TD 4.
 ### 2. Position matchup & leverage
-- WAS: opponent RZ EPA 0.17507812259717592; pass EPA 0.21155191204789356; rush EPA -0.0087349350628753. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- WAS: opponent RZ EPA 0.17507812259717592; pass EPA 0.21155191204789356; rush EPA -0.008734935062875294. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - ATL: opponent RZ EPA 0.010800688560818344; pass EPA 0.06520897252425027; rush EPA -0.05784326450089648. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -229,7 +229,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Ashton Jeanty (LV RB): 5 RZ carries, 2 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.33, actual TD 1.
 - Pat Bryant (DEN WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.69, actual TD 3.
 ### 2. Position matchup & leverage
-- LV: opponent RZ EPA -0.04711492845928671; pass EPA 0.035372772792796346; rush EPA -0.07130727560606068. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- LV: opponent RZ EPA -0.04711492845928671; pass EPA 0.03537277279279636; rush EPA -0.07130727560606069. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - DEN: opponent RZ EPA 0.1429730248363409; pass EPA 0.2316485222275326; rush EPA 0.06829941752581996. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
@@ -247,8 +247,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.99, actual TD 1.
 - Amon-Ra St. Brown (DET WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.13, actual TD 2.
 ### 2. Position matchup & leverage
-- MIN: opponent RZ EPA 0.20001083411797943; pass EPA -0.02993407269285919; rush EPA -0.0047512569925441655. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- DET: opponent RZ EPA 0.14502069943024182; pass EPA -0.04216631085489294; rush EPA -0.04618156205026861. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- MIN: opponent RZ EPA 0.20001083411797943; pass EPA -0.029934072692859182; rush EPA -0.0047512569925441655. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- DET: opponent RZ EPA 0.14502069943024182; pass EPA -0.04216631085489294; rush EPA -0.046181562050268604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
 - MIN: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 14.774445558173788 percentage points, neutral seconds/play 32.73831775700935. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
@@ -265,7 +265,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Rhamondre Stevenson (NE RB): 11 RZ carries, 3 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.24, actual TD 4.
 - Travis Kelce (KC TE): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.02, actual TD 3.
 ### 2. Position matchup & leverage
-- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.1151314601999301; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.11513146019993013; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NE: opponent RZ EPA -0.4483198121823886; pass EPA -0.21858533571043492; rush EPA -0.016750119712037184. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
