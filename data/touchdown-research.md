@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-20T20:50:02.994229+00:00
+Generated 2026-12-20T21:15:23.962487+00:00
 Current-season tests: 3945; Brier 0.1477 vs baseline 0.1617.
 
 ## SF at LAC
@@ -48,21 +48,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## NYJ at ARI
 2026-12-20T21:05:00+00:00
-### 1. Red zone & opportunity
-- Breece Hall (NYJ RB): 10 RZ carries, 2 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.09, actual TD 1.
-- Tyler Allgeier (ARI RB): 6 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.88, actual TD 2.
-- Trey McBride (ARI TE): 1 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.87, actual TD 2.
-### 2. Position matchup & leverage
-- ARI: opponent RZ EPA 0.2890629948405019; pass EPA 0.08058985206546651; rush EPA 0.06704236791318471. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- NYJ: opponent RZ EPA 0.16021291073657806; pass EPA 0.19703092786445564; rush EPA 0.02839468511797586. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- ARI: recent RZ pass rate 0.5, RZ pass-over-expected -13.03340170694434 percentage points, neutral seconds/play 33.860759493670884. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- NYJ: recent RZ pass rate 0.45714285714285713, RZ pass-over-expected -12.564544039113182 percentage points, neutral seconds/play 31.2992700729927. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Breece Hall — Core research · highest estimated probability**: estimated ATTD 36.1%; fair odds 177; opponent allows 1.00 direct TDs/game to the position group. DraftKings 130; estimated return -17.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 31.7%; fair odds 215; opponent allows 1.00 direct TDs/game to the position group. FanDuel 160; estimated return -17.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Trey McBride — Additional research candidate**: estimated ATTD 26.6%; fair odds 276; opponent allows 0.67 direct TDs/game to the position group. BetMGM 155; estimated return -32.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## DAL at LAR
 2026-12-20T21:25:00+00:00
