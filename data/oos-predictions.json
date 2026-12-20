@@ -40396,7 +40396,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.030993131593261662,
+    "routeSignal": 0.030993131593261655,
     "receiving_yards": {
       "actual": 35.0,
       "mean": 64.71484375,
@@ -40909,7 +40909,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0038984357592049134,
+    "routeSignal": 0.00389843575920491,
     "receiving_yards": {
       "actual": 16.0,
       "mean": 47.603515625,
@@ -41023,7 +41023,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0074157665197754725,
+    "routeSignal": 0.007415766519775471,
     "receiving_yards": {
       "actual": 41.0,
       "mean": 44.896484375,
@@ -43056,7 +43056,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004025591537540153,
+    "routeSignal": -0.00402559153754015,
     "receiving_yards": {
       "actual": 189.0,
       "mean": 63.03515625,
@@ -44709,7 +44709,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02401906271559037,
+    "routeSignal": 0.024019062715590376,
     "receiving_yards": {
       "actual": 47.0,
       "mean": 59.818359375,
@@ -47711,7 +47711,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0007582324380357058,
+    "routeSignal": -0.0007582324380357037,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 39.08984375,
@@ -48414,7 +48414,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0012352131877745205,
+    "routeSignal": 0.0012352131877745218,
     "receiving_yards": {
       "actual": 145.0,
       "mean": 40.009765625,
@@ -50485,7 +50485,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0006250279458701863,
+    "routeSignal": -0.0006250279458701851,
     "receiving_yards": {
       "actual": 76.0,
       "mean": 83.150390625,
@@ -52613,7 +52613,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.00027810319548969597,
+    "routeSignal": 0.0002781031954896964,
     "receiving_yards": {
       "actual": 192.0,
       "mean": 55.076171875,
@@ -53639,7 +53639,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0044461995670063426,
+    "routeSignal": -0.004446199567006343,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 80.71484375,
@@ -53810,7 +53810,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0017536579608980038,
+    "routeSignal": 0.0017536579608979999,
     "receiving_yards": {
       "actual": 130.0,
       "mean": 62.08203125,
@@ -54646,7 +54646,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0053971413711701366,
+    "routeSignal": -0.005397141371170137,
     "receiving_yards": {
       "actual": 124.0,
       "mean": 58.310546875,
@@ -55235,7 +55235,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.033597798547017756,
+    "routeSignal": -0.03359779854701776,
     "receiving_yards": {
       "actual": 45.0,
       "mean": 34.84375,
@@ -57895,7 +57895,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04348146813601787,
+    "routeSignal": -0.04348146813601788,
     "receiving_yards": {
       "actual": 46.0,
       "mean": 82.64453125,
@@ -58085,7 +58085,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04248720884716462,
+    "routeSignal": -0.042487208847164615,
     "receiving_yards": {
       "actual": 104.0,
       "mean": 55.35546875,
@@ -58921,7 +58921,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.05898657348212516,
+    "routeSignal": 0.05898657348212517,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 33.0625,
@@ -59624,7 +59624,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.005299453760424378,
+    "routeSignal": -0.005299453760424377,
     "receiving_yards": {
       "actual": 121.0,
       "mean": 58.517578125,
@@ -59795,7 +59795,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.026408175526242157,
+    "routeSignal": -0.026408175526242163,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 54.15234375,
@@ -60270,7 +60270,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.03249880810189687,
+    "routeSignal": 0.03249880810189686,
     "receiving_yards": {
       "actual": 43.0,
       "mean": 37.626953125,
@@ -60517,7 +60517,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03472943811272655,
+    "routeSignal": -0.03472943811272656,
     "receiving_yards": {
       "actual": 83.0,
       "mean": 41.72265625,
@@ -61277,7 +61277,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.034621057793446236,
+    "routeSignal": 0.03462105779344623,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 48.171875,
@@ -61904,7 +61904,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.026775572611875277,
+    "routeSignal": 0.026775572611875274,
     "receiving_yards": {
       "actual": 46.0,
       "mean": 59.943359375,
@@ -62721,7 +62721,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.010595987575645165,
+    "routeSignal": 0.010595987575645166,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 46.11328125,
@@ -63519,7 +63519,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.024426300824535497,
+    "routeSignal": -0.0244263008245355,
     "receiving_yards": {
       "actual": 16.0,
       "mean": 34.47265625,
@@ -63576,7 +63576,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.004659016723491753,
+    "routeSignal": 0.0046590167234917546,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 26.55859375,
@@ -64640,7 +64640,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0020729628403439284,
+    "routeSignal": -0.0020729628403439223,
     "receiving_yards": {
       "actual": 30.0,
       "mean": 81.818359375,
@@ -69295,7 +69295,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.029350759573456998,
+    "routeSignal": 0.029350759573457005,
     "receiving_yards": {
       "actual": 82.0,
       "mean": 44.923828125,
@@ -69485,7 +69485,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.040360222029435656,
+    "routeSignal": -0.04036022202943565,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 33.560546875,
@@ -69998,7 +69998,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0056903776919657685,
+    "routeSignal": -0.005690377691965766,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 34.806640625,
@@ -70340,7 +70340,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.002692496447235834,
+    "routeSignal": 0.0026924964472358334,
     "receiving_yards": {
       "actual": 93.0,
       "mean": 51.0234375,
@@ -70967,7 +70967,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006533213890072234,
+    "routeSignal": -0.0065332138900722325,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 33.44921875,
@@ -71423,7 +71423,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.001082467970975534,
+    "routeSignal": -0.0010824679709755347,
     "receiving_yards": {
       "actual": 28.0,
       "mean": 28.1484375,
@@ -71556,7 +71556,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03022976112144986,
+    "routeSignal": -0.03022976112144987,
     "receiving_yards": {
       "actual": 43.0,
       "mean": 77.482421875,
@@ -71746,7 +71746,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03928599390908235,
+    "routeSignal": -0.039285993909082335,
     "receiving_yards": {
       "actual": 44.0,
       "mean": 55.818359375,
@@ -72525,7 +72525,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.005168594639728529,
+    "routeSignal": -0.005168594639728531,
     "receiving_yards": {
       "actual": 86.0,
       "mean": 24.37890625,
@@ -72715,7 +72715,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.04261183866905262,
+    "routeSignal": 0.04261183866905264,
     "receiving_yards": {
       "actual": 40.0,
       "mean": 43.01953125,
@@ -72886,7 +72886,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0010776281161152942,
+    "routeSignal": 0.0010776281161152964,
     "receiving_yards": {
       "actual": 66.0,
       "mean": 61.048828125,
@@ -74330,7 +74330,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013292675533052994,
+    "routeSignal": -0.013292675533052991,
     "receiving_yards": {
       "actual": 95.0,
       "mean": 51.36328125,
@@ -74634,7 +74634,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03486576513504655,
+    "routeSignal": -0.03486576513504654,
     "receiving_yards": {
       "actual": 12.0,
       "mean": 23.0390625,
@@ -74691,7 +74691,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010464031498331987,
+    "routeSignal": -0.010464031498331982,
     "receiving_yards": {
       "actual": 15.0,
       "mean": 57.322265625,
@@ -75470,7 +75470,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.018992780704340212,
+    "routeSignal": 0.01899278070434021,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 37.892578125,
@@ -75527,7 +75527,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00788384725191354,
+    "routeSignal": -0.007883847251913538,
     "receiving_yards": {
       "actual": 47.0,
       "mean": 25.796875,
@@ -75698,7 +75698,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.012563493357876251,
+    "routeSignal": -0.012563493357876253,
     "receiving_yards": {
       "actual": 53.0,
       "mean": 62.70703125,
@@ -75831,7 +75831,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011391244692034435,
+    "routeSignal": -0.011391244692034437,
     "receiving_yards": {
       "actual": 32.0,
       "mean": 72.662109375,
@@ -77104,7 +77104,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.014712075964357387,
+    "routeSignal": -0.01471207596435739,
     "receiving_yards": {
       "actual": 97.0,
       "mean": 38.001953125,
@@ -77218,7 +77218,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.017936610518412926,
+    "routeSignal": -0.01793661051841293,
     "receiving_yards": {
       "actual": 95.0,
       "mean": 34.837890625,
@@ -78187,7 +78187,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.002989838713850826,
+    "routeSignal": -0.002989838713850823,
     "receiving_yards": {
       "actual": 70.0,
       "mean": 84.564453125,
@@ -78244,7 +78244,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.007267177733313162,
+    "routeSignal": 0.007267177733313163,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 20.21484375,
@@ -78358,7 +78358,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0053978611480270475,
+    "routeSignal": -0.005397861148027045,
     "receiving_yards": {
       "actual": 73.0,
       "mean": 61.494140625,
@@ -78795,7 +78795,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.007160737312111271,
+    "routeSignal": 0.007160737312111273,
     "receiving_yards": {
       "actual": 40.0,
       "mean": 40.205078125,
@@ -79270,7 +79270,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.018661255075894986,
+    "routeSignal": -0.018661255075894983,
     "receiving_yards": {
       "actual": 44.0,
       "mean": 55.330078125,
@@ -79954,7 +79954,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004991481559089436,
+    "routeSignal": -0.004991481559089433,
     "receiving_yards": {
       "actual": 50.0,
       "mean": 29.017578125,
@@ -80068,7 +80068,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.023973900671492986,
+    "routeSignal": -0.023973900671492982,
     "receiving_yards": {
       "actual": 71.0,
       "mean": 42.3046875,
@@ -80353,7 +80353,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.002074342333566488,
+    "routeSignal": -0.0020743423335664837,
     "receiving_yards": {
       "actual": 23.0,
       "mean": 28.4609375,
@@ -81284,7 +81284,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.028989679624549517,
+    "routeSignal": 0.028989679624549514,
     "receiving_yards": {
       "actual": 20.0,
       "mean": 37.041015625,
@@ -82614,7 +82614,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04215856536053881,
+    "routeSignal": -0.0421585653605388,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 39.470703125,
@@ -84362,7 +84362,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.0307138224624721,
+    "routeSignal": -0.030713822462472094,
     "receiving_yards": {
       "actual": 66.0,
       "mean": 74.71484375,
@@ -84837,7 +84837,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.012189347881487818,
+    "routeSignal": -0.012189347881487815,
     "receiving_yards": {
       "actual": 7.0,
       "mean": 50.197265625,
@@ -85217,7 +85217,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0024215979114810683,
+    "routeSignal": -0.00242159791148107,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 27.169921875,
@@ -85958,7 +85958,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03562987411104696,
+    "routeSignal": -0.035629874111046955,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 15.25,
@@ -86186,7 +86186,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010671977018305068,
+    "routeSignal": -0.01067197701830507,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 56.3984375,
@@ -86528,7 +86528,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.026682002090983783,
+    "routeSignal": -0.02668200209098379,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 41.177734375,
@@ -87269,7 +87269,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.025019349916057372,
+    "routeSignal": 0.02501934991605737,
     "receiving_yards": {
       "actual": 91.0,
       "mean": 37.392578125,
@@ -89872,7 +89872,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04494332736386057,
+    "routeSignal": -0.04494332736386058,
     "receiving_yards": {
       "actual": 153.0,
       "mean": 74.4296875,
@@ -89986,7 +89986,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.024797359545014573,
+    "routeSignal": -0.024797359545014577,
     "receiving_yards": {
       "actual": 91.0,
       "mean": 58.455078125,
@@ -90442,7 +90442,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.026796728067734824,
+    "routeSignal": -0.026796728067734827,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 51.296875,
@@ -90689,7 +90689,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.015467927361483154,
+    "routeSignal": -0.015467927361483152,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 36.908203125,
@@ -92950,7 +92950,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0012282072972680956,
+    "routeSignal": -0.0012282072972680923,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 23.205078125,
@@ -93121,7 +93121,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.023531335661534366,
+    "routeSignal": -0.023531335661534362,
     "receiving_yards": {
       "actual": 70.0,
       "mean": 41.509765625,
@@ -93311,7 +93311,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.04880015064662425,
+    "routeSignal": 0.04880015064662426,
     "receiving_yards": {
       "actual": 67.0,
       "mean": 32.1015625,
@@ -94356,7 +94356,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04214619638367098,
+    "routeSignal": -0.042146196383670995,
     "receiving_yards": {
       "actual": 67.0,
       "mean": 41.984375,
@@ -94527,7 +94527,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0008389191524039961,
+    "routeSignal": -0.0008389191524039996,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 32.65234375,
@@ -94831,7 +94831,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.014284938468375755,
+    "routeSignal": -0.014284938468375754,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 40.599609375,
@@ -95895,7 +95895,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.043199955065406706,
+    "routeSignal": -0.04319995506540671,
     "receiving_yards": {
       "actual": 24.0,
       "mean": 19.396484375,
@@ -96009,7 +96009,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.001064064478262876,
+    "routeSignal": -0.0010640644782628737,
     "receiving_yards": {
       "actual": 33.0,
       "mean": 52.87890625,
@@ -96085,7 +96085,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.10242229201020354,
+    "routeSignal": 0.10242229201020356,
     "receiving_yards": {
       "actual": 58.0,
       "mean": 84.095703125,
@@ -96199,7 +96199,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.029656037610904986,
+    "routeSignal": 0.029656037610904983,
     "receiving_yards": {
       "actual": 155.0,
       "mean": 68.28515625,
@@ -97187,7 +97187,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.012353165344124397,
+    "routeSignal": -0.012353165344124393,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 30.78515625,
@@ -97529,7 +97529,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011293892104985668,
+    "routeSignal": -0.011293892104985671,
     "receiving_yards": {
       "actual": 64.0,
       "mean": 43.0859375,
@@ -98612,7 +98612,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.07608637634379159,
+    "routeSignal": 0.0760863763437916,
     "receiving_yards": {
       "actual": 46.0,
       "mean": 31.79296875,
@@ -98840,7 +98840,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011105509551498968,
+    "routeSignal": 0.011105509551498964,
     "receiving_yards": {
       "actual": 86.0,
       "mean": 34.615234375,
@@ -98897,7 +98897,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0023477622564681264,
+    "routeSignal": -0.002347762256468124,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 40.890625,
@@ -98954,7 +98954,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0034615540946565447,
+    "routeSignal": 0.003461554094656545,
     "receiving_yards": {
       "actual": 66.0,
       "mean": 39.92578125,
@@ -99011,7 +99011,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.007361238144818448,
+    "routeSignal": -0.007361238144818454,
     "receiving_yards": {
       "actual": 23.0,
       "mean": 44.060546875,
@@ -99182,7 +99182,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00832361669249045,
+    "routeSignal": -0.008323616692490453,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 70.38671875,
@@ -99505,7 +99505,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.019670966408381774,
+    "routeSignal": -0.01967096640838177,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 17.83984375,
@@ -100208,7 +100208,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02307411969276389,
+    "routeSignal": -0.023074119692763892,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 40.8046875,
@@ -102868,7 +102868,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.014518946844231353,
+    "routeSignal": -0.014518946844231351,
     "receiving_yards": {
       "actual": 52.0,
       "mean": 20.45703125,
@@ -103039,7 +103039,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02442009123343655,
+    "routeSignal": -0.024420091233436546,
     "receiving_yards": {
       "actual": 31.0,
       "mean": 31.638671875,
@@ -105129,7 +105129,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006716572262039086,
+    "routeSignal": -0.006716572262039084,
     "receiving_yards": {
       "actual": 30.0,
       "mean": 43.388671875,
@@ -105813,7 +105813,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02730416857936884,
+    "routeSignal": -0.027304168579368838,
     "receiving_yards": {
       "actual": 57.0,
       "mean": 37.056640625,
@@ -106003,7 +106003,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006901408379884683,
+    "routeSignal": -0.00690140837988468,
     "receiving_yards": {
       "actual": 7.0,
       "mean": 30.072265625,
@@ -106364,7 +106364,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.003146120879665605,
+    "routeSignal": -0.0031461208796656013,
     "receiving_yards": {
       "actual": 23.0,
       "mean": 34.74609375,
@@ -106896,7 +106896,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04947005898170897,
+    "routeSignal": -0.049470058981708975,
     "receiving_yards": {
       "actual": 19.0,
       "mean": 29.953125,
@@ -106953,7 +106953,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.017187731617480124,
+    "routeSignal": 0.01718773161748012,
     "receiving_yards": {
       "actual": 65.0,
       "mean": 42.98046875,
@@ -107143,7 +107143,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.015795338264112804,
+    "routeSignal": 0.0157953382641128,
     "receiving_yards": {
       "actual": 61.0,
       "mean": 61.384765625,
@@ -107257,7 +107257,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0010920281058690005,
+    "routeSignal": -0.0010920281058690044,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 40.693359375,
@@ -108074,7 +108074,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011577255801141342,
+    "routeSignal": 0.011577255801141335,
     "receiving_yards": {
       "actual": 32.0,
       "mean": 79.47265625,
@@ -108910,7 +108910,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.05694890156583334,
+    "routeSignal": 0.05694890156583335,
     "receiving_yards": {
       "actual": 72.0,
       "mean": 52.25,
@@ -108967,7 +108967,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011571238745390495,
+    "routeSignal": 0.011571238745390497,
     "receiving_yards": {
       "actual": 51.0,
       "mean": 48.4453125,
@@ -109024,7 +109024,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006957734470093676,
+    "routeSignal": -0.006957734470093678,
     "receiving_yards": {
       "actual": 90.0,
       "mean": 27.84765625,
@@ -109385,7 +109385,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.039473582693825456,
+    "routeSignal": -0.03947358269382545,
     "receiving_yards": {
       "actual": 17.0,
       "mean": 17.9609375,
@@ -109537,7 +109537,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.030551339080916482,
+    "routeSignal": -0.03055133908091648,
     "receiving_yards": {
       "actual": 50.0,
       "mean": 35.19140625,
@@ -109879,7 +109879,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.019105363633856353,
+    "routeSignal": -0.019105363633856346,
     "receiving_yards": {
       "actual": 34.0,
       "mean": 37.7734375,
@@ -110183,7 +110183,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.029586691689489946,
+    "routeSignal": 0.029586691689489953,
     "receiving_yards": {
       "actual": 195.0,
       "mean": 78.42578125,
@@ -110544,7 +110544,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.08111263859790872,
+    "routeSignal": -0.0811126385979087,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 35.970703125,
@@ -111076,7 +111076,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.027374982219697135,
+    "routeSignal": -0.027374982219697124,
     "receiving_yards": {
       "actual": 98.0,
       "mean": 71.91796875,
@@ -111380,7 +111380,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0005627331685884865,
+    "routeSignal": 0.0005627331685884874,
     "receiving_yards": {
       "actual": 57.0,
       "mean": 36.349609375,
@@ -111627,7 +111627,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.030572358936160178,
+    "routeSignal": 0.030572358936160185,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 14.6484375,
@@ -112273,7 +112273,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.002652708970368938,
+    "routeSignal": -0.0026527089703689347,
     "receiving_yards": {
       "actual": 150.0,
       "mean": 88.4453125,
@@ -112520,7 +112520,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.045543687270738306,
+    "routeSignal": 0.04554368727073831,
     "receiving_yards": {
       "actual": 53.0,
       "mean": 44.3984375,
@@ -112596,7 +112596,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03770782780825692,
+    "routeSignal": -0.03770782780825691,
     "receiving_yards": {
       "actual": 17.0,
       "mean": 47.208984375,
@@ -113052,7 +113052,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0029119771450304066,
+    "routeSignal": 0.002911977145030405,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 44.90234375,
@@ -113109,7 +113109,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013850130399607252,
+    "routeSignal": -0.01385013039960725,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 47.119140625,
@@ -113242,7 +113242,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.024714230362251895,
+    "routeSignal": -0.024714230362251892,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 23.69921875,
@@ -113299,7 +113299,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0187511179467679,
+    "routeSignal": -0.018751117946767905,
     "receiving_yards": {
       "actual": 56.0,
       "mean": 58.978515625,
@@ -114439,7 +114439,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0026860603839315178,
+    "routeSignal": -0.0026860603839315173,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 38.08203125,
@@ -115199,7 +115199,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.022436287243630063,
+    "routeSignal": 0.022436287243630056,
     "receiving_yards": {
       "actual": 42.0,
       "mean": 37.001953125,
@@ -115313,7 +115313,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.023277154526858686,
+    "routeSignal": 0.023277154526858693,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 57.021484375,
@@ -115541,7 +115541,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0058766115005583625,
+    "routeSignal": 0.005876611500558364,
     "receiving_yards": {
       "actual": 125.0,
       "mean": 23.642578125,
@@ -115598,7 +115598,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.026692000730331334,
+    "routeSignal": 0.02669200073033133,
     "receiving_yards": {
       "actual": 29.0,
       "mean": 32.615234375,
@@ -115902,7 +115902,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.0315656069704249,
+    "routeSignal": -0.031565606970424896,
     "receiving_yards": {
       "actual": 17.0,
       "mean": 22.505859375,
@@ -116073,7 +116073,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.014903114296168538,
+    "routeSignal": -0.014903114296168536,
     "receiving_yards": {
       "actual": 6.0,
       "mean": 31.177734375,
@@ -116719,7 +116719,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0008980863494351546,
+    "routeSignal": 0.000898086349435156,
     "receiving_yards": {
       "actual": 46.0,
       "mean": 23.3828125,
@@ -116833,7 +116833,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0011305496928701083,
+    "routeSignal": 0.0011305496928701085,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 21.98828125,
@@ -117251,7 +117251,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0021866370831507913,
+    "routeSignal": 0.0021866370831507918,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 45.224609375,
@@ -117308,7 +117308,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010697975529859372,
+    "routeSignal": -0.01069797552985937,
     "receiving_yards": {
       "actual": 102.0,
       "mean": 34.5859375,
@@ -117384,7 +117384,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.0419781207500079,
+    "routeSignal": 0.041978120750007904,
     "receiving_yards": {
       "actual": 1.0,
       "mean": 50.58203125,
@@ -117498,7 +117498,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0023787097879146126,
+    "routeSignal": 0.002378709787914613,
     "receiving_yards": {
       "actual": 37.0,
       "mean": 40.87109375,
@@ -117669,7 +117669,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.009200971376364287,
+    "routeSignal": -0.009200971376364286,
     "receiving_yards": {
       "actual": 111.0,
       "mean": 68.005859375,
@@ -117916,7 +117916,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02103996935365193,
+    "routeSignal": 0.021039969353651933,
     "receiving_yards": {
       "actual": -5.0,
       "mean": 35.9375,
@@ -120481,7 +120481,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006404114263917618,
+    "routeSignal": -0.006404114263917616,
     "receiving_yards": {
       "actual": 8.0,
       "mean": 22.111328125,
@@ -121298,7 +121298,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.008098090526416406,
+    "routeSignal": -0.008098090526416404,
     "receiving_yards": {
       "actual": 48.0,
       "mean": 43.353515625,
@@ -121526,7 +121526,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0038583362456865054,
+    "routeSignal": 0.0038583362456865067,
     "receiving_yards": {
       "actual": 1.0,
       "mean": 25.720703125,
@@ -121868,7 +121868,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.018962377068040843,
+    "routeSignal": 0.018962377068040846,
     "receiving_yards": {
       "actual": 99.0,
       "mean": 33.61328125,
@@ -122039,7 +122039,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0010828718805305378,
+    "routeSignal": -0.0010828718805305348,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 29.337890625,
@@ -122229,7 +122229,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.016685110361651025,
+    "routeSignal": 0.016685110361651028,
     "receiving_yards": {
       "actual": 6.0,
       "mean": 31.486328125,
@@ -123483,7 +123483,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.003815375043401985,
+    "routeSignal": -0.0038153750434019858,
     "receiving_yards": {
       "actual": 74.0,
       "mean": 30.6953125,
@@ -123616,7 +123616,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.03395173029361559,
+    "routeSignal": -0.03395173029361558,
     "receiving_yards": {
       "actual": 94.0,
       "mean": 56.740234375,
@@ -123863,7 +123863,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010208004767579614,
+    "routeSignal": -0.010208004767579612,
     "receiving_yards": {
       "actual": 50.0,
       "mean": 33.65625,
@@ -124338,7 +124338,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.08214480509800587,
+    "routeSignal": 0.08214480509800588,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 46.814453125,
@@ -124452,7 +124452,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01884092623504483,
+    "routeSignal": 0.018840926235044828,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 23.66796875,
@@ -124832,7 +124832,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.09766271616271636,
+    "routeSignal": -0.09766271616271638,
     "receiving_yards": {
       "actual": 10.0,
       "mean": 41.91796875,
@@ -125022,7 +125022,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010004428533991323,
+    "routeSignal": -0.010004428533991321,
     "receiving_yards": {
       "actual": 6.0,
       "mean": 27.861328125,
@@ -125155,7 +125155,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02624614982179034,
+    "routeSignal": -0.026246149821790337,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 26.44921875,
@@ -125592,7 +125592,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.0923308878896068,
+    "routeSignal": 0.09233088788960679,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 41.60546875,
@@ -125896,7 +125896,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.018298639535867994,
+    "routeSignal": 0.018298639535867998,
     "receiving_yards": {
       "actual": 82.0,
       "mean": 53.66015625,
@@ -126599,7 +126599,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.008926301828994714,
+    "routeSignal": 0.008926301828994716,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 41.236328125,
@@ -126675,7 +126675,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.039626981056686904,
+    "routeSignal": 0.03962698105668691,
     "receiving_yards": {
       "actual": 11.0,
       "mean": 36.462890625,
@@ -126865,7 +126865,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.06225067669152433,
+    "routeSignal": 0.062250676691524315,
     "receiving_yards": {
       "actual": 35.0,
       "mean": 65.751953125,
@@ -127036,7 +127036,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010954371842243672,
+    "routeSignal": -0.010954371842243675,
     "receiving_yards": {
       "actual": 79.0,
       "mean": 24.08203125,
@@ -127511,7 +127511,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04013729086371285,
+    "routeSignal": -0.04013729086371286,
     "receiving_yards": {
       "actual": 23.0,
       "mean": 21.80859375,
@@ -127625,7 +127625,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0043732174183087865,
+    "routeSignal": -0.004373217418308787,
     "receiving_yards": {
       "actual": 91.0,
       "mean": 47.408203125,
@@ -128157,7 +128157,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.00978323284401961,
+    "routeSignal": 0.009783232844019609,
     "receiving_yards": {
       "actual": 16.0,
       "mean": 54.9453125,
@@ -128822,7 +128822,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.006138139874225563,
+    "routeSignal": -0.006138139874225564,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 49.859375,
@@ -129411,7 +129411,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.018796845438023083,
+    "routeSignal": -0.01879684543802308,
     "receiving_yards": {
       "actual": -1.0,
       "mean": 22.298828125,
@@ -130076,7 +130076,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.05310439825388143,
+    "routeSignal": -0.05310439825388142,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 73.919921875,
@@ -130342,7 +130342,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.003174472993693728,
+    "routeSignal": 0.0031744729936937287,
     "receiving_yards": {
       "actual": 81.0,
       "mean": 19.55078125,
@@ -130779,7 +130779,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.044080584215108264,
+    "routeSignal": 0.04408058421510827,
     "receiving_yards": {
       "actual": 74.0,
       "mean": 57.20703125,
@@ -130893,7 +130893,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.010517161611071387,
+    "routeSignal": -0.010517161611071383,
     "receiving_yards": {
       "actual": 72.0,
       "mean": 78.548828125,
@@ -130950,7 +130950,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004818527677071672,
+    "routeSignal": -0.00481852767707167,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 18.376953125,
@@ -131007,7 +131007,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01650195317777224,
+    "routeSignal": 0.016501953177772245,
     "receiving_yards": {
       "actual": 145.0,
       "mean": 57.826171875,
@@ -131843,7 +131843,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.019717965862557814,
+    "routeSignal": 0.01971796586255781,
     "receiving_yards": {
       "actual": 35.0,
       "mean": 29.044921875,
@@ -131919,7 +131919,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.04145199645780463,
+    "routeSignal": -0.041451996457804625,
     "receiving_yards": {
       "actual": 231.0,
       "mean": 80.59375,
@@ -131995,7 +131995,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.12333195848265721,
+    "routeSignal": 0.12333195848265718,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 25.306640625,
@@ -132071,7 +132071,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.0575182303484288,
+    "routeSignal": 0.057518230348428796,
     "receiving_yards": {
       "actual": 5.0,
       "mean": 32.123046875,
@@ -132147,7 +132147,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.045930457624134155,
+    "routeSignal": -0.04593045762413414,
     "receiving_yards": {
       "actual": 39.0,
       "mean": 31.763671875,
@@ -132679,7 +132679,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013296239012133095,
+    "routeSignal": -0.013296239012133091,
     "receiving_yards": {
       "actual": 16.0,
       "mean": 21.16015625,
@@ -132755,7 +132755,7 @@
       "receptions": 0.95,
       "receiving_yards": 0.95
     },
-    "routeSignal": -0.030843754575729226,
+    "routeSignal": -0.03084375457572922,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 13.302734375,
@@ -132888,7 +132888,7 @@
       "receptions": 1.05,
       "receiving_yards": 1.05
     },
-    "routeSignal": 0.046529971021545234,
+    "routeSignal": 0.04652997102154524,
     "receiving_yards": {
       "actual": 74.0,
       "mean": 63.197265625,
@@ -133059,7 +133059,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.008246342713577604,
+    "routeSignal": -0.008246342713577602,
     "receiving_yards": {
       "actual": 7.0,
       "mean": 24.4453125,
@@ -134123,7 +134123,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0044207797892783385,
+    "routeSignal": -0.004420779789278337,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 41.392578125,
@@ -134351,7 +134351,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011883610902563837,
+    "routeSignal": 0.011883610902563834,
     "receiving_yards": {
       "actual": 42.0,
       "mean": 30.439453125,
@@ -134655,7 +134655,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.016586486991486953,
+    "routeSignal": -0.01658648699148695,
     "receiving_yards": {
       "actual": 38.0,
       "mean": 43.232421875,
@@ -135168,7 +135168,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.01590435715013768,
+    "routeSignal": -0.015904357150137678,
     "receiving_yards": {
       "actual": 2.0,
       "mean": 58.259765625,
@@ -135662,7 +135662,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.11570257923070701,
+    "routeSignal": 0.11570257923070698,
     "receiving_yards": {
       "actual": 132.0,
       "mean": 84.326171875,
@@ -136004,7 +136004,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.009987607510070233,
+    "routeSignal": 0.009987607510070237,
     "receiving_yards": {
       "actual": 39.0,
       "mean": 26.212890625,
@@ -136536,7 +136536,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.01713743108805704,
+    "routeSignal": -0.017137431088057042,
     "receiving_yards": {
       "actual": 18.0,
       "mean": 26.65234375,
@@ -137619,7 +137619,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.007011698471730383,
+    "routeSignal": 0.007011698471730387,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 24.744140625,
@@ -137999,7 +137999,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0038397668067492014,
+    "routeSignal": 0.0038397668067492,
     "receiving_yards": {
       "actual": 53.0,
       "mean": 52.9375,
@@ -138246,7 +138246,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.11232262323757182,
+    "routeSignal": 0.1123226232375718,
     "receiving_yards": {
       "actual": 11.0,
       "mean": 43.859375,
@@ -138835,7 +138835,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02473068374503984,
+    "routeSignal": 0.024730683745039842,
     "receiving_yards": {
       "actual": 17.0,
       "mean": 29.125,
@@ -138968,7 +138968,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.012481425559120761,
+    "routeSignal": 0.012481425559120764,
     "receiving_yards": {
       "actual": 59.0,
       "mean": 25.037109375,
@@ -139994,7 +139994,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.00973979018444206,
+    "routeSignal": 0.009739790184442067,
     "receiving_yards": {
       "actual": 3.0,
       "mean": 44.494140625,
@@ -140279,7 +140279,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.028900196174290037,
+    "routeSignal": 0.02890019617429003,
     "receiving_yards": {
       "actual": 38.0,
       "mean": 24.107421875,
@@ -142350,7 +142350,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004835220558058665,
+    "routeSignal": -0.004835220558058666,
     "receiving_yards": {
       "actual": 85.0,
       "mean": 37.923828125,
@@ -142654,7 +142654,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.005996936913244211,
+    "routeSignal": -0.00599693691324421,
     "receiving_yards": {
       "actual": 16.0,
       "mean": 20.67578125,
@@ -142787,7 +142787,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0028538256736225106,
+    "routeSignal": -0.002853825673622513,
     "receiving_yards": {
       "actual": 50.0,
       "mean": 40.26171875,
@@ -144231,7 +144231,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.025642423614358145,
+    "routeSignal": -0.025642423614358142,
     "receiving_yards": {
       "actual": 34.0,
       "mean": 59.322265625,
@@ -144402,7 +144402,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013193006774074666,
+    "routeSignal": -0.013193006774074664,
     "receiving_yards": {
       "actual": 20.0,
       "mean": 30.55078125,
@@ -147195,7 +147195,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.008802137765786132,
+    "routeSignal": 0.00880213776578613,
     "receiving_yards": {
       "actual": 97.0,
       "mean": 18.19140625,
@@ -147366,7 +147366,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013229608141910378,
+    "routeSignal": -0.013229608141910374,
     "receiving_yards": {
       "actual": 68.0,
       "mean": 55.076171875,
@@ -147670,7 +147670,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.017837340568889144,
+    "routeSignal": 0.01783734056888915,
     "receiving_yards": {
       "actual": 5.0,
       "mean": 48.98046875,
@@ -148031,7 +148031,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.10663286500810075,
+    "routeSignal": 0.10663286500810076,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 43.048828125,
@@ -148088,7 +148088,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0033732157676129625,
+    "routeSignal": -0.0033732157676129556,
     "receiving_yards": {
       "actual": 134.0,
       "mean": 85.599609375,
@@ -148297,7 +148297,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.03404399527072892,
+    "routeSignal": -0.03404399527072891,
     "receiving_yards": {
       "actual": 67.0,
       "mean": 66.892578125,
@@ -148525,7 +148525,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0021652899712257035,
+    "routeSignal": -0.0021652899712256996,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 42.45703125,
@@ -148582,7 +148582,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.025368459916020433,
+    "routeSignal": -0.025368459916020426,
     "receiving_yards": {
       "actual": 15.0,
       "mean": 22.45703125,
@@ -148715,7 +148715,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.03662308017763512,
+    "routeSignal": 0.036623080177635124,
     "receiving_yards": {
       "actual": 14.0,
       "mean": 32.3671875,
@@ -148791,7 +148791,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.12705182996756828,
+    "routeSignal": 0.1270518299675683,
     "receiving_yards": {
       "actual": 51.0,
       "mean": 47.296875,
@@ -150159,7 +150159,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.029137683669355312,
+    "routeSignal": -0.029137683669355315,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 29.056640625,
@@ -150216,7 +150216,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02770034151102017,
+    "routeSignal": -0.027700341511020174,
     "receiving_yards": {
       "actual": 4.0,
       "mean": 36.416015625,
@@ -151641,7 +151641,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0032547641711789246,
+    "routeSignal": 0.0032547641711789216,
     "receiving_yards": {
       "actual": 13.0,
       "mean": 17.5078125,
@@ -151698,7 +151698,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.002189656230059698,
+    "routeSignal": 0.002189656230059699,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 27.814453125,
@@ -152002,7 +152002,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0095188545693248,
+    "routeSignal": 0.009518854569324801,
     "receiving_yards": {
       "actual": 24.0,
       "mean": 22.734375,
@@ -152192,7 +152192,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.03940690374133693,
+    "routeSignal": 0.03940690374133692,
     "receiving_yards": {
       "actual": 73.0,
       "mean": 42.169921875,
@@ -152743,7 +152743,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00032908462008239385,
+    "routeSignal": -0.0003290846200823916,
     "receiving_yards": {
       "actual": -2.0,
       "mean": 21.341796875,
@@ -153313,7 +153313,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0078084365355562905,
+    "routeSignal": 0.007808436535556291,
     "receiving_yards": {
       "actual": 19.0,
       "mean": 32.95703125,
@@ -153427,7 +153427,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0019713982844620564,
+    "routeSignal": 0.0019713982844620573,
     "receiving_yards": {
       "actual": 108.0,
       "mean": 61.453125,
@@ -153484,7 +153484,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.023607640691435634,
+    "routeSignal": -0.02360764069143563,
     "receiving_yards": {
       "actual": 129.0,
       "mean": 81.66015625,
@@ -153978,7 +153978,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.006162233356444127,
+    "routeSignal": 0.006162233356444128,
     "receiving_yards": {
       "actual": 32.0,
       "mean": 21.029296875,
@@ -154168,7 +154168,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.001570374991410691,
+    "routeSignal": 0.0015703749914106906,
     "receiving_yards": {
       "actual": 11.0,
       "mean": 40.03515625,
@@ -154529,7 +154529,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01406791490265881,
+    "routeSignal": 0.014067914902658811,
     "receiving_yards": {
       "actual": 110.0,
       "mean": 60.287109375,
@@ -154586,7 +154586,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0008963778107978238,
+    "routeSignal": -0.0008963778107978211,
     "receiving_yards": {
       "actual": 77.0,
       "mean": 61.662109375,
@@ -154643,7 +154643,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.014664764370710646,
+    "routeSignal": -0.014664764370710645,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 43.322265625,
@@ -155270,7 +155270,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02264577277960343,
+    "routeSignal": 0.022645772779603425,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 19.24609375,
@@ -155897,7 +155897,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0018455673370593778,
+    "routeSignal": -0.0018455673370593772,
     "receiving_yards": {
       "actual": 10.0,
       "mean": 19.966796875,
@@ -158519,7 +158519,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.04162848352226163,
+    "routeSignal": -0.041628483522261624,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 54.853515625,
@@ -159336,7 +159336,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02118587240928206,
+    "routeSignal": -0.021185872409282058,
     "receiving_yards": {
       "actual": 67.0,
       "mean": 65.130859375,
@@ -161122,7 +161122,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011217536477629372,
+    "routeSignal": -0.011217536477629375,
     "receiving_yards": {
       "actual": 14.0,
       "mean": 28.841796875,
@@ -161483,7 +161483,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.027646703098054747,
+    "routeSignal": -0.02764670309805475,
     "receiving_yards": {
       "actual": 60.0,
       "mean": 25.828125,
@@ -161597,7 +161597,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.017749651103355166,
+    "routeSignal": -0.017749651103355163,
     "receiving_yards": {
       "actual": 13.0,
       "mean": 18.732421875,
@@ -161749,7 +161749,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.04931926490507333,
+    "routeSignal": -0.04931926490507334,
     "receiving_yards": {
       "actual": 77.0,
       "mean": 61.658203125,
@@ -161806,7 +161806,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.024356321947872787,
+    "routeSignal": -0.024356321947872794,
     "receiving_yards": {
       "actual": 74.0,
       "mean": 42.6953125,
@@ -162148,7 +162148,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.016855099873563446,
+    "routeSignal": -0.016855099873563442,
     "receiving_yards": {
       "actual": 33.0,
       "mean": 29.37109375,
@@ -162433,7 +162433,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.01849599692009496,
+    "routeSignal": -0.018495996920094956,
     "receiving_yards": {
       "actual": 1.0,
       "mean": 27.89453125,
@@ -163250,7 +163250,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.042272898380293696,
+    "routeSignal": -0.0422728983802937,
     "receiving_yards": {
       "actual": 8.0,
       "mean": 25.677734375,
@@ -163744,7 +163744,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.02319149723117115,
+    "routeSignal": -0.023191497231171154,
     "receiving_yards": {
       "actual": 8.0,
       "mean": 17.37109375,
@@ -163972,7 +163972,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.028654338414784635,
+    "routeSignal": -0.02865433841478465,
     "receiving_yards": {
       "actual": 83.0,
       "mean": 47.013671875,
@@ -164143,7 +164143,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00674884973438293,
+    "routeSignal": -0.006748849734382928,
     "receiving_yards": {
       "actual": 2.0,
       "mean": 20.376953125,
@@ -164504,7 +164504,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011981899609182233,
+    "routeSignal": 0.011981899609182231,
     "receiving_yards": {
       "actual": 106.0,
       "mean": 19.73046875,
@@ -164561,7 +164561,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0014205772157993117,
+    "routeSignal": -0.00142057721579931,
     "receiving_yards": {
       "actual": 12.0,
       "mean": 36.818359375,
@@ -165112,7 +165112,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0613228372398109,
+    "routeSignal": 0.061322837239810885,
     "receiving_yards": {
       "actual": 61.0,
       "mean": 87.013671875,
@@ -166233,7 +166233,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0052538738546868274,
+    "routeSignal": -0.005253873854686827,
     "receiving_yards": {
       "actual": 37.0,
       "mean": 30.939453125,
@@ -166689,7 +166689,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01957665378855729,
+    "routeSignal": 0.01957665378855728,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 63.201171875,
@@ -167031,7 +167031,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.00045529885551496847,
+    "routeSignal": -0.00045529885551497037,
     "receiving_yards": {
       "actual": 112.0,
       "mean": 37.49609375,
@@ -168038,7 +168038,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0014799792758417082,
+    "routeSignal": -0.0014799792758417073,
     "receiving_yards": {
       "actual": 0.0,
       "mean": 27.109375,
@@ -168095,7 +168095,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.015554827224917979,
+    "routeSignal": -0.015554827224917972,
     "receiving_yards": {
       "actual": 61.0,
       "mean": 50.47265625,
@@ -168361,7 +168361,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.03124811852837595,
+    "routeSignal": -0.031248118528375952,
     "receiving_yards": {
       "actual": 9.0,
       "mean": 36.474609375,
@@ -168437,7 +168437,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.07156936017785592,
+    "routeSignal": -0.07156936017785594,
     "receiving_yards": {
       "actual": 35.0,
       "mean": 54.68359375,
@@ -168665,7 +168665,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011641462004200562,
+    "routeSignal": -0.011641462004200563,
     "receiving_yards": {
       "actual": 38.0,
       "mean": 42.826171875,
@@ -169387,7 +169387,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.032550009400498424,
+    "routeSignal": -0.03255000940049842,
     "receiving_yards": {
       "actual": 187.0,
       "mean": 62.828125,
@@ -169520,7 +169520,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0309641148610718,
+    "routeSignal": -0.03096411486107181,
     "receiving_yards": {
       "actual": 84.0,
       "mean": 50.291015625,
@@ -170356,7 +170356,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.003275249816923701,
+    "routeSignal": 0.0032752498169237075,
     "receiving_yards": {
       "actual": 64.0,
       "mean": 63.75390625,
@@ -171325,7 +171325,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.018479266114766746,
+    "routeSignal": -0.01847926611476675,
     "receiving_yards": {
       "actual": 70.0,
       "mean": 50.8359375,
@@ -171572,7 +171572,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.07758470397676556,
+    "routeSignal": -0.07758470397676558,
     "receiving_yards": {
       "actual": 33.0,
       "mean": 33.193359375,
@@ -171838,7 +171838,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.007745255595743009,
+    "routeSignal": -0.007745255595743003,
     "receiving_yards": {
       "actual": 68.0,
       "mean": 43.3984375,
@@ -172009,7 +172009,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.020654943140400513,
+    "routeSignal": 0.02065494314040052,
     "receiving_yards": {
       "actual": 219.0,
       "mean": 61.912109375,
@@ -172731,7 +172731,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.006224964919423746,
+    "routeSignal": 0.0062249649194237484,
     "receiving_yards": {
       "actual": 21.0,
       "mean": 35.84765625,
@@ -173073,7 +173073,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0011453024503591694,
+    "routeSignal": 0.001145302450359173,
     "receiving_yards": {
       "actual": 33.0,
       "mean": 19.3359375,
@@ -173928,7 +173928,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.04035261346790196,
+    "routeSignal": -0.04035261346790197,
     "receiving_yards": {
       "actual": 15.0,
       "mean": 62.55859375,
@@ -174042,7 +174042,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.023697698114668573,
+    "routeSignal": 0.023697698114668576,
     "receiving_yards": {
       "actual": 24.0,
       "mean": 20.765625,
@@ -174099,7 +174099,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.007531991350479907,
+    "routeSignal": 0.007531991350479909,
     "receiving_yards": {
       "actual": 54.0,
       "mean": 20.82421875,
@@ -174175,7 +174175,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.041503973325485256,
+    "routeSignal": -0.04150397332548525,
     "receiving_yards": {
       "actual": 83.0,
       "mean": 39.58203125,
@@ -174289,7 +174289,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0009198393779394032,
+    "routeSignal": -0.0009198393779394014,
     "receiving_yards": {
       "actual": 25.0,
       "mean": 38.8203125,
@@ -174346,7 +174346,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0176056177544339,
+    "routeSignal": 0.017605617754433905,
     "receiving_yards": {
       "actual": 31.0,
       "mean": 24.865234375,
@@ -174954,7 +174954,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.09557655702684816,
+    "routeSignal": -0.09557655702684814,
     "receiving_yards": {
       "actual": 23.0,
       "mean": 59.705078125,
@@ -177158,7 +177158,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011739971537665796,
+    "routeSignal": 0.011739971537665794,
     "receiving_yards": {
       "actual": 5.0,
       "mean": 13.638671875,
@@ -177386,7 +177386,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.013293834099726084,
+    "routeSignal": -0.013293834099726091,
     "receiving_yards": {
       "actual": 19.0,
       "mean": 28.705078125,
@@ -178032,7 +178032,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.033110123038744714,
+    "routeSignal": 0.03311012303874472,
     "receiving_yards": {
       "actual": 28.0,
       "mean": 22.724609375,
@@ -179552,7 +179552,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.0009943164012419128,
+    "routeSignal": 0.0009943164012419096,
     "receiving_yards": {
       "actual": 126.0,
       "mean": 64.28125,
@@ -179609,7 +179609,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.009777042659094161,
+    "routeSignal": 0.009777042659094164,
     "receiving_yards": {
       "actual": 146.0,
       "mean": 79.556640625,
@@ -180369,7 +180369,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.009537513904614369,
+    "routeSignal": 0.00953751390461437,
     "receiving_yards": {
       "actual": 65.0,
       "mean": 36.287109375,
@@ -180977,7 +180977,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.007901339329044426,
+    "routeSignal": -0.007901339329044424,
     "receiving_yards": {
       "actual": 17.0,
       "mean": 39.119140625,
@@ -181471,7 +181471,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.01809526435227781,
+    "routeSignal": 0.018095264352277814,
     "receiving_yards": {
       "actual": 31.0,
       "mean": 43.37890625,
@@ -182212,7 +182212,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02412391416113009,
+    "routeSignal": 0.024123914161130085,
     "receiving_yards": {
       "actual": 2.0,
       "mean": 31.494140625,
@@ -182421,7 +182421,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.02952917363413764,
+    "routeSignal": 0.029529173634137644,
     "receiving_yards": {
       "actual": 39.0,
       "mean": 43.865234375,
@@ -183504,7 +183504,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.04282073029268508,
+    "routeSignal": 0.042820730292685086,
     "receiving_yards": {
       "actual": 47.0,
       "mean": 39.66796875,
@@ -183561,7 +183561,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0005034808780701805,
+    "routeSignal": -0.000503480878070184,
     "receiving_yards": {
       "actual": 80.0,
       "mean": 18.615234375,
@@ -183865,7 +183865,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.012791397171269108,
+    "routeSignal": 0.01279139717126911,
     "receiving_yards": {
       "actual": 26.0,
       "mean": 39.841796875,
@@ -185195,7 +185195,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.019915714953771462,
+    "routeSignal": 0.019915714953771466,
     "receiving_yards": {
       "actual": 7.0,
       "mean": 20.919921875,
@@ -185423,7 +185423,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.013514832535211603,
+    "routeSignal": 0.013514832535211605,
     "receiving_yards": {
       "actual": 87.0,
       "mean": 39.37109375,
@@ -185480,7 +185480,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.026163167200298525,
+    "routeSignal": 0.02616316720029853,
     "receiving_yards": {
       "actual": 27.0,
       "mean": 34.47265625,
@@ -185537,7 +185537,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.025892887388254578,
+    "routeSignal": 0.02589288738825458,
     "receiving_yards": {
       "actual": 55.0,
       "mean": 68.904296875,
@@ -186050,7 +186050,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.04117168553028178,
+    "routeSignal": -0.04117168553028179,
     "receiving_yards": {
       "actual": 37.0,
       "mean": 26.3515625,
@@ -186468,7 +186468,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.017753119253581272,
+    "routeSignal": -0.01775311925358128,
     "receiving_yards": {
       "actual": 43.0,
       "mean": 21.5546875,
@@ -187399,7 +187399,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.0509054925877423,
+    "routeSignal": -0.050905492587742296,
     "receiving_yards": {
       "actual": 10.0,
       "mean": 30.095703125,
@@ -187798,7 +187798,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.011016354888957611,
+    "routeSignal": -0.011016354888957608,
     "receiving_yards": {
       "actual": 98.0,
       "mean": 43.986328125,
@@ -189337,7 +189337,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.06387064886382217,
+    "routeSignal": -0.06387064886382215,
     "receiving_yards": {
       "actual": 22.0,
       "mean": 23.015625,
@@ -189413,7 +189413,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.05469587652314454,
+    "routeSignal": -0.05469587652314453,
     "receiving_yards": {
       "actual": 6.0,
       "mean": 25.3515625,
@@ -189527,7 +189527,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": -0.004169838857239589,
+    "routeSignal": -0.004169838857239585,
     "receiving_yards": {
       "actual": 20.0,
       "mean": 22.734375,
@@ -190059,7 +190059,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.00906509595149686,
+    "routeSignal": 0.009065095951496861,
     "receiving_yards": {
       "actual": 13.0,
       "mean": 47.958984375,
@@ -190192,7 +190192,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.011903070191749196,
+    "routeSignal": 0.011903070191749198,
     "receiving_yards": {
       "actual": 113.0,
       "mean": 40.615234375,
@@ -190249,7 +190249,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.027305019985943486,
+    "routeSignal": 0.027305019985943493,
     "receiving_yards": {
       "actual": 38.0,
       "mean": 57.626953125,
@@ -190363,7 +190363,7 @@
       "receptions": 1.0,
       "receiving_yards": 1.0
     },
-    "routeSignal": 0.012057287076771003,
+    "routeSignal": 0.012057287076771006,
     "receiving_yards": {
       "actual": 51.0,
       "mean": 31.623046875,
@@ -190906,6 +190906,1697 @@
       "mean": 2.0390625,
       "unadjustedMean": 2.0390625,
       "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0030061",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "TE",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 12.0,
+      "mean": 13.2265625,
+      "unadjustedMean": 13.2265625,
+      "baseline": 7.166666666666667,
+      "p10": 0.0,
+      "p90": 37.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 1.37890625,
+      "unadjustedMean": 1.37890625,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.095703125,
+      "unadjustedMean": 0.095703125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.07421875,
+      "unadjustedMean": 2.07421875,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0033908",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 46.0,
+      "mean": 22.291015625,
+      "unadjustedMean": 22.291015625,
+      "baseline": 20.833333333333332,
+      "p10": 0.0,
+      "p90": 54.900000000000034
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 2.0,
+      "unadjustedMean": 2.0,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.13671875,
+      "unadjustedMean": 0.13671875,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 3.06640625,
+      "unadjustedMean": 3.06640625,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0036912",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        7.04296875,
+        6.7109375,
+        6.333984375,
+        5.982421875
+      ],
+      "receptions": [
+        4.275390625,
+        4.05078125,
+        3.8515625,
+        3.62109375
+      ],
+      "receiving_yards": [
+        56.52734375,
+        53.677734375,
+        50.861328125,
+        48.056640625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.08719921727855591,
+    "receiving_yards": {
+      "actual": 99.0,
+      "mean": 56.52734375,
+      "unadjustedMean": 56.52734375,
+      "baseline": 73.5,
+      "p10": 10.100000000000001,
+      "p90": 106.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 4.275390625,
+      "unadjustedMean": 4.275390625,
+      "baseline": 5.5,
+      "p10": 1.0,
+      "p90": 8.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.33203125,
+      "unadjustedMean": 0.33203125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 7.0,
+      "mean": 7.04296875,
+      "unadjustedMean": 7.04296875,
+      "baseline": 10.0,
+      "p10": 3.0,
+      "p90": 12.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0036980",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 22.0,
+      "mean": 9.296875,
+      "unadjustedMean": 9.296875,
+      "baseline": 9.0,
+      "p10": 0.0,
+      "p90": 28.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 0.86328125,
+      "unadjustedMean": 0.86328125,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.044921875,
+      "unadjustedMean": 0.044921875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 1.447265625,
+      "unadjustedMean": 1.447265625,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0037132",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 5.9296875,
+      "unadjustedMean": 5.9296875,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 20.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.52734375,
+      "unadjustedMean": 0.52734375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.041015625,
+      "unadjustedMean": 0.041015625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 0.904296875,
+      "unadjustedMean": 0.904296875,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0037545",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 20.822265625,
+      "unadjustedMean": 20.822265625,
+      "baseline": 19.0,
+      "p10": 0.0,
+      "p90": 55.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.841796875,
+      "unadjustedMean": 1.841796875,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.11328125,
+      "unadjustedMean": 0.11328125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 2.7421875,
+      "unadjustedMean": 2.7421875,
+      "baseline": 3.1666666666666665,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0038543",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        9.978515625,
+        10.478515625,
+        10.9921875,
+        11.46875
+      ],
+      "receptions": [
+        6.798828125,
+        7.13671875,
+        7.47265625,
+        7.830078125
+      ],
+      "receiving_yards": [
+        90.91015625,
+        95.466796875,
+        100.0,
+        104.5234375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.040806940535447596,
+    "receiving_yards": {
+      "actual": 65.0,
+      "mean": 90.91015625,
+      "unadjustedMean": 90.91015625,
+      "baseline": 113.5,
+      "p10": 31.1,
+      "p90": 164.80000000000007
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 6.798828125,
+      "unadjustedMean": 6.798828125,
+      "baseline": 6.166666666666667,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.595703125,
+      "unadjustedMean": 0.595703125,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 9.978515625,
+      "unadjustedMean": 9.978515625,
+      "baseline": 8.5,
+      "p10": 6.0,
+      "p90": 15.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0038797",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 37.0,
+      "mean": 9.49609375,
+      "unadjustedMean": 9.49609375,
+      "baseline": 13.333333333333334,
+      "p10": 0.0,
+      "p90": 27.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 1.16796875,
+      "unadjustedMean": 1.16796875,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.041015625,
+      "unadjustedMean": 0.041015625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 1.625,
+      "unadjustedMean": 1.625,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039165",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 7.0,
+      "mean": 15.607421875,
+      "unadjustedMean": 15.607421875,
+      "baseline": 10.833333333333334,
+      "p10": 0.0,
+      "p90": 38.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.876953125,
+      "unadjustedMean": 1.876953125,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.08984375,
+      "unadjustedMean": 0.08984375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.50390625,
+      "unadjustedMean": 2.50390625,
+      "baseline": 2.1666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039793",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "TE",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        3.80859375,
+        4.0078125,
+        4.193359375,
+        4.380859375
+      ],
+      "receptions": [
+        2.61328125,
+        2.748046875,
+        2.880859375,
+        2.998046875
+      ],
+      "receiving_yards": [
+        25.650390625,
+        26.94921875,
+        28.1796875,
+        29.494140625
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.03186137615338208,
+    "receiving_yards": {
+      "actual": 48.0,
+      "mean": 25.650390625,
+      "unadjustedMean": 25.650390625,
+      "baseline": 18.166666666666668,
+      "p10": 0.0,
+      "p90": 58.0
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 2.61328125,
+      "unadjustedMean": 2.61328125,
+      "baseline": 2.1666666666666665,
+      "p10": 1.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.1796875,
+      "unadjustedMean": 0.1796875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 3.80859375,
+      "unadjustedMean": 3.80859375,
+      "baseline": 3.6666666666666665,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0040867",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "WR",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        5.927734375,
+        5.6171875,
+        5.322265625,
+        5.015625
+      ],
+      "receptions": [
+        3.896484375,
+        3.703125,
+        3.505859375,
+        3.322265625
+      ],
+      "receiving_yards": [
+        43.509765625,
+        41.3203125,
+        39.19140625,
+        37.0
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.0702681222565568,
+    "receiving_yards": {
+      "actual": 64.0,
+      "mean": 43.509765625,
+      "unadjustedMean": 43.509765625,
+      "baseline": 40.0,
+      "p10": 8.100000000000001,
+      "p90": 87.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 3.896484375,
+      "unadjustedMean": 3.896484375,
+      "baseline": 4.166666666666667,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.220703125,
+      "unadjustedMean": 0.220703125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 5.927734375,
+      "unadjustedMean": 5.927734375,
+      "baseline": 6.0,
+      "p10": 2.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0041483",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "TE",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 38.0,
+      "mean": 10.75390625,
+      "unadjustedMean": 10.75390625,
+      "baseline": 11.666666666666666,
+      "p10": 0.0,
+      "p90": 31.0
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 1.19921875,
+      "unadjustedMean": 1.19921875,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.0546875,
+      "unadjustedMean": 0.0546875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 1.75,
+      "unadjustedMean": 1.75,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0032464",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.017574582932699763,
+    "receiving_yards": {
+      "actual": 46.0,
+      "mean": 25.482421875,
+      "unadjustedMean": 25.482421875,
+      "baseline": 23.833333333333332,
+      "p10": 0.0,
+      "p90": 63.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 2.4375,
+      "unadjustedMean": 2.4375,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.14453125,
+      "unadjustedMean": 0.14453125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 3.55078125,
+      "unadjustedMean": 3.55078125,
+      "baseline": 5.0,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0034827",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.744140625,
+        6.40625,
+        6.0625,
+        5.7109375
+      ],
+      "receptions": [
+        4.2265625,
+        4.021484375,
+        3.796875,
+        3.61328125
+      ],
+      "receiving_yards": [
+        51.63671875,
+        49.0390625,
+        46.453125,
+        43.888671875
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.08702212102281968,
+    "receiving_yards": {
+      "actual": 113.0,
+      "mean": 51.63671875,
+      "unadjustedMean": 51.63671875,
+      "baseline": 59.0,
+      "p10": 11.0,
+      "p90": 96.90000000000003
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 4.2265625,
+      "unadjustedMean": 4.2265625,
+      "baseline": 4.666666666666667,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 2.0,
+      "mean": 0.30859375,
+      "unadjustedMean": 0.30859375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 6.744140625,
+      "unadjustedMean": 6.744140625,
+      "baseline": 6.666666666666667,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0035537",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 24.0,
+      "mean": 16.54296875,
+      "unadjustedMean": 16.54296875,
+      "baseline": 19.666666666666668,
+      "p10": 0.0,
+      "p90": 41.0
+    },
+    "receptions": {
+      "actual": 2.0,
+      "mean": 1.8671875,
+      "unadjustedMean": 1.8671875,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.1015625,
+      "unadjustedMean": 0.1015625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 2.0,
+      "mean": 2.53515625,
+      "unadjustedMean": 2.53515625,
+      "baseline": 2.6666666666666665,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0035689",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "TE",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 17.58984375,
+      "unadjustedMean": 17.58984375,
+      "baseline": 16.833333333333332,
+      "p10": 0.0,
+      "p90": 43.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.701171875,
+      "unadjustedMean": 1.701171875,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.087890625,
+      "unadjustedMean": 0.087890625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 2.43359375,
+      "unadjustedMean": 2.43359375,
+      "baseline": 2.8333333333333335,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0036275",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 40.0,
+      "mean": 18.10546875,
+      "unadjustedMean": 18.10546875,
+      "baseline": 21.166666666666668,
+      "p10": 0.0,
+      "p90": 45.900000000000034
+    },
+    "receptions": {
+      "actual": 4.0,
+      "mean": 2.369140625,
+      "unadjustedMean": 2.369140625,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.10546875,
+      "unadjustedMean": 0.107421875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 3.12109375,
+      "unadjustedMean": 3.12109375,
+      "baseline": 3.1666666666666665,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0037248",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 14.181640625,
+      "unadjustedMean": 14.181640625,
+      "baseline": 7.0,
+      "p10": 0.0,
+      "p90": 35.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.6015625,
+      "unadjustedMean": 1.6015625,
+      "baseline": 1.3333333333333333,
+      "p10": 0.0,
+      "p90": 3.900000000000034
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.08203125,
+      "unadjustedMean": 0.08203125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 2.205078125,
+      "unadjustedMean": 2.205078125,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 5.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0037261",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.455078125,
+        6.12890625,
+        5.8203125,
+        5.48828125
+      ],
+      "receptions": [
+        4.26953125,
+        4.0546875,
+        3.83984375,
+        3.640625
+      ],
+      "receiving_yards": [
+        50.478515625,
+        47.96875,
+        45.4453125,
+        42.912109375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.08846929713714571,
+    "receiving_yards": {
+      "actual": 130.0,
+      "mean": 50.478515625,
+      "unadjustedMean": 50.478515625,
+      "baseline": 62.666666666666664,
+      "p10": 11.0,
+      "p90": 95.0
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 4.26953125,
+      "unadjustedMean": 4.26953125,
+      "baseline": 4.666666666666667,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.291015625,
+      "unadjustedMean": 0.291015625,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 5.0,
+      "mean": 6.455078125,
+      "unadjustedMean": 6.455078125,
+      "baseline": 6.333333333333333,
+      "p10": 3.0,
+      "p90": 10.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0038679",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 12.9375,
+      "unadjustedMean": 12.9375,
+      "baseline": 9.333333333333334,
+      "p10": 0.0,
+      "p90": 36.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.1171875,
+      "unadjustedMean": 1.1171875,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.095703125,
+      "unadjustedMean": 0.095703125,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.8828125,
+      "unadjustedMean": 1.8828125,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0038933",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "TE",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        3.921875,
+        3.72265625,
+        3.52734375,
+        3.302734375
+      ],
+      "receptions": [
+        2.734375,
+        2.59765625,
+        2.4765625,
+        2.328125
+      ],
+      "receiving_yards": [
+        29.30859375,
+        27.82421875,
+        26.39453125,
+        24.8984375
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.05105221783700265,
+    "receiving_yards": {
+      "actual": 6.0,
+      "mean": 29.30859375,
+      "unadjustedMean": 29.30859375,
+      "baseline": 44.0,
+      "p10": 0.0,
+      "p90": 65.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 2.734375,
+      "unadjustedMean": 2.734375,
+      "baseline": 3.1666666666666665,
+      "p10": 0.0,
+      "p90": 5.900000000000034
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.18359375,
+      "unadjustedMean": 0.18359375,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 4.0,
+      "mean": 3.921875,
+      "unadjustedMean": 3.921875,
+      "baseline": 4.333333333333333,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0039901",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.026730683156630724,
+    "receiving_yards": {
+      "actual": 23.0,
+      "mean": 27.78515625,
+      "unadjustedMean": 27.78515625,
+      "baseline": 10.666666666666666,
+      "p10": 0.0,
+      "p90": 64.80000000000007
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 2.232421875,
+      "unadjustedMean": 2.232421875,
+      "baseline": 1.3333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.154296875,
+      "unadjustedMean": 0.154296875,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 3.724609375,
+      "unadjustedMean": 3.724609375,
+      "baseline": 3.5,
+      "p10": 1.0,
+      "p90": 7.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0039919",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": {
+      "targets": [
+        6.984375,
+        6.638671875,
+        6.275390625,
+        5.931640625
+      ],
+      "receptions": [
+        4.513671875,
+        4.29296875,
+        4.068359375,
+        3.830078125
+      ],
+      "receiving_yards": [
+        61.869140625,
+        58.802734375,
+        55.708984375,
+        52.591796875
+      ]
+    },
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.06238136329388995,
+    "receiving_yards": {
+      "actual": 102.0,
+      "mean": 61.869140625,
+      "unadjustedMean": 61.869140625,
+      "baseline": 78.5,
+      "p10": 17.1,
+      "p90": 119.80000000000007
+    },
+    "receptions": {
+      "actual": 5.0,
+      "mean": 4.513671875,
+      "unadjustedMean": 4.513671875,
+      "baseline": 4.5,
+      "p10": 2.0,
+      "p90": 8.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.400390625,
+      "unadjustedMean": 0.400390625,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 6.0,
+      "mean": 6.984375,
+      "unadjustedMean": 6.984375,
+      "baseline": 6.5,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0040236",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 17.0,
+      "mean": 11.185546875,
+      "unadjustedMean": 11.185546875,
+      "baseline": 6.833333333333333,
+      "p10": 0.0,
+      "p90": 28.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 1.318359375,
+      "unadjustedMean": 1.318359375,
+      "baseline": 0.6666666666666666,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.052734375,
+      "unadjustedMean": 0.052734375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 1.796875,
+      "unadjustedMean": 1.796875,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0040735",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": -0.013718650894657507,
+    "receiving_yards": {
+      "actual": 92.0,
+      "mean": 55.45703125,
+      "unadjustedMean": 55.45703125,
+      "baseline": 50.5,
+      "p10": 14.0,
+      "p90": 106.0
+    },
+    "receptions": {
+      "actual": 6.0,
+      "mean": 4.6484375,
+      "unadjustedMean": 4.6484375,
+      "baseline": 4.333333333333333,
+      "p10": 2.0,
+      "p90": 8.0
+    },
+    "receiving_tds": {
+      "actual": 1.0,
+      "mean": 0.3046875,
+      "unadjustedMean": 0.3046875,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 8.0,
+      "mean": 6.86328125,
+      "unadjustedMean": 6.86328125,
+      "baseline": 6.666666666666667,
+      "p10": 3.0,
+      "p90": 11.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0041051",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "WR",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 6.0,
+      "mean": 11.3046875,
+      "unadjustedMean": 11.3046875,
+      "baseline": 18.666666666666668,
+      "p10": 0.0,
+      "p90": 39.0
+    },
+    "receptions": {
+      "actual": 1.0,
+      "mean": 0.916015625,
+      "unadjustedMean": 0.916015625,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.076171875,
+      "unadjustedMean": 0.076171875,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 1.0,
+      "mean": 1.49609375,
+      "unadjustedMean": 1.49609375,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0041558",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "TE",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 416,
+      "games": 109,
+      "trainedThroughWeek": 14,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 22.0,
+      "mean": 19.130859375,
+      "unadjustedMean": 19.130859375,
+      "baseline": 16.833333333333332,
+      "p10": 0.0,
+      "p90": 48.900000000000034
+    },
+    "receptions": {
+      "actual": 3.0,
+      "mean": 1.724609375,
+      "unadjustedMean": 1.724609375,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.09375,
+      "unadjustedMean": 0.09375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 3.0,
+      "mean": 2.55859375,
+      "unadjustedMean": 2.55859375,
+      "baseline": 1.8333333333333333,
       "p10": 0.0,
       "p90": 5.0
     },
@@ -233480,6 +235171,414 @@
     "family": "rushing"
   },
   {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0034844",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 37.0,
+      "mean": 43.232421875,
+      "unadjustedMean": 43.232421875,
+      "baseline": 46.166666666666664,
+      "p10": 9.0,
+      "p90": 84.0
+    },
+    "carries": {
+      "actual": 11.0,
+      "mean": 10.546875,
+      "unadjustedMean": 10.546875,
+      "baseline": 11.833333333333334,
+      "p10": 4.0,
+      "p90": 17.900000000000034
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.3046875,
+      "unadjustedMean": 0.3046875,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0037745",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 0.0,
+      "mean": 9.44921875,
+      "unadjustedMean": 9.44921875,
+      "baseline": 4.5,
+      "p10": 0.0,
+      "p90": 29.0
+    },
+    "carries": {
+      "actual": 0.0,
+      "mean": 2.63671875,
+      "unadjustedMean": 2.63671875,
+      "baseline": 1.8333333333333333,
+      "p10": 0.0,
+      "p90": 7.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.052734375,
+      "unadjustedMean": 0.052734375,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0038555",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 13.0,
+      "mean": 23.90234375,
+      "unadjustedMean": 23.90234375,
+      "baseline": 28.5,
+      "p10": 1.0,
+      "p90": 55.900000000000034
+    },
+    "carries": {
+      "actual": 4.0,
+      "mean": 5.697265625,
+      "unadjustedMean": 5.697265625,
+      "baseline": 7.666666666666667,
+      "p10": 1.0,
+      "p90": 11.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.185546875,
+      "unadjustedMean": 0.185546875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0038797",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 49.0,
+      "mean": 63.623046875,
+      "unadjustedMean": 63.623046875,
+      "baseline": 75.5,
+      "p10": 19.1,
+      "p90": 111.0
+    },
+    "carries": {
+      "actual": 9.0,
+      "mean": 14.478515625,
+      "unadjustedMean": 14.478515625,
+      "baseline": 17.166666666666668,
+      "p10": 7.0,
+      "p90": 21.900000000000034
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.466796875,
+      "unadjustedMean": 0.466796875,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039165",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 60.0,
+      "mean": 66.2578125,
+      "unadjustedMean": 66.2578125,
+      "baseline": 71.33333333333333,
+      "p10": 20.200000000000003,
+      "p90": 113.0
+    },
+    "carries": {
+      "actual": 15.0,
+      "mean": 14.95703125,
+      "unadjustedMean": 14.95703125,
+      "baseline": 16.333333333333332,
+      "p10": 7.0,
+      "p90": 24.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.501953125,
+      "unadjustedMean": 0.501953125,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039398",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "QB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 34.0,
+      "mean": 18.328125,
+      "unadjustedMean": 18.328125,
+      "baseline": 22.833333333333332,
+      "p10": 0.0,
+      "p90": 47.900000000000034
+    },
+    "carries": {
+      "actual": 3.0,
+      "mean": 3.958984375,
+      "unadjustedMean": 3.958984375,
+      "baseline": 4.666666666666667,
+      "p10": 0.0,
+      "p90": 8.0
+    },
+    "rushing_tds": {
+      "actual": 1.0,
+      "mean": 0.119140625,
+      "unadjustedMean": 0.119140625,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039746",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "RB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "rushing_yards": {
+      "actual": 17.0,
+      "mean": 19.33984375,
+      "unadjustedMean": 19.33984375,
+      "baseline": 19.166666666666668,
+      "p10": 0.0,
+      "p90": 46.0
+    },
+    "carries": {
+      "actual": 5.0,
+      "mean": 4.62890625,
+      "unadjustedMean": 4.62890625,
+      "baseline": 5.166666666666667,
+      "p10": 0.0,
+      "p90": 10.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.130859375,
+      "unadjustedMean": 0.130859375,
+      "baseline": 0.16666666666666666,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0034857",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "QB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 47.0,
+      "mean": 33.2734375,
+      "unadjustedMean": 33.2734375,
+      "baseline": 30.333333333333332,
+      "p10": 3.0,
+      "p90": 70.0
+    },
+    "carries": {
+      "actual": 7.0,
+      "mean": 6.8203125,
+      "unadjustedMean": 6.8203125,
+      "baseline": 6.0,
+      "p10": 2.0,
+      "p90": 12.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.44921875,
+      "unadjustedMean": 0.44921875,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0036275",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 25.0,
+      "mean": 52.8515625,
+      "unadjustedMean": 52.8515625,
+      "baseline": 54.833333333333336,
+      "p10": 13.100000000000001,
+      "p90": 98.90000000000003
+    },
+    "carries": {
+      "actual": 9.0,
+      "mean": 12.53515625,
+      "unadjustedMean": 12.53515625,
+      "baseline": 15.833333333333334,
+      "p10": 5.100000000000001,
+      "p90": 20.0
+    },
+    "rushing_tds": {
+      "actual": 1.0,
+      "mean": 0.427734375,
+      "unadjustedMean": 0.427734375,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0037248",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 115.0,
+      "mean": 89.337890625,
+      "unadjustedMean": 89.337890625,
+      "baseline": 103.16666666666667,
+      "p10": 36.0,
+      "p90": 157.0
+    },
+    "carries": {
+      "actual": 20.0,
+      "mean": 18.740234375,
+      "unadjustedMean": 18.740234375,
+      "baseline": 22.0,
+      "p10": 11.0,
+      "p90": 29.0
+    },
+    "rushing_tds": {
+      "actual": 0.0,
+      "mean": 0.83984375,
+      "unadjustedMean": 0.83984375,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0039918",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "QB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 48.0,
+      "mean": 13.77734375,
+      "unadjustedMean": 13.77734375,
+      "baseline": 10.166666666666666,
+      "p10": 0.0,
+      "p90": 34.0
+    },
+    "carries": {
+      "actual": 5.0,
+      "mean": 3.173828125,
+      "unadjustedMean": 3.173828125,
+      "baseline": 3.6666666666666665,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "rushing_tds": {
+      "actual": 1.0,
+      "mean": 0.1328125,
+      "unadjustedMean": 0.1328125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0040236",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "RB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "rushing_yards": {
+      "actual": 42.0,
+      "mean": 55.119140625,
+      "unadjustedMean": 55.119140625,
+      "baseline": 57.833333333333336,
+      "p10": 16.0,
+      "p90": 105.0
+    },
+    "carries": {
+      "actual": 9.0,
+      "mean": 12.630859375,
+      "unadjustedMean": 12.630859375,
+      "baseline": 14.833333333333334,
+      "p10": 6.0,
+      "p90": 20.0
+    },
+    "rushing_tds": {
+      "actual": 1.0,
+      "mean": 0.48046875,
+      "unadjustedMean": 0.48046875,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "family": "rushing"
+  },
+  {
     "game_id": "2026_01_NE_SEA",
     "player_id": "00-0034869",
     "week": 1,
@@ -255274,6 +257373,256 @@
       "mean": 0.689453125,
       "unadjustedMean": 0.689453125,
       "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0034869",
+    "week": 15,
+    "team": "SEA",
+    "opponent": "PHI",
+    "position": "QB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "passing_yards": {
+      "actual": 221.0,
+      "mean": 207.548828125,
+      "unadjustedMean": 207.548828125,
+      "baseline": 217.5,
+      "p10": 104.0,
+      "p90": 310.90000000000003
+    },
+    "attempts": {
+      "actual": 28.0,
+      "mean": 29.0703125,
+      "unadjustedMean": 29.0703125,
+      "baseline": 28.666666666666668,
+      "p10": 18.0,
+      "p90": 40.0
+    },
+    "completions": {
+      "actual": 21.0,
+      "mean": 18.736328125,
+      "unadjustedMean": 18.736328125,
+      "baseline": 17.833333333333332,
+      "p10": 11.0,
+      "p90": 27.0
+    },
+    "passing_tds": {
+      "actual": 2.0,
+      "mean": 1.318359375,
+      "unadjustedMean": 1.318359375,
+      "baseline": 1.6666666666666667,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.671875,
+      "unadjustedMean": 0.671875,
+      "baseline": 1.0,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0038400",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "QB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "passing_yards": {
+      "actual": 19.0,
+      "mean": 178.748046875,
+      "unadjustedMean": 178.748046875,
+      "baseline": 154.33333333333334,
+      "p10": 46.0,
+      "p90": 284.0
+    },
+    "attempts": {
+      "actual": 6.0,
+      "mean": 26.650390625,
+      "unadjustedMean": 26.650390625,
+      "baseline": 27.0,
+      "p10": 9.100000000000001,
+      "p90": 41.0
+    },
+    "completions": {
+      "actual": 2.0,
+      "mean": 16.5390625,
+      "unadjustedMean": 16.5390625,
+      "baseline": 16.666666666666668,
+      "p10": 4.100000000000001,
+      "p90": 25.0
+    },
+    "passing_tds": {
+      "actual": 0.0,
+      "mean": 1.03125,
+      "unadjustedMean": 1.03125,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "passing_interceptions": {
+      "actual": 1.0,
+      "mean": 0.68359375,
+      "unadjustedMean": 0.68359375,
+      "baseline": 0.5,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "player_id": "00-0039398",
+    "week": 15,
+    "team": "PHI",
+    "opponent": "SEA",
+    "position": "QB",
+    "kickoff": "2026-12-19T22:00:00+00:00",
+    "passing_yards": {
+      "actual": 235.0,
+      "mean": 171.810546875,
+      "unadjustedMean": 171.810546875,
+      "baseline": 156.33333333333334,
+      "p10": 30.0,
+      "p90": 291.0
+    },
+    "attempts": {
+      "actual": 24.0,
+      "mean": 25.060546875,
+      "unadjustedMean": 25.060546875,
+      "baseline": 24.166666666666668,
+      "p10": 5.0,
+      "p90": 38.900000000000034
+    },
+    "completions": {
+      "actual": 16.0,
+      "mean": 15.58984375,
+      "unadjustedMean": 15.58984375,
+      "baseline": 13.666666666666666,
+      "p10": 3.0,
+      "p90": 25.0
+    },
+    "passing_tds": {
+      "actual": 1.0,
+      "mean": 0.982421875,
+      "unadjustedMean": 0.982421875,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.75,
+      "unadjustedMean": 0.75,
+      "baseline": 0.8333333333333334,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0034857",
+    "week": 15,
+    "team": "BUF",
+    "opponent": "CHI",
+    "position": "QB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "passing_yards": {
+      "actual": 296.0,
+      "mean": 230.02734375,
+      "unadjustedMean": 230.02734375,
+      "baseline": 214.66666666666666,
+      "p10": 134.0,
+      "p90": 322.90000000000003
+    },
+    "attempts": {
+      "actual": 28.0,
+      "mean": 31.34765625,
+      "unadjustedMean": 31.34765625,
+      "baseline": 30.5,
+      "p10": 21.0,
+      "p90": 41.0
+    },
+    "completions": {
+      "actual": 17.0,
+      "mean": 20.185546875,
+      "unadjustedMean": 20.185546875,
+      "baseline": 19.166666666666668,
+      "p10": 13.0,
+      "p90": 28.0
+    },
+    "passing_tds": {
+      "actual": 4.0,
+      "mean": 1.544921875,
+      "unadjustedMean": 1.544921875,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "passing_interceptions": {
+      "actual": 1.0,
+      "mean": 0.736328125,
+      "unadjustedMean": 0.736328125,
+      "baseline": 1.3333333333333333,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "family": "passing"
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "player_id": "00-0039918",
+    "week": 15,
+    "team": "CHI",
+    "opponent": "BUF",
+    "position": "QB",
+    "kickoff": "2026-12-20T01:20:00+00:00",
+    "passing_yards": {
+      "actual": 391.0,
+      "mean": 234.0,
+      "unadjustedMean": 234.0,
+      "baseline": 251.33333333333334,
+      "p10": 141.1,
+      "p90": 334.0
+    },
+    "attempts": {
+      "actual": 36.0,
+      "mean": 32.150390625,
+      "unadjustedMean": 32.150390625,
+      "baseline": 32.833333333333336,
+      "p10": 22.0,
+      "p90": 42.0
+    },
+    "completions": {
+      "actual": 26.0,
+      "mean": 20.755859375,
+      "unadjustedMean": 20.755859375,
+      "baseline": 20.166666666666668,
+      "p10": 14.0,
+      "p90": 29.0
+    },
+    "passing_tds": {
+      "actual": 1.0,
+      "mean": 1.580078125,
+      "unadjustedMean": 1.580078125,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "passing_interceptions": {
+      "actual": 0.0,
+      "mean": 0.71875,
+      "unadjustedMean": 0.71875,
+      "baseline": 1.0,
       "p10": 0.0,
       "p90": 2.0
     },
