@@ -1,6 +1,6 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-20T21:46:53.718182+00:00
-Current-season tests: 3945; Brier 0.1477 vs baseline 0.1617.
+Generated 2026-12-20T22:24:31.398693+00:00
+Current-season tests: 4093; Brier 0.1480 vs baseline 0.1618.
 
 ## SF at LAC
 2026-12-18T01:15:00+00:00
@@ -72,8 +72,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - MIN: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 14.774445558173788 percentage points, neutral seconds/play 32.73831775700935. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - DET: recent RZ pass rate 0.3829787234042553, RZ pass-over-expected -5.508117433241073 percentage points, neutral seconds/play 31.4. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 80.1%; fair odds -403; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Justin Jefferson — Additional research candidate**: estimated ATTD 48.8%; fair odds 105; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 80.2%; fair odds -405; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Justin Jefferson — Additional research candidate**: estimated ATTD 48.7%; fair odds 105; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Amon-Ra St. Brown — Additional research candidate**: estimated ATTD 39.2%; fair odds 155; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## NE at KC
@@ -90,9 +90,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - KC: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 8.444294847291092 percentage points, neutral seconds/play 29.870229007633586. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NE: recent RZ pass rate 0.6, RZ pass-over-expected 1.7879543701807659 percentage points, neutral seconds/play 33.48936170212766. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.3%; fair odds -180; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.4%; fair odds -181; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Rhamondre Stevenson — Additional research candidate**: estimated ATTD 48.4%; fair odds 107; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Travis Kelce — Additional research candidate**: estimated ATTD 34.2%; fair odds 192; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Travis Kelce — Additional research candidate**: estimated ATTD 34.1%; fair odds 193; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
