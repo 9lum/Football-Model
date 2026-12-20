@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-19T22:58:09.486154+00:00
+Generated 2026-12-20T01:46:32.159998+00:00
 Current-season tests: 3907; Brier 0.1473 vs baseline 0.1612.
 
 ## SF at LAC
@@ -12,21 +12,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## CHI at BUF
 2026-12-20T01:20:00+00:00
-### 1. Red zone & opportunity
-- James Cook (BUF RB): 17 RZ carries, 2 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.39, actual TD 5.
-- Kyle Monangai (CHI RB): 9 RZ carries, 0 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.51, actual TD 3.
-- D'Andre Swift (CHI RB): 3 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.19, actual TD 2.
-### 2. Position matchup & leverage
-- BUF: opponent RZ EPA 0.01073447957089897; pass EPA -0.15296324988579874; rush EPA 0.02730720290231863. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CHI: opponent RZ EPA -0.26755987642863827; pass EPA -0.10899350075910398; rush EPA 0.03956046563992285. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- BUF: recent RZ pass rate 0.4642857142857143, RZ pass-over-expected -4.550325584464839 percentage points, neutral seconds/play 33.193548387096776. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- CHI: recent RZ pass rate 0.48148148148148145, RZ pass-over-expected -7.059591492781272 percentage points, neutral seconds/play 29.240384615384617. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **James Cook — Core research · highest estimated probability**: estimated ATTD 58.5%; fair odds -141; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Kyle Monangai — Additional research candidate**: estimated ATTD 36.7%; fair odds 172; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **D'Andre Swift — Additional research candidate**: estimated ATTD 35.0%; fair odds 185; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CIN at CAR
 2026-12-20T18:00:00+00:00
