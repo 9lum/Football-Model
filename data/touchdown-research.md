@@ -1,5 +1,5 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-21T13:31:39.581764+00:00
+Generated 2026-12-21T15:28:49.047628+00:00
 Current-season tests: 4180; Brier 0.1486 vs baseline 0.1623.
 
 ## SF at LAC
