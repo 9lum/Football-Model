@@ -1,6 +1,6 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-21T06:43:39.776312+00:00
-Current-season tests: 4164; Brier 0.1491 vs baseline 0.1628.
+Generated 2026-12-21T13:31:39.581764+00:00
+Current-season tests: 4180; Brier 0.1486 vs baseline 0.1623.
 
 ## SF at LAC
 2026-12-18T01:15:00+00:00
@@ -69,14 +69,14 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Rhamondre Stevenson (NE RB): 11 RZ carries, 3 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.24, actual TD 4.
 - Travis Kelce (KC TE): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.02, actual TD 3.
 ### 2. Position matchup & leverage
-- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.1151314601999301; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.11513146019993013; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NE: opponent RZ EPA -0.4483198121823886; pass EPA -0.21858533571043492; rush EPA -0.016750119712037184. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
 {"book": "DraftKings", "total": 37.5, "homeSpread": -10.5, "homeImpliedPoints": 24.0, "awayImpliedPoints": 13.5, "updatedAt": "2026-12-21T02:44:18Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - KC: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 8.444294847291092 percentage points, neutral seconds/play 29.870229007633586. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NE: recent RZ pass rate 0.6, RZ pass-over-expected 1.7879543701807659 percentage points, neutral seconds/play 33.48936170212766. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.3%; fair odds -181; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.3%; fair odds -180; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Rhamondre Stevenson — Additional research candidate**: estimated ATTD 48.4%; fair odds 107; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Travis Kelce — Additional research candidate**: estimated ATTD 34.0%; fair odds 194; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
