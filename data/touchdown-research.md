@@ -1,6 +1,6 @@
 # Week 15 Anytime Touchdown Research
-Generated 2026-12-21T00:30:23.117666+00:00
-Current-season tests: 4093; Brier 0.1480 vs baseline 0.1618.
+Generated 2026-12-21T05:55:00.765627+00:00
+Current-season tests: 4164; Brier 0.1491 vs baseline 0.1628.
 
 ## SF at LAC
 2026-12-18T01:15:00+00:00
@@ -60,21 +60,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## DET at MIN
 2026-12-21T01:20:00+00:00
-### 1. Red zone & opportunity
-- Jahmyr Gibbs (DET RB): 16 RZ carries, 1 RZ targets, 7 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.70, actual TD 6.
-- Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.99, actual TD 1.
-- Amon-Ra St. Brown (DET WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.13, actual TD 2.
-### 2. Position matchup & leverage
-- MIN: opponent RZ EPA 0.20001083411797943; pass EPA -0.029934072692859182; rush EPA -0.0047512569925441655. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- DET: opponent RZ EPA 0.14502069943024182; pass EPA -0.04216631085489294; rush EPA -0.046181562050268604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
-- MIN: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 14.774445558173788 percentage points, neutral seconds/play 32.73831775700935. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- DET: recent RZ pass rate 0.3829787234042553, RZ pass-over-expected -5.508117433241073 percentage points, neutral seconds/play 31.4. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 80.2%; fair odds -405; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Justin Jefferson — Additional research candidate**: estimated ATTD 48.7%; fair odds 105; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Amon-Ra St. Brown — Additional research candidate**: estimated ATTD 39.2%; fair odds 155; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## NE at KC
 2026-12-22T01:15:00+00:00
@@ -83,16 +69,16 @@ Archived pregame projections retained during play; these are not live scoring pr
 - Rhamondre Stevenson (NE RB): 11 RZ carries, 3 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.24, actual TD 4.
 - Travis Kelce (KC TE): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.02, actual TD 3.
 ### 2. Position matchup & leverage
-- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.11513146019993013; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
+- KC: opponent RZ EPA -0.12447696038843487; pass EPA 0.1151314601999301; rush EPA -0.0653128436813835. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NE: opponent RZ EPA -0.4483198121823886; pass EPA -0.21858533571043492; rush EPA -0.016750119712037184. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"note": "No matched same-book spread/total snapshot; implied team totals are unavailable."}
+{"book": "DraftKings", "total": 37.5, "homeSpread": -10.5, "homeImpliedPoints": 24.0, "awayImpliedPoints": 13.5, "updatedAt": "2026-12-21T02:44:18Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - KC: recent RZ pass rate 0.6666666666666666, RZ pass-over-expected 8.444294847291092 percentage points, neutral seconds/play 29.870229007633586. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NE: recent RZ pass rate 0.6, RZ pass-over-expected 1.7879543701807659 percentage points, neutral seconds/play 33.48936170212766. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.4%; fair odds -181; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 64.3%; fair odds -181; opponent allows 1.00 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Rhamondre Stevenson — Additional research candidate**: estimated ATTD 48.4%; fair odds 107; opponent allows 0.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Travis Kelce — Additional research candidate**: estimated ATTD 34.1%; fair odds 193; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Travis Kelce — Additional research candidate**: estimated ATTD 34.0%; fair odds 194; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
