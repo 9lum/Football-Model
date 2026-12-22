@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-22T01:20:02.485322+00:00
+Generated 2026-12-22T03:37:03.904654+00:00
 Current-season tests: 4180; Brier 0.1486 vs baseline 0.1623.
 
 ## HOU at PHI
