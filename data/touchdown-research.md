@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-22T15:02:51.162890+00:00
+Generated 2026-12-22T17:55:33.802077+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -277,7 +277,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ### 1. Red zone & opportunity
 - Jahmyr Gibbs (DET RB): 11 RZ carries, 1 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.05, actual TD 6.
 - Jameson Williams (DET WR): 2 RZ carries, 3 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.84, actual TD 2.
-- Cam Skattebo (NYG RB): 5 RZ carries, 0 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.75, actual TD 1.
+- Amon-Ra St. Brown (DET WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.86, actual TD 1.
 ### 2. Position matchup & leverage
 - DET: opponent RZ EPA -0.018710624871498757; pass EPA 0.12518865636366527; rush EPA -0.020114672649045522. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NYG: opponent RZ EPA 0.3254348942703022; pass EPA -0.03474266023023498; rush EPA 0.02558621072918852. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -288,7 +288,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ### 4. Value selections · research only unless all gates pass
 - **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.9%; fair odds -373; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Jameson Williams — Additional research candidate**: estimated ATTD 35.0%; fair odds 185; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Cam Skattebo — Additional research candidate**: estimated ATTD 33.3%; fair odds 200; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Amon-Ra St. Brown — Additional research candidate**: estimated ATTD 33.7%; fair odds 196; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
