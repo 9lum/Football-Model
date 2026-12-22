@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-22T10:54:09.422620+00:00
+Generated 2026-12-22T13:13:12.089240+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -113,9 +113,9 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ## TB at ATL
 2026-12-27T18:00:00+00:00
 ### 1. Red zone & opportunity
+- Bucky Irving (TB RB): 15 RZ carries, 2 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.91, actual TD 3.
 - Bijan Robinson (ATL RB): 11 RZ carries, 1 RZ targets, 5 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 3.11, actual TD 2.
 - Drake London (ATL WR): 0 RZ carries, 9 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.18, actual TD 2.
-- Ted Hurst III (TB WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.87, actual TD 2.
 ### 2. Position matchup & leverage
 - ATL: opponent RZ EPA 0.04340210735199307; pass EPA 0.05327318860117336; rush EPA 0.10016156577473939. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - TB: opponent RZ EPA 0.3485153843407001; pass EPA 0.22724983178401204; rush EPA -0.03930840538586392. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -124,16 +124,16 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - ATL: recent RZ pass rate 0.5641025641025641, RZ pass-over-expected -7.652687712719566 percentage points, neutral seconds/play 31.25. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TB: recent RZ pass rate 0.6, RZ pass-over-expected -5.363494553128067 percentage points, neutral seconds/play 34.714285714285715. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Bijan Robinson — Core research · highest estimated probability**: estimated ATTD 54.7%; fair odds -121; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Bucky Irving — Core research · highest estimated probability**: estimated ATTD 60.8%; fair odds -155; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Bijan Robinson — Additional research candidate**: estimated ATTD 54.7%; fair odds -121; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Drake London — Additional research candidate**: estimated ATTD 31.7%; fair odds 215; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Ted Hurst III — Additional research candidate**: estimated ATTD 27.6%; fair odds 262; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CLE at BAL
 2026-12-27T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Derrick Henry (BAL RB): 13 RZ carries, 2 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.46, actual TD 3.
 - Zay Flowers (BAL WR): 1 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.34, actual TD 2.
-- Justice Hill (BAL RB): 3 RZ carries, 1 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.12, actual TD 2.
+- Quinshon Judkins (CLE RB): 1 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.32, actual TD 0.
 ### 2. Position matchup & leverage
 - BAL: opponent RZ EPA 0.29756662414719953; pass EPA 0.01803299142735494; rush EPA -0.053841061526378645. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CLE: opponent RZ EPA 0.1288141444597097; pass EPA 0.08179968095024776; rush EPA -0.029724102164303153. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -144,14 +144,14 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ### 4. Value selections · research only unless all gates pass
 - **Derrick Henry — Core research · highest estimated probability**: estimated ATTD 43.3%; fair odds 131; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Zay Flowers — Additional research candidate**: estimated ATTD 36.4%; fair odds 175; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Justice Hill — Additional research candidate**: estimated ATTD 28.7%; fair odds 248; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Quinshon Judkins — Additional research candidate**: estimated ATTD 31.5%; fair odds 217; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## LAC at MIA
 2026-12-27T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Omarion Hampton (LAC RB): 16 RZ carries, 0 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.13, actual TD 2.
+- Ollie Gordon II (MIA RB): 1 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.26, actual TD 0.
 - Ladd McConkey (LAC WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.33, actual TD 1.
-- Quentin Johnston (LAC WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.50, actual TD 1.
 ### 2. Position matchup & leverage
 - MIA: opponent RZ EPA 0.08772209974760048; pass EPA 0.14386760223806325; rush EPA 0.016489464343695505. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAC: opponent RZ EPA 0.22886723896406705; pass EPA 0.1121144706547285; rush EPA 0.021616713835625613. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -161,8 +161,8 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - LAC: recent RZ pass rate 0.5128205128205128, RZ pass-over-expected -13.13159064286285 percentage points, neutral seconds/play 35.16216216216216. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Omarion Hampton — Core research · highest estimated probability**: estimated ATTD 40.4%; fair odds 147; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Ollie Gordon II — Additional research candidate**: estimated ATTD 30.6%; fair odds 227; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Ladd McConkey — Additional research candidate**: estimated ATTD 24.1%; fair odds 314; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Quentin Johnston — Additional research candidate**: estimated ATTD 20.5%; fair odds 389; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## ARI at NO
 2026-12-27T18:00:00+00:00
