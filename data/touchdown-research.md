@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-23T00:02:59.427122+00:00
+Generated 2026-12-23T03:12:25.649551+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -60,8 +60,8 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 2026-12-26T01:15:00+00:00
 ### 1. Red zone & opportunity
 - Blake Corum (LAR RB): 16 RZ carries, 1 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.07, actual TD 2.
+- Zach Charbonnet (SEA RB): 23 RZ carries, 1 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.01, actual TD 3.
 - Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.87, actual TD 5.
-- Emanuel Wilson (SEA RB): 5 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.62, actual TD 0.
 ### 2. Position matchup & leverage
 - SEA: opponent RZ EPA 0.42277631421631084; pass EPA -0.024107010497497333; rush EPA 0.009601484306119604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAR: opponent RZ EPA -0.3965586561936655; pass EPA -0.04752798073442901; rush EPA -0.08848503519789817. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -71,8 +71,8 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - LAR: recent RZ pass rate 0.42, RZ pass-over-expected -6.06024307385087 percentage points, neutral seconds/play 36.85820895522388. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Blake Corum — Core research · highest estimated probability**: estimated ATTD 51.0%; fair odds -104; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Zach Charbonnet — Additional research candidate**: estimated ATTD 49.5%; fair odds 102; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 - **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 39.6%; fair odds 152; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Emanuel Wilson — Additional research candidate**: estimated ATTD 33.2%; fair odds 201; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## CIN at IND
 2026-12-26T21:30:00+00:00
