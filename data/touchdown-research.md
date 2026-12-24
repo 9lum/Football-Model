@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-24T06:24:39.691038+00:00
+Generated 2026-12-24T07:02:33.335938+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -12,7 +12,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - PHI: opponent RZ EPA -0.16252699903783063; pass EPA -0.06498726309191366; rush EPA 0.022969471107772668. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - HOU: opponent RZ EPA 0.051595949276328594; pass EPA 0.12294465565869052; rush EPA 0.023477138834895092. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 36.5, "homeSpread": 7.0, "homeImpliedPoints": 14.75, "awayImpliedPoints": 21.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 35.5, "homeSpread": 7.0, "homeImpliedPoints": 14.25, "awayImpliedPoints": 21.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - PHI: recent RZ pass rate 0.5652173913043478, RZ pass-over-expected -9.651338912191845 percentage points, neutral seconds/play 31.74390243902439. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - HOU: recent RZ pass rate 0.6451612903225806, RZ pass-over-expected 0.9337090196148041 percentage points, neutral seconds/play 31.887218045112782. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -30,31 +30,31 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - CHI: opponent RZ EPA 0.15359956634391606; pass EPA 0.059527682228263996; rush EPA -0.004977605083679232. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - GB: opponent RZ EPA 0.11991756429483667; pass EPA -0.07461129868545327; rush EPA 0.055013049816217185. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 47.5, "homeSpread": -3.5, "homeImpliedPoints": 25.5, "awayImpliedPoints": 22.0, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 48.5, "homeSpread": -3.5, "homeImpliedPoints": 26.0, "awayImpliedPoints": 22.5, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - CHI: recent RZ pass rate 0.4230769230769231, RZ pass-over-expected -13.566763937473297 percentage points, neutral seconds/play 29.490909090909092. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - GB: recent RZ pass rate 0.5, RZ pass-over-expected 6.1995936767198145 percentage points, neutral seconds/play 30.680672268907564. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **D'Andre Swift — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. BetRivers 123; estimated return -6.4%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Kaleb Johnson — High-yield research · positive price estimate**: estimated ATTD 14.7%; fair odds 581; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1800; estimated return 178.8%; flags: estimated win probability below 70%, availability not confirmed.
-- **Josh Jacobs — Additional research candidate**: estimated ATTD 41.8%; fair odds 139; opponent allows 1.17 direct TDs/game to the position group. BetMGM -135; estimated return -27.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **D'Andre Swift — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. BetRivers 123; estimated return -6.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Kaleb Johnson — High-yield research · positive price estimate**: estimated ATTD 14.7%; fair odds 581; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1800; estimated return 178.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Josh Jacobs — Additional research candidate**: estimated ATTD 41.8%; fair odds 139; opponent allows 1.17 direct TDs/game to the position group. BetMGM -135; estimated return -27.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## BUF at DEN
 2026-12-25T21:30:00+00:00
 ### 1. Red zone & opportunity
 - James Cook (BUF RB): 17 RZ carries, 2 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.02, actual TD 4.
-- Jonah Coleman (DEN RB): 7 RZ carries, 0 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.72, actual TD 3.
 - Pat Bryant (DEN WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.84, actual TD 4.
+- Jonah Coleman (DEN RB): 7 RZ carries, 0 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.72, actual TD 3.
 ### 2. Position matchup & leverage
 - DEN: opponent RZ EPA -0.0750183516441184; pass EPA 0.036483197689629196; rush EPA 0.11322888088087231. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - BUF: opponent RZ EPA -0.051549060104610626; pass EPA 0.01599555404214647; rush EPA -0.03905191979945564. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 52.5, "homeSpread": 3.0, "homeImpliedPoints": 24.75, "awayImpliedPoints": 27.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 52.5, "homeSpread": 3.0, "homeImpliedPoints": 24.75, "awayImpliedPoints": 27.75, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - DEN: recent RZ pass rate 0.5833333333333334, RZ pass-over-expected 15.932123103867406 percentage points, neutral seconds/play 31.03125. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - BUF: recent RZ pass rate 0.43137254901960786, RZ pass-over-expected -9.154738932847977 percentage points, neutral seconds/play 33.484848484848484. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **James Cook — Core research · highest estimated probability**: estimated ATTD 51.9%; fair odds -108; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jonah Coleman — Additional research candidate**: estimated ATTD 47.5%; fair odds 111; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Pat Bryant — Additional research candidate**: estimated ATTD 35.2%; fair odds 184; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **James Cook — Core research · highest estimated probability**: estimated ATTD 51.9%; fair odds -108; opponent allows 0.33 direct TDs/game to the position group. FanDuel -160; estimated return -15.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Pat Bryant — High-yield research · positive price estimate**: estimated ATTD 35.2%; fair odds 184; opponent allows 0.67 direct TDs/game to the position group. BetMGM 195; estimated return 3.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jonah Coleman — Additional research candidate**: estimated ATTD 47.5%; fair odds 111; opponent allows 0.67 direct TDs/game to the position group. BetMGM -120; estimated return -12.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## LAR at SEA
 2026-12-26T01:15:00+00:00
@@ -66,7 +66,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - SEA: opponent RZ EPA 0.42277631421631084; pass EPA -0.024107010497497333; rush EPA 0.009601484306119604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAR: opponent RZ EPA -0.3965586561936655; pass EPA -0.04752798073442901; rush EPA -0.08848503519789817. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 40.5, "homeSpread": -3.5, "homeImpliedPoints": 22.0, "awayImpliedPoints": 18.5, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 40.5, "homeSpread": -3.5, "homeImpliedPoints": 22.0, "awayImpliedPoints": 18.5, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - SEA: recent RZ pass rate 0.37037037037037035, RZ pass-over-expected -14.174679624584487 percentage points, neutral seconds/play 32.8421052631579. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAR: recent RZ pass rate 0.42, RZ pass-over-expected -6.06024307385087 percentage points, neutral seconds/play 36.85820895522388. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -84,7 +84,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - IND: opponent RZ EPA -0.3207168646978042; pass EPA 0.1342412302224777; rush EPA 0.04284980368595727. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CIN: opponent RZ EPA -0.19776351652320917; pass EPA -0.005876598517408886; rush EPA -0.032449257860261885. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 53.5, "homeSpread": 7.0, "homeImpliedPoints": 23.25, "awayImpliedPoints": 30.25, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 53.5, "homeSpread": 7.5, "homeImpliedPoints": 23.0, "awayImpliedPoints": 30.5, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - IND: recent RZ pass rate 0.4473684210526316, RZ pass-over-expected -16.442140623142844 percentage points, neutral seconds/play 35.43835616438356. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CIN: recent RZ pass rate 0.6216216216216216, RZ pass-over-expected 8.299613160056037 percentage points, neutral seconds/play 31.682926829268293. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -102,7 +102,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - MIN: opponent RZ EPA 0.003285259251946394; pass EPA 0.08135943205093434; rush EPA -0.07395310830236831. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - WAS: opponent RZ EPA 0.20420610990481924; pass EPA -0.03957240112049043; rush EPA -0.02630331202733207. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 42.5, "homeSpread": -7.0, "homeImpliedPoints": 24.75, "awayImpliedPoints": 17.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 42.5, "homeSpread": -7.0, "homeImpliedPoints": 24.75, "awayImpliedPoints": 17.75, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - MIN: recent RZ pass rate 0.65625, RZ pass-over-expected 20.125897449906915 percentage points, neutral seconds/play 31.516666666666666. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - WAS: recent RZ pass rate 0.36666666666666664, RZ pass-over-expected -14.497135182221731 percentage points, neutral seconds/play 33.62765957446808. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -120,7 +120,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - ATL: opponent RZ EPA 0.04340210735199307; pass EPA 0.05327318860117336; rush EPA 0.10016156577473939. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - TB: opponent RZ EPA 0.3485153843407001; pass EPA 0.22724983178401204; rush EPA -0.03930840538586392. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 42.5, "homeSpread": 3.0, "homeImpliedPoints": 19.75, "awayImpliedPoints": 22.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 42.5, "homeSpread": 3.0, "homeImpliedPoints": 19.75, "awayImpliedPoints": 22.75, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - ATL: recent RZ pass rate 0.5641025641025641, RZ pass-over-expected -7.652687712719566 percentage points, neutral seconds/play 31.25. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TB: recent RZ pass rate 0.6, RZ pass-over-expected -5.363494553128067 percentage points, neutral seconds/play 34.714285714285715. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -138,7 +138,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - BAL: opponent RZ EPA 0.29756662414719953; pass EPA 0.01803299142735494; rush EPA -0.053841061526378645. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CLE: opponent RZ EPA 0.1288141444597097; pass EPA 0.08179968095024776; rush EPA -0.029724102164303153. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 40.5, "homeSpread": -3.0, "homeImpliedPoints": 21.75, "awayImpliedPoints": 18.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 41.5, "homeSpread": -3.0, "homeImpliedPoints": 22.25, "awayImpliedPoints": 19.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - BAL: recent RZ pass rate 0.45161290322580644, RZ pass-over-expected -8.482393670466639 percentage points, neutral seconds/play 30.935185185185187. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CLE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected 5.023554661150636 percentage points, neutral seconds/play 34.75238095238095. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -156,7 +156,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - MIA: opponent RZ EPA 0.08772209974760048; pass EPA 0.14386760223806325; rush EPA 0.016489464343695505. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAC: opponent RZ EPA 0.22886723896406705; pass EPA 0.1121144706547285; rush EPA 0.021616713835625613. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 41.5, "homeSpread": 4.5, "homeImpliedPoints": 18.5, "awayImpliedPoints": 23.0, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 41.5, "homeSpread": 4.5, "homeImpliedPoints": 18.5, "awayImpliedPoints": 23.0, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - MIA: recent RZ pass rate 0.7647058823529411, RZ pass-over-expected 5.6252894923090935 percentage points, neutral seconds/play 32.6231884057971. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAC: recent RZ pass rate 0.5128205128205128, RZ pass-over-expected -13.13159064286285 percentage points, neutral seconds/play 35.16216216216216. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -174,7 +174,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - NO: opponent RZ EPA 0.11421729401219248; pass EPA 0.25125181388739537; rush EPA 0.007728134203814308. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - ARI: opponent RZ EPA 0.022379274251183075; pass EPA 0.0195421181872316; rush EPA 0.05677623555333794. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 44.5, "homeSpread": -6.0, "homeImpliedPoints": 25.25, "awayImpliedPoints": 19.25, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 44.5, "homeSpread": -6.5, "homeImpliedPoints": 25.5, "awayImpliedPoints": 19.0, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - NO: recent RZ pass rate 0.5306122448979592, RZ pass-over-expected -1.693904792646999 percentage points, neutral seconds/play 32.12264150943396. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - ARI: recent RZ pass rate 0.5483870967741935, RZ pass-over-expected -10.183084607124329 percentage points, neutral seconds/play 34.31428571428572. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -192,7 +192,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - NYJ: opponent RZ EPA -0.07396368581562837; pass EPA 0.05543434879724533; rush EPA -0.004191801005823577. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NE: opponent RZ EPA 0.2202605101638824; pass EPA 0.0014073719034737187; rush EPA 0.0255355164489075. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 40.5, "homeSpread": -1.5, "homeImpliedPoints": 21.0, "awayImpliedPoints": 19.5, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 41.5, "homeSpread": -3.0, "homeImpliedPoints": 22.25, "awayImpliedPoints": 19.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - NYJ: recent RZ pass rate 0.3541666666666667, RZ pass-over-expected -13.217642871623344 percentage points, neutral seconds/play 32.49586776859504. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected -4.966234749761121 percentage points, neutral seconds/play 31.317073170731707. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -210,7 +210,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - PIT: opponent RZ EPA 0.014710910279897597; pass EPA 0.04436872334725339; rush EPA 0.03668956661877075. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - CAR: opponent RZ EPA 0.09072523636621092; pass EPA -0.023190084247638982; rush EPA -0.07148740428519447. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 43.5, "homeSpread": 3.0, "homeImpliedPoints": 20.25, "awayImpliedPoints": 23.25, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 42.5, "homeSpread": 3.0, "homeImpliedPoints": 19.75, "awayImpliedPoints": 22.75, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - PIT: recent RZ pass rate 0.5833333333333334, RZ pass-over-expected -6.9634633138775826 percentage points, neutral seconds/play 31.322916666666668. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CAR: recent RZ pass rate 0.46296296296296297, RZ pass-over-expected -7.403539722928634 percentage points, neutral seconds/play 32.4390243902439. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -228,7 +228,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - LV: opponent RZ EPA 0.268612903716198; pass EPA 0.24867956836645477; rush EPA 0.09919387691387692. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - TEN: opponent RZ EPA 0.32509687088335393; pass EPA 0.22546306919705644; rush EPA 0.056042326933948894. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 51.5, "homeSpread": -2.5, "homeImpliedPoints": 27.0, "awayImpliedPoints": 24.5, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 51.5, "homeSpread": -3.0, "homeImpliedPoints": 27.25, "awayImpliedPoints": 24.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - LV: recent RZ pass rate 0.5925925925925926, RZ pass-over-expected -6.400640079608331 percentage points, neutral seconds/play 33.48275862068966. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TEN: recent RZ pass rate 0.575, RZ pass-over-expected 2.116733230650425 percentage points, neutral seconds/play 30.7972972972973. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -246,7 +246,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - KC: opponent RZ EPA 0.031074855987145763; pass EPA -0.03727402874325318; rush EPA -0.0010176433320375619. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - SF: opponent RZ EPA -0.2782312271718034; pass EPA -0.13042622188398198; rush EPA -0.021239584482396084. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 46.5, "homeSpread": 3.0, "homeImpliedPoints": 21.75, "awayImpliedPoints": 24.75, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 47.5, "homeSpread": 3.0, "homeImpliedPoints": 22.25, "awayImpliedPoints": 25.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - KC: recent RZ pass rate 0.6153846153846154, RZ pass-over-expected 4.947403311729431 percentage points, neutral seconds/play 29.359712230215827. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - SF: recent RZ pass rate 0.5283018867924528, RZ pass-over-expected 5.351818366995397 percentage points, neutral seconds/play 32.36734693877551. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -264,7 +264,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - DAL: opponent RZ EPA -0.08822423919033791; pass EPA -0.0717441946199429; rush EPA -0.11848372295649638. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - JAX: opponent RZ EPA -0.01136985188074751; pass EPA 0.19258265333179875; rush EPA 0.08436801288427424. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 54.5, "homeSpread": 3.5, "homeImpliedPoints": 25.5, "awayImpliedPoints": 29.0, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 54.5, "homeSpread": 3.5, "homeImpliedPoints": 25.5, "awayImpliedPoints": 29.0, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - DAL: recent RZ pass rate 0.5102040816326531, RZ pass-over-expected -2.318386764576038 percentage points, neutral seconds/play 29.74025974025974. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - JAX: recent RZ pass rate 0.41304347826086957, RZ pass-over-expected -9.431406596432561 percentage points, neutral seconds/play 33.734375. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
@@ -282,7 +282,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - DET: opponent RZ EPA -0.018710624871498757; pass EPA 0.12518865636366527; rush EPA -0.020114672649045522. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NYG: opponent RZ EPA 0.3254348942703022; pass EPA -0.03474266023023498; rush EPA 0.02558621072918852. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 50.5, "homeSpread": -5.5, "homeImpliedPoints": 28.0, "awayImpliedPoints": 22.5, "updatedAt": "2026-12-23T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 50.5, "homeSpread": -6.0, "homeImpliedPoints": 28.25, "awayImpliedPoints": 22.25, "updatedAt": "2026-12-24T06:59:38Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - DET: recent RZ pass rate 0.4634146341463415, RZ pass-over-expected -4.370187550056271 percentage points, neutral seconds/play 30.88235294117647. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NYG: recent RZ pass rate 0.47058823529411764, RZ pass-over-expected -5.077998603091521 percentage points, neutral seconds/play 34.08163265306123. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
