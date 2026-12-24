@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-24T07:02:33.335938+00:00
+Generated 2026-12-24T09:29:33.162361+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -52,16 +52,16 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - DEN: recent RZ pass rate 0.5833333333333334, RZ pass-over-expected 15.932123103867406 percentage points, neutral seconds/play 31.03125. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - BUF: recent RZ pass rate 0.43137254901960786, RZ pass-over-expected -9.154738932847977 percentage points, neutral seconds/play 33.484848484848484. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **James Cook — Core research · highest estimated probability**: estimated ATTD 51.9%; fair odds -108; opponent allows 0.33 direct TDs/game to the position group. FanDuel -160; estimated return -15.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Pat Bryant — High-yield research · positive price estimate**: estimated ATTD 35.2%; fair odds 184; opponent allows 0.67 direct TDs/game to the position group. BetMGM 195; estimated return 3.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Jonah Coleman — Additional research candidate**: estimated ATTD 47.5%; fair odds 111; opponent allows 0.67 direct TDs/game to the position group. BetMGM -120; estimated return -12.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **James Cook — Core research · highest estimated probability**: estimated ATTD 51.9%; fair odds -108; opponent allows 0.33 direct TDs/game to the position group. FanDuel -160; estimated return -15.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Pat Bryant — High-yield research · positive price estimate**: estimated ATTD 35.2%; fair odds 184; opponent allows 0.67 direct TDs/game to the position group. BetMGM 195; estimated return 3.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jonah Coleman — Additional research candidate**: estimated ATTD 47.5%; fair odds 111; opponent allows 0.67 direct TDs/game to the position group. BetMGM -120; estimated return -12.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## LAR at SEA
 2026-12-26T01:15:00+00:00
 ### 1. Red zone & opportunity
 - Blake Corum (LAR RB): 16 RZ carries, 1 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.07, actual TD 2.
+- CJ Daniels (LAR WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.83, actual TD 0.
 - Zach Charbonnet (SEA RB): 23 RZ carries, 1 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.01, actual TD 3.
-- Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.87, actual TD 5.
 ### 2. Position matchup & leverage
 - SEA: opponent RZ EPA 0.42277631421631084; pass EPA -0.024107010497497333; rush EPA 0.009601484306119604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAR: opponent RZ EPA -0.3965586561936655; pass EPA -0.04752798073442901; rush EPA -0.08848503519789817. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -70,9 +70,9 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - SEA: recent RZ pass rate 0.37037037037037035, RZ pass-over-expected -14.174679624584487 percentage points, neutral seconds/play 32.8421052631579. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAR: recent RZ pass rate 0.42, RZ pass-over-expected -6.06024307385087 percentage points, neutral seconds/play 36.85820895522388. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 51.0%; fair odds -104; opponent allows 0.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Zach Charbonnet — Additional research candidate**: estimated ATTD 49.5%; fair odds 102; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 39.6%; fair odds 152; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 51.0%; fair odds -104; opponent allows 0.17 direct TDs/game to the position group. DraftKings 120; estimated return 12.3%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **CJ Daniels — High-yield research · positive price estimate**: estimated ATTD 10.0%; fair odds 899; opponent allows 0.33 direct TDs/game to the position group. FanDuel 1300; estimated return 40.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Zach Charbonnet — Additional research candidate**: estimated ATTD 49.5%; fair odds 102; opponent allows 0.33 direct TDs/game to the position group. BetRivers 114; estimated return 5.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## CIN at IND
 2026-12-26T21:30:00+00:00
