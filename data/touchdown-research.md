@@ -1,13 +1,13 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-23T23:54:34.360180+00:00
+Generated 2026-12-24T02:42:50.945797+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
 2026-12-25T01:15:00+00:00
 ### 1. Red zone & opportunity
 - DeVonta Smith (PHI WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.17, actual TD 4.
+- Xavier Hutchinson (HOU WR): 0 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.93, actual TD 1.
 - Woody Marks (HOU RB): 8 RZ carries, 1 RZ targets, 2 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.84, actual TD 0.
-- Nico Collins (HOU WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.30, actual TD 0.
 ### 2. Position matchup & leverage
 - PHI: opponent RZ EPA -0.16252699903783063; pass EPA -0.06498726309191366; rush EPA 0.022969471107772668. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - HOU: opponent RZ EPA 0.051595949276328594; pass EPA 0.12294465565869052; rush EPA 0.023477138834895092. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -16,9 +16,9 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - PHI: recent RZ pass rate 0.5652173913043478, RZ pass-over-expected -9.651338912191845 percentage points, neutral seconds/play 31.74390243902439. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - HOU: recent RZ pass rate 0.6451612903225806, RZ pass-over-expected 0.9337090196148041 percentage points, neutral seconds/play 31.887218045112782. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **DeVonta Smith — Core research · highest estimated probability**: estimated ATTD 34.6%; fair odds 189; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Woody Marks — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Nico Collins — Additional research candidate**: estimated ATTD 25.1%; fair odds 299; opponent allows 1.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **DeVonta Smith — Core research · highest estimated probability**: estimated ATTD 34.6%; fair odds 189; opponent allows 0.33 direct TDs/game to the position group. FanDuel 270; estimated return 27.8%; flags: estimated win probability below 70%, availability not confirmed.
+- **Xavier Hutchinson — High-yield research · positive price estimate**: estimated ATTD 21.9%; fair odds 356; opponent allows 1.33 direct TDs/game to the position group. BetMGM 400; estimated return 9.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Woody Marks — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.83 direct TDs/game to the position group. FanDuel 175; estimated return -14.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## GB at CHI
 2026-12-25T18:00:00+00:00
