@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-24T18:57:41.649580+00:00
+Generated 2026-12-24T21:42:49.628815+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -61,7 +61,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ### 1. Red zone & opportunity
 - Blake Corum (LAR RB): 16 RZ carries, 1 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.07, actual TD 2.
 - CJ Daniels (LAR WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.83, actual TD 0.
-- Zach Charbonnet (SEA RB): 23 RZ carries, 1 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.01, actual TD 3.
+- Jaxon Smith-Njigba (SEA WR): 0 RZ carries, 7 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.87, actual TD 5.
 ### 2. Position matchup & leverage
 - SEA: opponent RZ EPA 0.42277631421631084; pass EPA -0.024107010497497333; rush EPA 0.009601484306119604. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LAR: opponent RZ EPA -0.3965586561936655; pass EPA -0.04752798073442901; rush EPA -0.08848503519789817. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -72,7 +72,7 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 ### 4. Value selections · research only unless all gates pass
 - **Blake Corum — Core research · highest estimated probability**: estimated ATTD 51.0%; fair odds -104; opponent allows 0.17 direct TDs/game to the position group. DraftKings 120; estimated return 12.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 - **CJ Daniels — High-yield research · positive price estimate**: estimated ATTD 10.0%; fair odds 899; opponent allows 0.33 direct TDs/game to the position group. FanDuel 1300; estimated return 40.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Zach Charbonnet — Additional research candidate**: estimated ATTD 49.5%; fair odds 102; opponent allows 0.33 direct TDs/game to the position group. BetRivers 114; estimated return 5.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jaxon Smith-Njigba — Additional research candidate**: estimated ATTD 39.6%; fair odds 152; opponent allows 0.33 direct TDs/game to the position group. BetMGM -105; estimated return -22.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## CIN at IND
 2026-12-26T21:30:00+00:00
@@ -179,8 +179,8 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - ARI: recent RZ pass rate 0.5483870967741935, RZ pass-over-expected -10.183084607124329 percentage points, neutral seconds/play 34.31428571428572. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Travis Etienne — Core research · highest estimated probability**: estimated ATTD 41.9%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Harrison Wallace III — High-yield research · positive price estimate**: estimated ATTD 25.6%; fair odds 291; opponent allows 0.83 direct TDs/game to the position group. FanDuel 300; estimated return 2.4%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 33.3%; fair odds 201; opponent allows 1.50 direct TDs/game to the position group. FanDuel 160; estimated return -13.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Harrison Wallace III — High-yield research · positive price estimate**: estimated ATTD 25.6%; fair odds 291; opponent allows 0.83 direct TDs/game to the position group. FanDuel 300; estimated return 2.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Tyler Allgeier — Additional research candidate**: estimated ATTD 33.3%; fair odds 201; opponent allows 1.50 direct TDs/game to the position group. FanDuel 160; estimated return -13.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NE at NYJ
 2026-12-27T18:00:00+00:00
