@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-24T02:42:50.945797+00:00
+Generated 2026-12-24T06:24:39.691038+00:00
 Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -16,16 +16,16 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - PHI: recent RZ pass rate 0.5652173913043478, RZ pass-over-expected -9.651338912191845 percentage points, neutral seconds/play 31.74390243902439. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - HOU: recent RZ pass rate 0.6451612903225806, RZ pass-over-expected 0.9337090196148041 percentage points, neutral seconds/play 31.887218045112782. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **DeVonta Smith — Core research · highest estimated probability**: estimated ATTD 34.6%; fair odds 189; opponent allows 0.33 direct TDs/game to the position group. FanDuel 270; estimated return 27.8%; flags: estimated win probability below 70%, availability not confirmed.
-- **Xavier Hutchinson — High-yield research · positive price estimate**: estimated ATTD 21.9%; fair odds 356; opponent allows 1.33 direct TDs/game to the position group. BetMGM 400; estimated return 9.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Woody Marks — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.83 direct TDs/game to the position group. FanDuel 175; estimated return -14.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **DeVonta Smith — Core research · highest estimated probability**: estimated ATTD 34.6%; fair odds 189; opponent allows 0.33 direct TDs/game to the position group. FanDuel 270; estimated return 27.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Xavier Hutchinson — High-yield research · positive price estimate**: estimated ATTD 21.9%; fair odds 356; opponent allows 1.33 direct TDs/game to the position group. BetMGM 400; estimated return 9.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Woody Marks — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.83 direct TDs/game to the position group. FanDuel 175; estimated return -14.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## GB at CHI
 2026-12-25T18:00:00+00:00
 ### 1. Red zone & opportunity
 - D'Andre Swift (CHI RB): 3 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.03, actual TD 2.
+- Kaleb Johnson (GB RB): 6 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.53, actual TD 0.
 - Josh Jacobs (GB RB): 10 RZ carries, 1 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.00, actual TD 2.
-- Christian Watson (GB WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.81, actual TD 4.
 ### 2. Position matchup & leverage
 - CHI: opponent RZ EPA 0.15359956634391606; pass EPA 0.059527682228263996; rush EPA -0.004977605083679232. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - GB: opponent RZ EPA 0.11991756429483667; pass EPA -0.07461129868545327; rush EPA 0.055013049816217185. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -34,9 +34,9 @@ Current-season tests: 4201; Brier 0.1484 vs baseline 0.1622.
 - CHI: recent RZ pass rate 0.4230769230769231, RZ pass-over-expected -13.566763937473297 percentage points, neutral seconds/play 29.490909090909092. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - GB: recent RZ pass rate 0.5, RZ pass-over-expected 6.1995936767198145 percentage points, neutral seconds/play 30.680672268907564. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **D'Andre Swift — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Josh Jacobs — Additional research candidate**: estimated ATTD 41.8%; fair odds 139; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Christian Watson — Additional research candidate**: estimated ATTD 40.0%; fair odds 150; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **D'Andre Swift — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. BetRivers 123; estimated return -6.4%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Kaleb Johnson — High-yield research · positive price estimate**: estimated ATTD 14.7%; fair odds 581; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1800; estimated return 178.8%; flags: estimated win probability below 70%, availability not confirmed.
+- **Josh Jacobs — Additional research candidate**: estimated ATTD 41.8%; fair odds 139; opponent allows 1.17 direct TDs/game to the position group. BetMGM -135; estimated return -27.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## BUF at DEN
 2026-12-25T21:30:00+00:00
