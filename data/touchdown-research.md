@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-26T22:51:11.432139+00:00
+Generated 2026-12-26T22:57:40.557375+00:00
 Current-season tests: 4277; Brier 0.1480 vs baseline 0.1619.
 
 ## HOU at PHI
@@ -162,16 +162,16 @@ Archived pregame projections retained during play; these are not live scoring pr
 - LV: recent RZ pass rate 0.5925925925925926, RZ pass-over-expected -6.400640079608331 percentage points, neutral seconds/play 33.48275862068966. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TEN: recent RZ pass rate 0.575, RZ pass-over-expected 2.116733230650425 percentage points, neutral seconds/play 30.7972972972973. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 63.4%; fair odds -173; opponent allows 1.33 direct TDs/game to the position group. BetMGM -200; estimated return -4.8%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Ashton Jeanty — Additional research candidate**: estimated ATTD 52.4%; fair odds -110; opponent allows 1.33 direct TDs/game to the position group. FanDuel -185; estimated return -19.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Elic Ayomanor — Additional research candidate**: estimated ATTD 20.9%; fair odds 378; opponent allows 1.50 direct TDs/game to the position group. FanDuel 210; estimated return -35.1%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 63.4%; fair odds -173; opponent allows 1.33 direct TDs/game to the position group. BetMGM -200; estimated return -4.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ashton Jeanty — Additional research candidate**: estimated ATTD 52.4%; fair odds -110; opponent allows 1.33 direct TDs/game to the position group. FanDuel -185; estimated return -19.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Elic Ayomanor — Additional research candidate**: estimated ATTD 20.9%; fair odds 378; opponent allows 1.50 direct TDs/game to the position group. FanDuel 210; estimated return -35.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## SF at KC
 2026-12-27T21:25:00+00:00
 ### 1. Red zone & opportunity
 - Kenneth Walker III (KC RB): 8 RZ carries, 1 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.25, actual TD 3.
-- Jordan Watkins (SF WR): 1 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.82, actual TD 0.
 - Christian McCaffrey (SF RB): 9 RZ carries, 5 RZ targets, 3 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 3.23, actual TD 3.
+- George Kittle (SF TE): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.16, actual TD 4.
 ### 2. Position matchup & leverage
 - KC: opponent RZ EPA 0.031074855987145763; pass EPA -0.03727402874325318; rush EPA -0.0010176433320375619. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - SF: opponent RZ EPA -0.2782312271718034; pass EPA -0.13042622188398198; rush EPA -0.021239584482396084. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -180,9 +180,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - KC: recent RZ pass rate 0.6153846153846154, RZ pass-over-expected 4.947403311729431 percentage points, neutral seconds/play 29.359712230215827. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - SF: recent RZ pass rate 0.5283018867924528, RZ pass-over-expected 5.351818366995397 percentage points, neutral seconds/play 32.36734693877551. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 67.7%; fair odds -210; opponent allows 0.33 direct TDs/game to the position group. BetMGM -160; estimated return 10.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Jordan Watkins — High-yield research · positive price estimate**: estimated ATTD 11.8%; fair odds 751; opponent allows 0.17 direct TDs/game to the position group. BetRivers 800; estimated return 5.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Christian McCaffrey — Additional research candidate**: estimated ATTD 61.8%; fair odds -162; opponent allows 0.50 direct TDs/game to the position group. BetMGM -165; estimated return -0.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 67.7%; fair odds -210; opponent allows 0.33 direct TDs/game to the position group. BetMGM -165; estimated return 8.8%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Christian McCaffrey — Additional research candidate**: estimated ATTD 61.8%; fair odds -162; opponent allows 0.50 direct TDs/game to the position group. BetMGM -165; estimated return -0.7%; flags: estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **George Kittle — Additional research candidate**: estimated ATTD 29.0%; fair odds 245; opponent allows 0.50 direct TDs/game to the position group. DraftKings 145; estimated return -29.0%; flags: estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## JAX at DAL
 2026-12-28T01:20:00+00:00
