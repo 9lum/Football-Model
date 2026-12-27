@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-27T06:59:04.011083+00:00
+Generated 2026-12-27T09:18:46.440368+00:00
 Current-season tests: 4314; Brier 0.1482 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -40,9 +40,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - ATL: recent RZ pass rate 0.5641025641025641, RZ pass-over-expected -7.652687712719566 percentage points, neutral seconds/play 31.25. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TB: recent RZ pass rate 0.6, RZ pass-over-expected -5.363494553128067 percentage points, neutral seconds/play 34.714285714285715. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Ted Hurst III — Core research · highest estimated probability**: estimated ATTD 27.7%; fair odds 261; opponent allows 1.50 direct TDs/game to the position group. BetMGM 290; estimated return 8.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Cade Otton — High-yield research · positive price estimate**: estimated ATTD 22.1%; fair odds 352; opponent allows 0.33 direct TDs/game to the position group. FanDuel 400; estimated return 10.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Emeka Egbuka — Additional research candidate**: estimated ATTD 26.4%; fair odds 278; opponent allows 1.50 direct TDs/game to the position group. BetMGM 250; estimated return -7.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ted Hurst III — Core research · highest estimated probability**: estimated ATTD 27.7%; fair odds 261; opponent allows 1.50 direct TDs/game to the position group. BetMGM 290; estimated return 8.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Cade Otton — High-yield research · positive price estimate**: estimated ATTD 22.1%; fair odds 352; opponent allows 0.33 direct TDs/game to the position group. DraftKings 400; estimated return 10.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Emeka Egbuka — Additional research candidate**: estimated ATTD 26.4%; fair odds 278; opponent allows 1.50 direct TDs/game to the position group. BetMGM 260; estimated return -4.8%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## CLE at BAL
 2026-12-27T18:00:00+00:00
@@ -95,8 +95,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - ARI: recent RZ pass rate 0.5483870967741935, RZ pass-over-expected -10.183084607124329 percentage points, neutral seconds/play 34.31428571428572. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Travis Etienne — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 15.3%; fair odds 552; opponent allows 1.50 direct TDs/game to the position group. FanDuel 850; estimated return 45.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 33.2%; fair odds 201; opponent allows 1.50 direct TDs/game to the position group. DraftKings 180; estimated return -7.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 15.3%; fair odds 552; opponent allows 1.50 direct TDs/game to the position group. FanDuel 850; estimated return 45.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Tyler Allgeier — Additional research candidate**: estimated ATTD 33.2%; fair odds 201; opponent allows 1.50 direct TDs/game to the position group. DraftKings 180; estimated return -7.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NE at NYJ
 2026-12-27T18:00:00+00:00
