@@ -1,6 +1,6 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-27T09:18:46.440368+00:00
-Current-season tests: 4314; Brier 0.1482 vs baseline 0.1622.
+Generated 2026-12-27T13:39:13.936708+00:00
+Current-season tests: 4316; Brier 0.1481 vs baseline 0.1622.
 
 ## HOU at PHI
 2026-12-25T01:15:00+00:00
@@ -40,9 +40,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - ATL: recent RZ pass rate 0.5641025641025641, RZ pass-over-expected -7.652687712719566 percentage points, neutral seconds/play 31.25. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TB: recent RZ pass rate 0.6, RZ pass-over-expected -5.363494553128067 percentage points, neutral seconds/play 34.714285714285715. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Ted Hurst III — Core research · highest estimated probability**: estimated ATTD 27.7%; fair odds 261; opponent allows 1.50 direct TDs/game to the position group. BetMGM 290; estimated return 8.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Cade Otton — High-yield research · positive price estimate**: estimated ATTD 22.1%; fair odds 352; opponent allows 0.33 direct TDs/game to the position group. DraftKings 400; estimated return 10.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Emeka Egbuka — Additional research candidate**: estimated ATTD 26.4%; fair odds 278; opponent allows 1.50 direct TDs/game to the position group. BetMGM 260; estimated return -4.8%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ted Hurst III — Core research · highest estimated probability**: estimated ATTD 27.7%; fair odds 261; opponent allows 1.50 direct TDs/game to the position group. BetMGM 290; estimated return 8.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Cade Otton — High-yield research · positive price estimate**: estimated ATTD 22.1%; fair odds 352; opponent allows 0.33 direct TDs/game to the position group. DraftKings 400; estimated return 10.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Emeka Egbuka — Additional research candidate**: estimated ATTD 26.4%; fair odds 278; opponent allows 1.50 direct TDs/game to the position group. BetMGM 260; estimated return -4.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## CLE at BAL
 2026-12-27T18:00:00+00:00
@@ -58,9 +58,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - BAL: recent RZ pass rate 0.45161290322580644, RZ pass-over-expected -8.482393670466639 percentage points, neutral seconds/play 30.935185185185187. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - CLE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected 5.023554661150636 percentage points, neutral seconds/play 34.75238095238095. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Derrick Henry — Core research · highest estimated probability**: estimated ATTD 43.3%; fair odds 131; opponent allows 0.83 direct TDs/game to the position group. BetRivers -112; estimated return -18.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
-- **Raheim Sanders — High-yield research · positive price estimate**: estimated ATTD 24.6%; fair odds 307; opponent allows 0.83 direct TDs/game to the position group. DraftKings 750; estimated return 108.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
-- **Zay Flowers — Additional research candidate**: estimated ATTD 36.5%; fair odds 174; opponent allows 0.67 direct TDs/game to the position group. BetMGM 170; estimated return -1.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **Derrick Henry — Core research · highest estimated probability**: estimated ATTD 43.3%; fair odds 131; opponent allows 0.83 direct TDs/game to the position group. BetMGM -130; estimated return -23.5%; flags: estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **Raheim Sanders — High-yield research · positive price estimate**: estimated ATTD 24.6%; fair odds 307; opponent allows 0.83 direct TDs/game to the position group. DraftKings 750; estimated return 108.9%; flags: estimated win probability below 70%, availability not confirmed.
+- **Zay Flowers — Additional research candidate**: estimated ATTD 36.5%; fair odds 174; opponent allows 0.67 direct TDs/game to the position group. DraftKings 190; estimated return 5.8%; flags: estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## LAC at MIA
 2026-12-27T18:00:00+00:00
@@ -113,7 +113,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - NE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected -4.966234749761121 percentage points, neutral seconds/play 31.317073170731707. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Rhamondre Stevenson — Core research · highest estimated probability**: estimated ATTD 63.1%; fair odds -171; opponent allows 1.00 direct TDs/game to the position group. FanDuel -125; estimated return 13.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Mack Hollins — High-yield research · positive price estimate**: estimated ATTD 21.8%; fair odds 359; opponent allows 1.00 direct TDs/game to the position group. FanDuel 360; estimated return 0.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Mack Hollins — High-yield research · positive price estimate**: estimated ATTD 21.8%; fair odds 359; opponent allows 1.00 direct TDs/game to the position group. FanDuel 360; estimated return 0.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 - **Braelon Allen — Additional research candidate**: estimated ATTD 36.6%; fair odds 173; opponent allows 1.33 direct TDs/game to the position group. DraftKings 160; estimated return -4.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## CAR at PIT
@@ -174,6 +174,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 2026-12-28T01:20:00+00:00
 ### 1. Red zone & opportunity
 - Javonte Williams (DAL RB): 20 RZ carries, 2 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.42, actual TD 5.
+- Ameer Abdullah (JAX RB): 3 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.74, actual TD 0.
 - Bhayshul Tuten (JAX RB): 9 RZ carries, 0 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.83, actual TD 2.
 ### 2. Position matchup & leverage
 - DAL: opponent RZ EPA -0.08822423919033791; pass EPA -0.0717441946199429; rush EPA -0.11848372295649638. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -184,6 +185,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - JAX: recent RZ pass rate 0.41304347826086957, RZ pass-over-expected -9.431406596432561 percentage points, neutral seconds/play 33.734375. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 63.7%; fair odds -176; opponent allows 0.17 direct TDs/game to the position group. BetRivers -175; estimated return 0.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ameer Abdullah — High-yield research · positive price estimate**: estimated ATTD 14.0%; fair odds 613; opponent allows 1.50 direct TDs/game to the position group. DraftKings 1400; estimated return 110.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **Bhayshul Tuten — Additional research candidate**: estimated ATTD 51.6%; fair odds -107; opponent allows 1.50 direct TDs/game to the position group. BetRivers -180; estimated return -19.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NYG at DET
