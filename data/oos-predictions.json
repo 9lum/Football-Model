@@ -209742,6 +209742,63 @@
   },
   {
     "game_id": "2026_16_CIN_IND",
+    "player_id": "00-0038619",
+    "week": 16,
+    "team": "CIN",
+    "opponent": "IND",
+    "position": "WR",
+    "kickoff": "2026-12-26T21:30:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 431,
+      "games": 112,
+      "trainedThroughWeek": 15,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 20.107421875,
+      "unadjustedMean": 20.107421875,
+      "baseline": 21.166666666666668,
+      "p10": 0.0,
+      "p90": 51.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.693359375,
+      "unadjustedMean": 1.693359375,
+      "baseline": 1.5,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.1640625,
+      "unadjustedMean": 0.1640625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 2.736328125,
+      "unadjustedMean": 2.736328125,
+      "baseline": 2.5,
+      "p10": 0.0,
+      "p90": 6.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_16_CIN_IND",
     "player_id": "00-0039816",
     "week": 16,
     "team": "IND",
@@ -209765,35 +209822,35 @@
     "routeSignal": -0.002584429986126466,
     "receiving_yards": {
       "actual": 53.0,
-      "mean": 24.462890625,
-      "unadjustedMean": 24.462890625,
+      "mean": 23.703125,
+      "unadjustedMean": 23.703125,
       "baseline": 33.833333333333336,
       "p10": 0.0,
-      "p90": 57.0
+      "p90": 57.900000000000034
     },
     "receptions": {
       "actual": 5.0,
-      "mean": 2.13671875,
-      "unadjustedMean": 2.13671875,
+      "mean": 2.109375,
+      "unadjustedMean": 2.109375,
       "baseline": 1.8333333333333333,
       "p10": 0.0,
-      "p90": 4.0
+      "p90": 5.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.140625,
-      "unadjustedMean": 0.140625,
+      "mean": 0.154296875,
+      "unadjustedMean": 0.154296875,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 7.0,
-      "mean": 3.359375,
-      "unadjustedMean": 3.359375,
+      "mean": 3.291015625,
+      "unadjustedMean": 3.291015625,
       "baseline": 3.5,
       "p10": 1.0,
-      "p90": 6.0
+      "p90": 7.0
     },
     "family": "receiving"
   },
@@ -209822,32 +209879,32 @@
     "routeSignal": 0.02528458922890637,
     "receiving_yards": {
       "actual": 83.0,
-      "mean": 48.41015625,
-      "unadjustedMean": 48.41015625,
+      "mean": 49.701171875,
+      "unadjustedMean": 49.701171875,
       "baseline": 38.166666666666664,
-      "p10": 10.0,
-      "p90": 94.90000000000003
+      "p10": 11.100000000000001,
+      "p90": 96.0
     },
     "receptions": {
       "actual": 7.0,
-      "mean": 4.3359375,
-      "unadjustedMean": 4.3359375,
+      "mean": 4.595703125,
+      "unadjustedMean": 4.595703125,
       "baseline": 4.0,
-      "p10": 2.0,
+      "p10": 1.0,
       "p90": 8.0
     },
     "receiving_tds": {
       "actual": 1.0,
-      "mean": 0.283203125,
-      "unadjustedMean": 0.283203125,
+      "mean": 0.341796875,
+      "unadjustedMean": 0.341796875,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 10.0,
-      "mean": 6.513671875,
-      "unadjustedMean": 6.513671875,
+      "mean": 6.65234375,
+      "unadjustedMean": 6.65234375,
       "baseline": 6.666666666666667,
       "p10": 3.0,
       "p90": 11.0
@@ -209879,16 +209936,16 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 2.0,
-      "mean": 13.982421875,
-      "unadjustedMean": 13.982421875,
+      "mean": 13.455078125,
+      "unadjustedMean": 13.455078125,
       "baseline": 10.0,
       "p10": 0.0,
-      "p90": 43.900000000000034
+      "p90": 41.900000000000034
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.2578125,
-      "unadjustedMean": 1.2578125,
+      "mean": 1.220703125,
+      "unadjustedMean": 1.220703125,
       "baseline": 1.0,
       "p10": 0.0,
       "p90": 3.0
@@ -209903,8 +209960,8 @@
     },
     "targets": {
       "actual": 1.0,
-      "mean": 1.923828125,
-      "unadjustedMean": 1.923828125,
+      "mean": 1.818359375,
+      "unadjustedMean": 1.818359375,
       "baseline": 1.5,
       "p10": 0.0,
       "p90": 4.0
@@ -209936,35 +209993,35 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 12.0,
-      "mean": 12.685546875,
-      "unadjustedMean": 12.685546875,
+      "mean": 12.060546875,
+      "unadjustedMean": 12.060546875,
       "baseline": 16.666666666666668,
       "p10": 0.0,
-      "p90": 37.0
+      "p90": 36.0
     },
     "receptions": {
       "actual": 2.0,
-      "mean": 1.396484375,
-      "unadjustedMean": 1.396484375,
+      "mean": 1.40625,
+      "unadjustedMean": 1.40625,
       "baseline": 1.8333333333333333,
       "p10": 0.0,
       "p90": 3.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.0703125,
-      "unadjustedMean": 0.0703125,
+      "mean": 0.068359375,
+      "unadjustedMean": 0.068359375,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 2.0,
-      "mean": 1.982421875,
-      "unadjustedMean": 1.982421875,
+      "mean": 1.94921875,
+      "unadjustedMean": 1.94921875,
       "baseline": 2.3333333333333335,
       "p10": 0.0,
-      "p90": 5.0
+      "p90": 4.0
     },
     "family": "receiving"
   },
@@ -209993,32 +210050,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 10.0,
-      "mean": 14.3125,
-      "unadjustedMean": 14.3125,
+      "mean": 12.166015625,
+      "unadjustedMean": 12.166015625,
       "baseline": 5.833333333333333,
       "p10": 0.0,
-      "p90": 40.900000000000034
+      "p90": 38.0
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.193359375,
-      "unadjustedMean": 1.193359375,
+      "mean": 1.08203125,
+      "unadjustedMean": 1.08203125,
       "baseline": 0.6666666666666666,
       "p10": 0.0,
       "p90": 3.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.076171875,
-      "unadjustedMean": 0.076171875,
+      "mean": 0.080078125,
+      "unadjustedMean": 0.080078125,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 1.0,
-      "mean": 1.896484375,
-      "unadjustedMean": 1.896484375,
+      "mean": 1.703125,
+      "unadjustedMean": 1.703125,
       "baseline": 1.5,
       "p10": 0.0,
       "p90": 4.0
@@ -210050,32 +210107,32 @@
     "routeSignal": 0.029319008078911496,
     "receiving_yards": {
       "actual": 7.0,
-      "mean": 48.98828125,
-      "unadjustedMean": 48.98828125,
+      "mean": 45.755859375,
+      "unadjustedMean": 45.755859375,
       "baseline": 57.666666666666664,
-      "p10": 11.0,
-      "p90": 95.0
+      "p10": 9.0,
+      "p90": 88.0
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 4.240234375,
-      "unadjustedMean": 4.240234375,
+      "mean": 4.029296875,
+      "unadjustedMean": 4.029296875,
       "baseline": 4.833333333333333,
       "p10": 1.0,
       "p90": 7.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.30078125,
-      "unadjustedMean": 0.30078125,
+      "mean": 0.296875,
+      "unadjustedMean": 0.296875,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 1.0,
-      "mean": 6.1875,
-      "unadjustedMean": 6.1875,
+      "mean": 5.966796875,
+      "unadjustedMean": 5.966796875,
       "baseline": 6.5,
       "p10": 2.0,
       "p90": 10.0
@@ -210107,32 +210164,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 24.0,
-      "mean": 19.984375,
-      "unadjustedMean": 19.984375,
+      "mean": 17.65234375,
+      "unadjustedMean": 17.65234375,
       "baseline": 19.5,
       "p10": 0.0,
-      "p90": 50.0
+      "p90": 42.0
     },
     "receptions": {
       "actual": 3.0,
-      "mean": 2.431640625,
-      "unadjustedMean": 2.431640625,
+      "mean": 2.29296875,
+      "unadjustedMean": 2.29296875,
       "baseline": 2.3333333333333335,
       "p10": 0.0,
       "p90": 5.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.134765625,
-      "unadjustedMean": 0.13671875,
+      "mean": 0.087890625,
+      "unadjustedMean": 0.087890625,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
-      "p90": 1.0
+      "p90": 0.0
     },
     "targets": {
       "actual": 3.0,
-      "mean": 3.140625,
-      "unadjustedMean": 3.140625,
+      "mean": 3.021484375,
+      "unadjustedMean": 3.021484375,
       "baseline": 2.8333333333333335,
       "p10": 0.0,
       "p90": 6.0
@@ -210164,32 +210221,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 16.0,
-      "mean": 11.78125,
-      "unadjustedMean": 11.78125,
+      "mean": 11.35546875,
+      "unadjustedMean": 11.35546875,
       "baseline": 11.166666666666666,
       "p10": 0.0,
-      "p90": 30.900000000000034
+      "p90": 31.900000000000034
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.392578125,
-      "unadjustedMean": 1.392578125,
+      "mean": 1.466796875,
+      "unadjustedMean": 1.466796875,
       "baseline": 1.8333333333333333,
       "p10": 0.0,
-      "p90": 3.0
+      "p90": 3.900000000000034
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.0390625,
-      "unadjustedMean": 0.0390625,
+      "mean": 0.056640625,
+      "unadjustedMean": 0.056640625,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 3.0,
-      "mean": 1.833984375,
-      "unadjustedMean": 1.833984375,
+      "mean": 1.873046875,
+      "unadjustedMean": 1.873046875,
       "baseline": 2.5,
       "p10": 0.0,
       "p90": 4.0
@@ -210221,34 +210278,34 @@
     "routeSignal": 0.018738235319554927,
     "receiving_yards": {
       "actual": 54.0,
-      "mean": 47.328125,
-      "unadjustedMean": 47.328125,
+      "mean": 44.900390625,
+      "unadjustedMean": 44.900390625,
       "baseline": 51.5,
-      "p10": 11.0,
-      "p90": 91.0
+      "p10": 6.100000000000001,
+      "p90": 89.0
     },
     "receptions": {
       "actual": 6.0,
-      "mean": 4.32421875,
-      "unadjustedMean": 4.32421875,
+      "mean": 4.142578125,
+      "unadjustedMean": 4.142578125,
       "baseline": 5.0,
       "p10": 1.0,
       "p90": 7.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.287109375,
-      "unadjustedMean": 0.287109375,
+      "mean": 0.267578125,
+      "unadjustedMean": 0.267578125,
       "baseline": 0.3333333333333333,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 9.0,
-      "mean": 6.44921875,
-      "unadjustedMean": 6.44921875,
+      "mean": 6.068359375,
+      "unadjustedMean": 6.068359375,
       "baseline": 6.666666666666667,
-      "p10": 2.1000000000000014,
+      "p10": 2.0,
       "p90": 10.0
     },
     "family": "receiving"
@@ -210278,35 +210335,35 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 23.0,
-      "mean": 12.201171875,
-      "unadjustedMean": 12.201171875,
+      "mean": 10.15625,
+      "unadjustedMean": 10.15625,
       "baseline": 6.333333333333333,
       "p10": 0.0,
-      "p90": 37.0
+      "p90": 29.0
     },
     "receptions": {
       "actual": 2.0,
-      "mean": 0.958984375,
-      "unadjustedMean": 0.958984375,
+      "mean": 0.900390625,
+      "unadjustedMean": 0.900390625,
       "baseline": 0.5,
       "p10": 0.0,
-      "p90": 2.900000000000034
+      "p90": 2.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.08984375,
-      "unadjustedMean": 0.08984375,
+      "mean": 0.080078125,
+      "unadjustedMean": 0.080078125,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 2.0,
-      "mean": 1.462890625,
-      "unadjustedMean": 1.462890625,
+      "mean": 1.4375,
+      "unadjustedMean": 1.4375,
       "baseline": 0.6666666666666666,
       "p10": 0.0,
-      "p90": 4.0
+      "p90": 3.0
     },
     "family": "receiving"
   },
@@ -210335,35 +210392,92 @@
     "routeSignal": -0.004161221184914531,
     "receiving_yards": {
       "actual": 59.0,
-      "mean": 80.875,
-      "unadjustedMean": 80.875,
+      "mean": 77.720703125,
+      "unadjustedMean": 77.720703125,
       "baseline": 98.33333333333333,
-      "p10": 26.1,
+      "p10": 24.0,
       "p90": 142.90000000000003
     },
     "receptions": {
       "actual": 6.0,
-      "mean": 6.341796875,
-      "unadjustedMean": 6.341796875,
+      "mean": 6.208984375,
+      "unadjustedMean": 6.208984375,
       "baseline": 8.666666666666666,
       "p10": 3.0,
       "p90": 10.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.5,
-      "unadjustedMean": 0.5,
+      "mean": 0.46875,
+      "unadjustedMean": 0.46875,
       "baseline": 0.3333333333333333,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 10.0,
-      "mean": 9.380859375,
-      "unadjustedMean": 9.380859375,
+      "mean": 9.41796875,
+      "unadjustedMean": 9.41796875,
       "baseline": 13.0,
       "p10": 5.0,
       "p90": 14.0
+    },
+    "family": "receiving"
+  },
+  {
+    "game_id": "2026_16_WAS_MIN",
+    "player_id": "00-0036415",
+    "week": 16,
+    "team": "WAS",
+    "opponent": "MIN",
+    "position": "WR",
+    "kickoff": "2026-12-27T01:00:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 431,
+      "games": 112,
+      "trainedThroughWeek": 15,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 11.30078125,
+      "unadjustedMean": 11.30078125,
+      "baseline": 5.166666666666667,
+      "p10": 0.0,
+      "p90": 34.0
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 0.966796875,
+      "unadjustedMean": 0.966796875,
+      "baseline": 0.3333333333333333,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.064453125,
+      "unadjustedMean": 0.064453125,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.58984375,
+      "unadjustedMean": 1.58984375,
+      "baseline": 1.1666666666666667,
+      "p10": 0.0,
+      "p90": 4.0
     },
     "family": "receiving"
   },
@@ -210392,35 +210506,35 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 22.0,
-      "mean": 10.3828125,
-      "unadjustedMean": 10.3828125,
+      "mean": 9.923828125,
+      "unadjustedMean": 9.923828125,
       "baseline": 7.833333333333333,
       "p10": 0.0,
-      "p90": 30.0
+      "p90": 27.0
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.306640625,
-      "unadjustedMean": 1.306640625,
+      "mean": 1.208984375,
+      "unadjustedMean": 1.208984375,
       "baseline": 0.8333333333333334,
       "p10": 0.0,
       "p90": 3.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.052734375,
-      "unadjustedMean": 0.052734375,
+      "mean": 0.05078125,
+      "unadjustedMean": 0.05078125,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 2.0,
-      "mean": 1.69921875,
-      "unadjustedMean": 1.69921875,
+      "mean": 1.56640625,
+      "unadjustedMean": 1.56640625,
       "baseline": 1.1666666666666667,
       "p10": 0.0,
-      "p90": 4.0
+      "p90": 3.900000000000034
     },
     "family": "receiving"
   },
@@ -210449,32 +210563,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 13.0,
-      "mean": 6.404296875,
-      "unadjustedMean": 6.404296875,
+      "mean": 7.1875,
+      "unadjustedMean": 7.1875,
       "baseline": 1.6666666666666667,
       "p10": 0.0,
-      "p90": 19.0
+      "p90": 22.0
     },
     "receptions": {
       "actual": 2.0,
-      "mean": 0.771484375,
-      "unadjustedMean": 0.771484375,
+      "mean": 0.828125,
+      "unadjustedMean": 0.828125,
       "baseline": 0.6666666666666666,
       "p10": 0.0,
       "p90": 2.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.03125,
-      "unadjustedMean": 0.03125,
+      "mean": 0.04296875,
+      "unadjustedMean": 0.04296875,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 2.0,
-      "mean": 1.0859375,
-      "unadjustedMean": 1.0859375,
+      "mean": 1.169921875,
+      "unadjustedMean": 1.169921875,
       "baseline": 1.1666666666666667,
       "p10": 0.0,
       "p90": 3.0
@@ -210506,32 +210620,32 @@
     "routeSignal": 0.014043620036939363,
     "receiving_yards": {
       "actual": 26.0,
-      "mean": 35.982421875,
-      "unadjustedMean": 35.982421875,
+      "mean": 36.48828125,
+      "unadjustedMean": 36.48828125,
       "baseline": 25.166666666666668,
-      "p10": 4.0,
-      "p90": 78.0
+      "p10": 7.0,
+      "p90": 75.80000000000007
     },
     "receptions": {
       "actual": 2.0,
-      "mean": 3.3046875,
-      "unadjustedMean": 3.3046875,
+      "mean": 3.498046875,
+      "unadjustedMean": 3.498046875,
       "baseline": 3.0,
       "p10": 1.0,
       "p90": 6.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.189453125,
-      "unadjustedMean": 0.189453125,
+      "mean": 0.185546875,
+      "unadjustedMean": 0.185546875,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 2.0,
-      "mean": 4.921875,
-      "unadjustedMean": 4.921875,
+      "mean": 5.173828125,
+      "unadjustedMean": 5.173828125,
       "baseline": 5.666666666666667,
       "p10": 2.0,
       "p90": 9.0
@@ -210563,35 +210677,35 @@
     "routeSignal": 0.013649600534842574,
     "receiving_yards": {
       "actual": 24.0,
-      "mean": 41.294921875,
-      "unadjustedMean": 41.294921875,
+      "mean": 40.654296875,
+      "unadjustedMean": 40.654296875,
       "baseline": 47.666666666666664,
       "p10": 6.0,
-      "p90": 86.0
+      "p90": 83.90000000000003
     },
     "receptions": {
       "actual": 5.0,
-      "mean": 3.642578125,
-      "unadjustedMean": 3.642578125,
+      "mean": 3.46875,
+      "unadjustedMean": 3.46875,
       "baseline": 3.6666666666666665,
       "p10": 1.0,
-      "p90": 7.0
+      "p90": 6.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.271484375,
-      "unadjustedMean": 0.271484375,
+      "mean": 0.251953125,
+      "unadjustedMean": 0.251953125,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 7.0,
-      "mean": 5.564453125,
-      "unadjustedMean": 5.564453125,
+      "mean": 5.427734375,
+      "unadjustedMean": 5.427734375,
       "baseline": 5.5,
       "p10": 2.0,
-      "p90": 10.0
+      "p90": 9.0
     },
     "family": "receiving"
   },
@@ -210620,32 +210734,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 30.0,
-      "mean": 9.775390625,
-      "unadjustedMean": 9.775390625,
+      "mean": 9.48828125,
+      "unadjustedMean": 9.48828125,
       "baseline": 11.833333333333334,
       "p10": 0.0,
-      "p90": 30.0
+      "p90": 27.0
     },
     "receptions": {
       "actual": 2.0,
-      "mean": 0.9921875,
-      "unadjustedMean": 0.9921875,
+      "mean": 1.0078125,
+      "unadjustedMean": 1.0078125,
       "baseline": 1.0,
       "p10": 0.0,
       "p90": 2.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.06640625,
-      "unadjustedMean": 0.06640625,
+      "mean": 0.056640625,
+      "unadjustedMean": 0.056640625,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 3.0,
-      "mean": 1.4375,
-      "unadjustedMean": 1.4375,
+      "mean": 1.4296875,
+      "unadjustedMean": 1.4296875,
       "baseline": 1.1666666666666667,
       "p10": 0.0,
       "p90": 3.0
@@ -210677,35 +210791,35 @@
     "routeSignal": 0.0007919642744227591,
     "receiving_yards": {
       "actual": 2.0,
-      "mean": 15.458984375,
-      "unadjustedMean": 15.458984375,
+      "mean": 15.474609375,
+      "unadjustedMean": 15.474609375,
       "baseline": 19.0,
       "p10": 0.0,
-      "p90": 47.0
+      "p90": 42.0
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.421875,
-      "unadjustedMean": 1.421875,
+      "mean": 1.50390625,
+      "unadjustedMean": 1.50390625,
       "baseline": 2.1666666666666665,
       "p10": 0.0,
-      "p90": 3.0
+      "p90": 4.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.125,
-      "unadjustedMean": 0.125,
+      "mean": 0.083984375,
+      "unadjustedMean": 0.083984375,
       "baseline": 0.0,
       "p10": 0.0,
-      "p90": 1.0
+      "p90": 0.0
     },
     "targets": {
       "actual": 1.0,
-      "mean": 2.150390625,
-      "unadjustedMean": 2.150390625,
+      "mean": 2.296875,
+      "unadjustedMean": 2.296875,
       "baseline": 3.6666666666666665,
       "p10": 0.0,
-      "p90": 4.900000000000034
+      "p90": 5.0
     },
     "family": "receiving"
   },
@@ -210734,32 +210848,32 @@
     "routeSignal": 0.019773630187973335,
     "receiving_yards": {
       "actual": 23.0,
-      "mean": 17.22265625,
-      "unadjustedMean": 17.22265625,
+      "mean": 16.5625,
+      "unadjustedMean": 16.5625,
       "baseline": 16.833333333333332,
       "p10": 0.0,
-      "p90": 47.900000000000034
+      "p90": 51.7000000000001
     },
     "receptions": {
       "actual": 1.0,
-      "mean": 1.611328125,
-      "unadjustedMean": 1.611328125,
+      "mean": 1.626953125,
+      "unadjustedMean": 1.626953125,
       "baseline": 2.0,
       "p10": 0.0,
       "p90": 4.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.109375,
-      "unadjustedMean": 0.109375,
+      "mean": 0.087890625,
+      "unadjustedMean": 0.087890625,
       "baseline": 0.16666666666666666,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 1.0,
-      "mean": 2.38671875,
-      "unadjustedMean": 2.38671875,
+      "mean": 2.388671875,
+      "unadjustedMean": 2.388671875,
       "baseline": 2.8333333333333335,
       "p10": 0.0,
       "p90": 5.0
@@ -210791,24 +210905,24 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 0.0,
-      "mean": 10.546875,
-      "unadjustedMean": 10.546875,
+      "mean": 9.822265625,
+      "unadjustedMean": 9.822265625,
       "baseline": 11.166666666666666,
       "p10": 0.0,
-      "p90": 33.900000000000034
+      "p90": 29.900000000000034
     },
     "receptions": {
       "actual": 0.0,
-      "mean": 1.0625,
-      "unadjustedMean": 1.0625,
+      "mean": 1.04296875,
+      "unadjustedMean": 1.04296875,
       "baseline": 1.0,
       "p10": 0.0,
       "p90": 3.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.048828125,
-      "unadjustedMean": 0.048828125,
+      "mean": 0.087890625,
+      "unadjustedMean": 0.087890625,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
@@ -210833,22 +210947,22 @@
     "kickoff": "2026-12-27T01:00:00+00:00",
     "routeCandidates": {
       "targets": [
-        5.48046875,
-        5.736328125,
-        6.033203125,
-        6.291015625
+        5.69140625,
+        5.970703125,
+        6.26953125,
+        6.544921875
       ],
       "receptions": [
-        3.615234375,
-        3.7890625,
-        3.978515625,
-        4.154296875
+        3.810546875,
+        4.00390625,
+        4.193359375,
+        4.39453125
       ],
       "receiving_yards": [
-        41.33984375,
-        43.404296875,
-        45.490234375,
-        47.55859375
+        45.208984375,
+        47.490234375,
+        49.716796875,
+        52.005859375
       ]
     },
     "routePolicy": {
@@ -210867,35 +210981,35 @@
     "routeSignal": 0.03860959325350569,
     "receiving_yards": {
       "actual": 103.0,
-      "mean": 41.33984375,
-      "unadjustedMean": 41.33984375,
+      "mean": 45.208984375,
+      "unadjustedMean": 45.208984375,
       "baseline": 53.5,
-      "p10": 6.100000000000001,
-      "p90": 83.0
+      "p10": 11.0,
+      "p90": 94.80000000000007
     },
     "receptions": {
       "actual": 5.0,
-      "mean": 3.615234375,
-      "unadjustedMean": 3.615234375,
+      "mean": 3.810546875,
+      "unadjustedMean": 3.810546875,
       "baseline": 4.5,
       "p10": 1.0,
-      "p90": 6.900000000000034
+      "p90": 7.0
     },
     "receiving_tds": {
       "actual": 1.0,
-      "mean": 0.28515625,
-      "unadjustedMean": 0.28515625,
+      "mean": 0.3125,
+      "unadjustedMean": 0.3125,
       "baseline": 0.3333333333333333,
       "p10": 0.0,
       "p90": 1.0
     },
     "targets": {
       "actual": 6.0,
-      "mean": 5.48046875,
-      "unadjustedMean": 5.48046875,
+      "mean": 5.69140625,
+      "unadjustedMean": 5.69140625,
       "baseline": 5.833333333333333,
       "p10": 2.0,
-      "p90": 9.0
+      "p90": 10.0
     },
     "family": "receiving"
   },
@@ -210924,32 +211038,32 @@
     "routeSignal": 0.0,
     "receiving_yards": {
       "actual": 0.0,
-      "mean": 8.359375,
-      "unadjustedMean": 8.359375,
+      "mean": 8.13671875,
+      "unadjustedMean": 8.13671875,
       "baseline": 6.666666666666667,
       "p10": 0.0,
-      "p90": 25.900000000000034
+      "p90": 24.0
     },
     "receptions": {
       "actual": 0.0,
-      "mean": 0.744140625,
-      "unadjustedMean": 0.744140625,
+      "mean": 0.73046875,
+      "unadjustedMean": 0.73046875,
       "baseline": 0.6666666666666666,
       "p10": 0.0,
       "p90": 2.0
     },
     "receiving_tds": {
       "actual": 0.0,
-      "mean": 0.046875,
-      "unadjustedMean": 0.046875,
+      "mean": 0.068359375,
+      "unadjustedMean": 0.068359375,
       "baseline": 0.0,
       "p10": 0.0,
       "p90": 0.0
     },
     "targets": {
       "actual": 0.0,
-      "mean": 1.203125,
-      "unadjustedMean": 1.203125,
+      "mean": 1.216796875,
+      "unadjustedMean": 1.216796875,
       "baseline": 1.3333333333333333,
       "p10": 0.0,
       "p90": 3.0
