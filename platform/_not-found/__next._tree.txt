@@ -1,4 +1,4 @@
 :HL["/Football-Model/platform/_next/static/css/6dff5ea76e87a9be.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"WDLQJM5fssASoxAzT5_ud","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"FB-Q7AEDMT8Hjx-NQGIpZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
