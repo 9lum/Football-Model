@@ -1,5 +1,5 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-27T16:32:24.561011+00:00
+Generated 2026-12-27T20:39:04.723387+00:00
 Current-season tests: 4316; Brier 0.1481 vs baseline 0.1622.
 
 ## HOU at PHI
@@ -28,118 +28,34 @@ Archived pregame projections retained during play; these are not live scoring pr
 
 ## TB at ATL
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Ted Hurst III (TB WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.87, actual TD 2.
-- Cade Otton (TB TE): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.40, actual TD 1.
-- Emeka Egbuka (TB WR): 0 RZ carries, 6 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.71, actual TD 1.
-### 2. Position matchup & leverage
-- ATL: opponent RZ EPA 0.04340210735199307; pass EPA 0.05327318860117336; rush EPA 0.10016156577473939. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- TB: opponent RZ EPA 0.3485153843407001; pass EPA 0.22724983178401204; rush EPA -0.03930840538586392. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 40.5, "homeSpread": 3.0, "homeImpliedPoints": 18.75, "awayImpliedPoints": 21.75, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- ATL: recent RZ pass rate 0.5641025641025641, RZ pass-over-expected -7.652687712719566 percentage points, neutral seconds/play 31.25. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- TB: recent RZ pass rate 0.6, RZ pass-over-expected -5.363494553128067 percentage points, neutral seconds/play 34.714285714285715. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Ted Hurst III — Core research · highest estimated probability**: estimated ATTD 27.7%; fair odds 261; opponent allows 1.50 direct TDs/game to the position group. BetMGM 290; estimated return 8.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Cade Otton — High-yield research · positive price estimate**: estimated ATTD 22.1%; fair odds 352; opponent allows 0.33 direct TDs/game to the position group. DraftKings 400; estimated return 10.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Emeka Egbuka — Additional research candidate**: estimated ATTD 26.4%; fair odds 278; opponent allows 1.50 direct TDs/game to the position group. BetMGM 260; estimated return -4.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CLE at BAL
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Derrick Henry (BAL RB): 13 RZ carries, 2 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.46, actual TD 3.
-- Raheim Sanders (CLE RB): 7 RZ carries, 1 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.90, actual TD 3.
-- Zay Flowers (BAL WR): 1 RZ carries, 3 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.34, actual TD 2.
-### 2. Position matchup & leverage
-- BAL: opponent RZ EPA 0.29756662414719953; pass EPA 0.01803299142735494; rush EPA -0.053841061526378645. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CLE: opponent RZ EPA 0.1288141444597097; pass EPA 0.08179968095024776; rush EPA -0.029724102164303153. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 41.5, "homeSpread": -3.0, "homeImpliedPoints": 22.25, "awayImpliedPoints": 19.25, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- BAL: recent RZ pass rate 0.45161290322580644, RZ pass-over-expected -8.482393670466639 percentage points, neutral seconds/play 30.935185185185187. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- CLE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected 5.023554661150636 percentage points, neutral seconds/play 34.75238095238095. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Derrick Henry — Core research · highest estimated probability**: estimated ATTD 43.3%; fair odds 131; opponent allows 0.83 direct TDs/game to the position group. BetMGM -130; estimated return -23.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
-- **Raheim Sanders — High-yield research · positive price estimate**: estimated ATTD 24.6%; fair odds 307; opponent allows 0.83 direct TDs/game to the position group. DraftKings 750; estimated return 108.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
-- **Zay Flowers — Additional research candidate**: estimated ATTD 36.5%; fair odds 174; opponent allows 0.67 direct TDs/game to the position group. DraftKings 190; estimated return 5.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## LAC at MIA
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Omarion Hampton (LAC RB): 16 RZ carries, 0 RZ targets, 6 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.13, actual TD 2.
-- Jaylen Wright (MIA RB): 2 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.34, actual TD 1.
-- Ollie Gordon II (MIA RB): 1 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.26, actual TD 0.
-### 2. Position matchup & leverage
-- MIA: opponent RZ EPA 0.08772209974760048; pass EPA 0.14386760223806325; rush EPA 0.016489464343695505. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- LAC: opponent RZ EPA 0.22886723896406705; pass EPA 0.1121144706547285; rush EPA 0.021616713835625613. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 42.5, "homeSpread": 4.5, "homeImpliedPoints": 19.0, "awayImpliedPoints": 23.5, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- MIA: recent RZ pass rate 0.7647058823529411, RZ pass-over-expected 5.6252894923090935 percentage points, neutral seconds/play 32.6231884057971. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- LAC: recent RZ pass rate 0.5128205128205128, RZ pass-over-expected -13.13159064286285 percentage points, neutral seconds/play 35.16216216216216. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Omarion Hampton — Core research · highest estimated probability**: estimated ATTD 40.4%; fair odds 148; opponent allows 1.17 direct TDs/game to the position group. BetMGM -120; estimated return -25.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Jaylen Wright — High-yield research · positive price estimate**: estimated ATTD 18.3%; fair odds 445; opponent allows 1.67 direct TDs/game to the position group. BetMGM 850; estimated return 74.3%; flags: estimated win probability below 70%, availability not confirmed.
-- **Ollie Gordon II — Additional research candidate**: estimated ATTD 30.6%; fair odds 227; opponent allows 1.67 direct TDs/game to the position group. DraftKings 115; estimated return -34.3%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## ARI at NO
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Travis Etienne (NO RB): 14 RZ carries, 2 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.77, actual TD 2.
-- Bam Knight (ARI RB): 4 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.01, actual TD 0.
-- Tyler Allgeier (ARI RB): 6 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.88, actual TD 2.
-### 2. Position matchup & leverage
-- NO: opponent RZ EPA 0.11421729401219248; pass EPA 0.25125181388739537; rush EPA 0.007728134203814308. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- ARI: opponent RZ EPA 0.022379274251183075; pass EPA 0.0195421181872316; rush EPA 0.05677623555333794. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 44.5, "homeSpread": -7.0, "homeImpliedPoints": 25.75, "awayImpliedPoints": 18.75, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- NO: recent RZ pass rate 0.5306122448979592, RZ pass-over-expected -1.693904792646999 percentage points, neutral seconds/play 32.12264150943396. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- ARI: recent RZ pass rate 0.5483870967741935, RZ pass-over-expected -10.183084607124329 percentage points, neutral seconds/play 34.31428571428572. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Travis Etienne — Core research · highest estimated probability**: estimated ATTD 42.0%; fair odds 138; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 15.3%; fair odds 552; opponent allows 1.50 direct TDs/game to the position group. FanDuel 850; estimated return 45.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 33.2%; fair odds 201; opponent allows 1.50 direct TDs/game to the position group. DraftKings 180; estimated return -7.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## NE at NYJ
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Rhamondre Stevenson (NE RB): 12 RZ carries, 3 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.47, actual TD 4.
-- Mack Hollins (NE WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.93, actual TD 1.
-- Braelon Allen (NYJ RB): 15 RZ carries, 2 RZ targets, 4 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.94, actual TD 1.
-### 2. Position matchup & leverage
-- NYJ: opponent RZ EPA -0.07396368581562837; pass EPA 0.05543434879724533; rush EPA -0.004191801005823577. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- NE: opponent RZ EPA 0.2202605101638824; pass EPA 0.0014073719034737187; rush EPA 0.0255355164489075. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 40.5, "homeSpread": -2.5, "homeImpliedPoints": 21.5, "awayImpliedPoints": 19.0, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- NYJ: recent RZ pass rate 0.3541666666666667, RZ pass-over-expected -13.217642871623344 percentage points, neutral seconds/play 32.49586776859504. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- NE: recent RZ pass rate 0.5517241379310345, RZ pass-over-expected -4.966234749761121 percentage points, neutral seconds/play 31.317073170731707. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Rhamondre Stevenson — Core research · highest estimated probability**: estimated ATTD 63.1%; fair odds -171; opponent allows 1.00 direct TDs/game to the position group. FanDuel -125; estimated return 13.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Mack Hollins — High-yield research · positive price estimate**: estimated ATTD 21.8%; fair odds 359; opponent allows 1.00 direct TDs/game to the position group. FanDuel 360; estimated return 0.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Braelon Allen — Additional research candidate**: estimated ATTD 36.6%; fair odds 173; opponent allows 1.33 direct TDs/game to the position group. DraftKings 160; estimated return -4.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## CAR at PIT
 2026-12-27T18:00:00+00:00
-### 1. Red zone & opportunity
-- Chuba Hubbard (CAR RB): 27 RZ carries, 2 RZ targets, 12 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 5.96, actual TD 8.
-- John Metchie III (CAR WR): 0 RZ carries, 2 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.75, actual TD 1.
-- Tetairoa McMillan (CAR WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.76, actual TD 4.
-### 2. Position matchup & leverage
-- PIT: opponent RZ EPA 0.014710910279897597; pass EPA 0.04436872334725339; rush EPA 0.03668956661877075. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-- CAR: opponent RZ EPA 0.09072523636621092; pass EPA -0.023190084247638982; rush EPA -0.07148740428519447. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
-### 3. Game script & tendencies
-{"book": "DraftKings", "total": 42.5, "homeSpread": 2.5, "homeImpliedPoints": 20.0, "awayImpliedPoints": 22.5, "updatedAt": "2026-12-27T06:55:08Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
-- PIT: recent RZ pass rate 0.5833333333333334, RZ pass-over-expected -6.9634633138775826 percentage points, neutral seconds/play 31.322916666666668. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-- CAR: recent RZ pass rate 0.46296296296296297, RZ pass-over-expected -7.403539722928634 percentage points, neutral seconds/play 32.4390243902439. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
-### 4. Value selections · research only unless all gates pass
-- **Chuba Hubbard — Core research · highest estimated probability**: estimated ATTD 81.3%; fair odds -435; opponent allows 1.17 direct TDs/game to the position group. BetRivers -155; estimated return 33.8%; flags: stale or missing price time, availability not confirmed.
-- **John Metchie III — High-yield research · positive price estimate**: estimated ATTD 15.1%; fair odds 561; opponent allows 0.33 direct TDs/game to the position group. BetRivers 800; estimated return 36.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Tetairoa McMillan — Additional research candidate**: estimated ATTD 40.5%; fair odds 147; opponent allows 0.33 direct TDs/game to the position group. FanDuel 155; estimated return 3.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+Archived pregame projections retained during play; these are not live scoring probabilities.
 
 ## TEN at LV
 2026-12-27T21:05:00+00:00
 ### 1. Red zone & opportunity
 - Tony Pollard (TEN RB): 13 RZ carries, 2 RZ targets, 3 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 2.98, actual TD 2.
 - Ashton Jeanty (LV RB): 5 RZ carries, 3 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.98, actual TD 2.
-- Brock Bowers (LV TE): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.67, actual TD 0.
+- Carnell Tate (TEN WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.01, actual TD 2.
 ### 2. Position matchup & leverage
 - LV: opponent RZ EPA 0.268612903716198; pass EPA 0.24867956836645477; rush EPA 0.09919387691387692. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - TEN: opponent RZ EPA 0.32509687088335393; pass EPA 0.22546306919705644; rush EPA 0.056042326933948894. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -148,9 +64,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - LV: recent RZ pass rate 0.5925925925925926, RZ pass-over-expected -6.400640079608331 percentage points, neutral seconds/play 33.48275862068966. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - TEN: recent RZ pass rate 0.575, RZ pass-over-expected 2.116733230650425 percentage points, neutral seconds/play 30.7972972972973. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 63.4%; fair odds -173; opponent allows 1.33 direct TDs/game to the position group. BetMGM -200; estimated return -4.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Ashton Jeanty — Additional research candidate**: estimated ATTD 52.5%; fair odds -110; opponent allows 1.33 direct TDs/game to the position group. FanDuel -185; estimated return -19.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Brock Bowers — Additional research candidate**: estimated ATTD 20.9%; fair odds 379; opponent allows 0.33 direct TDs/game to the position group. BetMGM 100; estimated return -58.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 63.4%; fair odds -173; opponent allows 1.33 direct TDs/game to the position group. BetMGM -200; estimated return -4.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ashton Jeanty — Additional research candidate**: estimated ATTD 52.5%; fair odds -110; opponent allows 1.33 direct TDs/game to the position group. FanDuel -175; estimated return -17.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Carnell Tate — Additional research candidate**: estimated ATTD 29.5%; fair odds 239; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## SF at KC
 2026-12-27T21:25:00+00:00
@@ -174,6 +90,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 2026-12-28T01:20:00+00:00
 ### 1. Red zone & opportunity
 - Javonte Williams (DAL RB): 20 RZ carries, 2 RZ targets, 8 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 4.42, actual TD 5.
+- Ameer Abdullah (JAX RB): 3 RZ carries, 1 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.74, actual TD 0.
 - Bhayshul Tuten (JAX RB): 9 RZ carries, 0 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.83, actual TD 2.
 ### 2. Position matchup & leverage
 - DAL: opponent RZ EPA -0.08822423919033791; pass EPA -0.0717441946199429; rush EPA -0.11848372295649638. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -184,6 +101,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - JAX: recent RZ pass rate 0.41304347826086957, RZ pass-over-expected -9.431406596432561 percentage points, neutral seconds/play 33.734375. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Javonte Williams — Core research · highest estimated probability**: estimated ATTD 63.7%; fair odds -176; opponent allows 0.17 direct TDs/game to the position group. BetRivers -175; estimated return 0.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ameer Abdullah — High-yield research · positive price estimate**: estimated ATTD 14.0%; fair odds 613; opponent allows 1.50 direct TDs/game to the position group. DraftKings 1400; estimated return 110.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **Bhayshul Tuten — Additional research candidate**: estimated ATTD 51.6%; fair odds -107; opponent allows 1.50 direct TDs/game to the position group. BetRivers -180; estimated return -19.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NYG at DET
