@@ -20,7 +20,8 @@ export default function Chart({option,label,height=300}:{option:any,label:string
      // Keep outcome colors and per-point probability callbacks meaningful.
      const preserve=redFan&&(typeof original==='function'||(original&&typeof original==='object')||SEMANTIC_COLORS.has(String(original).toLowerCase()));
      const color=preserve?original:palette[i%palette.length];
-     return {...s,itemStyle:{...s.itemStyle,color},lineStyle:{...s.lineStyle,color},...(s.areaStyle?{areaStyle:{...s.areaStyle,color,opacity:.07}}:{})};
+     const lineColor=typeof color==='function'?(s.lineStyle?.color||palette[i%palette.length]):color;
+     return {...s,itemStyle:{...s.itemStyle,color},lineStyle:{...s.lineStyle,color:lineColor},...(s.areaStyle?{areaStyle:{...s.areaStyle,color:lineColor,opacity:.07}}:{})};
     }):option.series;
     chart.setOption({backgroundColor:'transparent',...option,...(themed?{color:palette}:{}),textStyle:{...option.textStyle,fontFamily,color:ink},xAxis:axis(option.xAxis),yAxis:axis(option.yAxis),legend:option.legend?{...option.legend,textStyle:{...option.legend.textStyle,color:ink,fontFamily}}:undefined,...(tooltip?{tooltip}:{}),series},true);
    };
