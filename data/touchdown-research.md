@@ -1,6 +1,6 @@
 # Week 16 Anytime Touchdown Research
-Generated 2026-12-28T07:53:08.719749+00:00
-Current-season tests: 4471; Brier 0.1476 vs baseline 0.1615.
+Generated 2026-12-28T14:50:02.579815+00:00
+Current-season tests: 4483; Brier 0.1472 vs baseline 0.1611.
 
 ## HOU at PHI
 2026-12-25T01:15:00+00:00
@@ -72,13 +72,13 @@ Archived pregame projections retained during play; these are not live scoring pr
 - DET: opponent RZ EPA -0.018710624871498757; pass EPA 0.12518865636366527; rush EPA -0.020114672649045522. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - NYG: opponent RZ EPA 0.3254348942703022; pass EPA -0.03474266023023498; rush EPA 0.02558621072918852. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 ### 3. Game script & tendencies
-{"book": "DraftKings", "total": 50.5, "homeSpread": -6.0, "homeImpliedPoints": 28.25, "awayImpliedPoints": 22.25, "updatedAt": "2026-12-27T22:57:09Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
+{"book": "DraftKings", "total": 50.5, "homeSpread": -6.5, "homeImpliedPoints": 28.5, "awayImpliedPoints": 22.0, "updatedAt": "2026-12-28T14:46:25Z", "note": "Implied points include field goals and extra points; points / 7 is not an expected-touchdown forecast."}
 - DET: recent RZ pass rate 0.4634146341463415, RZ pass-over-expected -4.370187550056271 percentage points, neutral seconds/play 30.88235294117647. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - NYG: recent RZ pass rate 0.47058823529411764, RZ pass-over-expected -5.077998603091521 percentage points, neutral seconds/play 34.08163265306123. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.9%; fair odds -374; opponent allows 0.83 direct TDs/game to the position group. BetMGM -325; estimated return 3.2%; flags: availability not confirmed, sensitivity-adjusted value below 3%.
-- **Devin Singletary — High-yield research · positive price estimate**: estimated ATTD 15.9%; fair odds 529; opponent allows 1.17 direct TDs/game to the position group. FanDuel 2200; estimated return 265.5%; flags: estimated win probability below 70%, availability not confirmed.
-- **Jameson Williams — Additional research candidate**: estimated ATTD 35.3%; fair odds 183; opponent allows 1.33 direct TDs/game to the position group. BetRivers 100; estimated return -29.4%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.9%; fair odds -374; opponent allows 0.83 direct TDs/game to the position group. BetMGM -325; estimated return 3.2%; flags: stale or missing price time, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Devin Singletary — High-yield research · positive price estimate**: estimated ATTD 15.9%; fair odds 529; opponent allows 1.17 direct TDs/game to the position group. FanDuel 2200; estimated return 265.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Jameson Williams — Additional research candidate**: estimated ATTD 35.3%; fair odds 183; opponent allows 1.33 direct TDs/game to the position group. BetRivers 100; estimated return -29.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## Methodology & limitations
 - ATTD counts rushing and receiving TDs, excluding QB passing TDs, return TDs and fumble-recovery scores; check individual book rules.
