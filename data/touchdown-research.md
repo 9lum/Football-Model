@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2026-12-29T20:10:54.989873+00:00
+Generated 2026-12-29T21:00:30.597420+00:00
 Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 
 ## BAL at CIN
@@ -34,9 +34,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - JAX: recent RZ pass rate 0.3333333333333333, RZ pass-over-expected -19.99584875173039 percentage points, neutral seconds/play 33.62237762237762. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - WAS: recent RZ pass rate 0.28, RZ pass-over-expected -17.65829825401306 percentage points, neutral seconds/play 33.904761904761905. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Bhayshul Tuten — Core research · highest estimated probability**: estimated ATTD 38.7%; fair odds 158; opponent allows 0.17 direct TDs/game to the position group. DraftKings -130; estimated return -31.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Ameer Abdullah — High-yield research · positive price estimate**: estimated ATTD 15.8%; fair odds 532; opponent allows 0.17 direct TDs/game to the position group. FanDuel 1500; estimated return 153.0%; flags: estimated win probability below 70%, availability not confirmed.
-- **Parker Washington — Additional research candidate**: estimated ATTD 37.2%; fair odds 169; opponent allows 1.17 direct TDs/game to the position group. BetRivers 130; estimated return -14.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Bhayshul Tuten — Core research · highest estimated probability**: estimated ATTD 38.7%; fair odds 158; opponent allows 0.17 direct TDs/game to the position group. DraftKings -130; estimated return -31.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ameer Abdullah — High-yield research · positive price estimate**: estimated ATTD 15.8%; fair odds 532; opponent allows 0.17 direct TDs/game to the position group. FanDuel 1500; estimated return 153.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Parker Washington — Additional research candidate**: estimated ATTD 37.2%; fair odds 169; opponent allows 1.17 direct TDs/game to the position group. BetRivers 130; estimated return -14.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## KC at LAC
 2027-01-03T01:00:00+00:00
@@ -52,9 +52,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - LAC: recent RZ pass rate 0.5476190476190477, RZ pass-over-expected -8.038356900215149 percentage points, neutral seconds/play 34.23232323232323. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - KC: recent RZ pass rate 0.6060606060606061, RZ pass-over-expected 6.258628587238491 percentage points, neutral seconds/play 29.915032679738562. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 62.1%; fair odds -164; opponent allows 1.67 direct TDs/game to the position group. BetMGM -220; estimated return -9.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Keaton Mitchell — High-yield research · positive price estimate**: estimated ATTD 12.8%; fair odds 681; opponent allows 0.33 direct TDs/game to the position group. FanDuel 1800; estimated return 143.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
-- **Omarion Hampton — Additional research candidate**: estimated ATTD 36.7%; fair odds 172; opponent allows 0.33 direct TDs/game to the position group. BetMGM 150; estimated return -8.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Kenneth Walker III — Core research · highest estimated probability**: estimated ATTD 62.1%; fair odds -164; opponent allows 1.67 direct TDs/game to the position group. BetMGM -220; estimated return -9.6%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Keaton Mitchell — High-yield research · positive price estimate**: estimated ATTD 12.8%; fair odds 681; opponent allows 0.33 direct TDs/game to the position group. FanDuel 1800; estimated return 143.2%; flags: estimated win probability below 70%, availability not confirmed.
+- **Omarion Hampton — Additional research candidate**: estimated ATTD 36.7%; fair odds 172; opponent allows 0.33 direct TDs/game to the position group. BetRivers 170; estimated return -0.8%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NO at ATL
 2027-01-03T18:00:00+00:00
