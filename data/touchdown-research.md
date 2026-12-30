@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2026-12-30T18:31:47.527106+00:00
+Generated 2026-12-30T19:44:50.239884+00:00
 Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 
 ## BAL at CIN
@@ -196,16 +196,16 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - TEN: recent RZ pass rate 0.5833333333333334, RZ pass-over-expected 1.881031526459588 percentage points, neutral seconds/play 30.1864406779661. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - PIT: recent RZ pass rate 0.5757575757575758, RZ pass-over-expected -7.8917518723756075 percentage points, neutral seconds/play 30.375. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 65.1%; fair odds -186; opponent allows 0.83 direct TDs/game to the position group. FanDuel 105; estimated return 33.4%; flags: estimated win probability below 70%, availability not confirmed.
-- **Xavier Restrepo — High-yield research · positive price estimate**: estimated ATTD 25.6%; fair odds 290; opponent allows 0.33 direct TDs/game to the position group. BetRivers 480; estimated return 48.7%; flags: estimated win probability below 70%, availability not confirmed.
-- **Carnell Tate — Additional research candidate**: estimated ATTD 28.1%; fair odds 256; opponent allows 0.33 direct TDs/game to the position group. FanDuel 220; estimated return -10.2%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 65.1%; fair odds -186; opponent allows 0.83 direct TDs/game to the position group. FanDuel 105; estimated return 33.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Xavier Restrepo — High-yield research · positive price estimate**: estimated ATTD 25.6%; fair odds 290; opponent allows 0.33 direct TDs/game to the position group. BetRivers 480; estimated return 48.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Carnell Tate — Additional research candidate**: estimated ATTD 28.1%; fair odds 256; opponent allows 0.33 direct TDs/game to the position group. FanDuel 220; estimated return -10.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## LV at ARI
 2027-01-03T21:05:00+00:00
 ### 1. Red zone & opportunity
 - Ashton Jeanty (LV RB): 8 RZ carries, 3 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.03, actual TD 2.
+- Bam Knight (ARI RB): 4 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.94, actual TD 0.
 - Tyler Allgeier (ARI RB): 8 RZ carries, 2 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.99, actual TD 3.
-- Trey McBride (ARI TE): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.61, actual TD 2.
 ### 2. Position matchup & leverage
 - ARI: opponent RZ EPA 0.3631145271645448; pass EPA 0.15450687966799298; rush EPA 0.0073638396633104826. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - LV: opponent RZ EPA 0.14083608751421095; pass EPA 0.26765590916724685; rush EPA 0.031897311469426405. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -214,9 +214,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - ARI: recent RZ pass rate 0.5454545454545454, RZ pass-over-expected -8.533049374818802 percentage points, neutral seconds/play 32.73913043478261. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LV: recent RZ pass rate 0.5161290322580645, RZ pass-over-expected -10.957219203313192 percentage points, neutral seconds/play 34.11. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Ashton Jeanty — Core research · highest estimated probability**: estimated ATTD 53.8%; fair odds -116; opponent allows 1.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 40.2%; fair odds 149; opponent allows 1.17 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **Trey McBride — Additional research candidate**: estimated ATTD 27.9%; fair odds 258; opponent allows 0.33 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Ashton Jeanty — Core research · highest estimated probability**: estimated ATTD 53.8%; fair odds -116; opponent allows 1.67 direct TDs/game to the position group. BetMGM -200; estimated return -19.3%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 13.7%; fair odds 629; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1600; estimated return 133.1%; flags: estimated win probability below 70%, availability not confirmed.
+- **Tyler Allgeier — Additional research candidate**: estimated ATTD 40.2%; fair odds 149; opponent allows 1.17 direct TDs/game to the position group. DraftKings 175; estimated return 10.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## DET at CHI
 2027-01-03T21:25:00+00:00
