@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2026-12-30T07:40:03.094798+00:00
+Generated 2026-12-30T11:11:07.439882+00:00
 Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 
 ## BAL at CIN
@@ -150,8 +150,8 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 2027-01-03T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Justin Jefferson (MIN WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.75, actual TD 2.
+- Geno Smith (NYJ QB): 2 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.49, actual TD 0.
 - Braelon Allen (NYJ RB): 15 RZ carries, 2 RZ targets, 5 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 3.35, actual TD 2.
-- Breece Hall (NYJ RB): 16 RZ carries, 2 RZ targets, 4 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 3.28, actual TD 0.
 ### 2. Position matchup & leverage
 - NYJ: opponent RZ EPA 0.31285156634767036; pass EPA 0.024165193529075528; rush EPA 0.02175749182961833. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - MIN: opponent RZ EPA 0.11080337914493625; pass EPA -0.07493709212530683; rush EPA -0.01081819166357609. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -160,9 +160,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - NYJ: recent RZ pass rate 0.375, RZ pass-over-expected -8.021792782978578 percentage points, neutral seconds/play 32.474747474747474. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - MIN: recent RZ pass rate 0.64, RZ pass-over-expected 14.301945194602013 percentage points, neutral seconds/play 33.71774193548387. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Justin Jefferson — Core research · highest estimated probability**: estimated ATTD 49.8%; fair odds 101; opponent allows 1.00 direct TDs/game to the position group. DraftKings 110; estimated return 4.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Braelon Allen — High-yield research · positive price estimate**: estimated ATTD 45.7%; fair odds 119; opponent allows 0.83 direct TDs/game to the position group. DraftKings 185; estimated return 30.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
-- **Breece Hall — Additional research candidate**: estimated ATTD 36.0%; fair odds 178; opponent allows 0.83 direct TDs/game to the position group. DraftKings 185; estimated return 2.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Justin Jefferson — Core research · highest estimated probability**: estimated ATTD 49.8%; fair odds 101; opponent allows 1.00 direct TDs/game to the position group. DraftKings 115; estimated return 7.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Geno Smith — High-yield research · positive price estimate**: estimated ATTD 10.3%; fair odds 874; opponent allows 0.17 direct TDs/game to the position group. BetOnline.ag 1400; estimated return 54.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Braelon Allen — Additional research candidate**: estimated ATTD 45.7%; fair odds 119; opponent allows 0.83 direct TDs/game to the position group. DraftKings 225; estimated return 48.5%; flags: estimated win probability below 70%, availability not confirmed.
 
 ## LAR at TB
 2027-01-03T18:00:00+00:00
@@ -178,9 +178,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - TB: recent RZ pass rate 0.5681818181818182, RZ pass-over-expected -5.598924681544304 percentage points, neutral seconds/play 35.85. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAR: recent RZ pass rate 0.5348837209302325, RZ pass-over-expected -1.2960993273313655 percentage points, neutral seconds/play 34.14754098360656. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 42.6%; fair odds 135; opponent allows 1.50 direct TDs/game to the position group. BetMGM -150; estimated return -29.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Ted Hurst III — High-yield research · positive price estimate**: estimated ATTD 30.4%; fair odds 229; opponent allows 0.33 direct TDs/game to the position group. BetMGM 300; estimated return 21.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Sean Tucker — Additional research candidate**: estimated ATTD 38.1%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. BetMGM 105; estimated return -21.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 42.6%; fair odds 135; opponent allows 1.50 direct TDs/game to the position group. BetMGM -150; estimated return -29.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ted Hurst III — High-yield research · positive price estimate**: estimated ATTD 30.4%; fair odds 229; opponent allows 0.33 direct TDs/game to the position group. BetMGM 300; estimated return 21.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Sean Tucker — Additional research candidate**: estimated ATTD 38.1%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. BetMGM 105; estimated return -21.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## PIT at TEN
 2027-01-03T18:00:00+00:00
@@ -222,7 +222,6 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 2027-01-03T21:25:00+00:00
 ### 1. Red zone & opportunity
 - Jahmyr Gibbs (DET RB): 10 RZ carries, 1 RZ targets, 3 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.20, actual TD 5.
-- Sione Vaki (DET RB): 2 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.28, actual TD 0.
 - D'Andre Swift (CHI RB): 5 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.17, actual TD 3.
 ### 2. Position matchup & leverage
 - CHI: opponent RZ EPA 0.29158164023329347; pass EPA -0.028581832559748173; rush EPA 0.001712781750584107. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -233,7 +232,6 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - DET: recent RZ pass rate 0.40540540540540543, RZ pass-over-expected -10.340231657028198 percentage points, neutral seconds/play 31.545454545454547. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.7%; fair odds -371; opponent allows 0.83 direct TDs/game to the position group. DraftKings -190; estimated return 20.2%; flags: stale or missing price time, availability not confirmed.
-- **Sione Vaki — High-yield research · positive price estimate**: estimated ATTD 19.1%; fair odds 424; opponent allows 0.83 direct TDs/game to the position group. FanDuel 1100; estimated return 129.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **D'Andre Swift — Additional research candidate**: estimated ATTD 47.2%; fair odds 112; opponent allows 1.00 direct TDs/game to the position group. DraftKings -170; estimated return -25.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## PHI at SF
@@ -276,7 +274,7 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 2027-01-05T01:15:00+00:00
 ### 1. Red zone & opportunity
 - Josh Jacobs (GB RB): 12 RZ carries, 2 RZ targets, 3 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 2.24, actual TD 2.
-- Chris Brooks (GB RB): 1 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.22, actual TD 1.
+- Kaleb Johnson (GB RB): 5 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.40, actual TD 0.
 - Christian Watson (GB WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.62, actual TD 3.
 ### 2. Position matchup & leverage
 - GB: opponent RZ EPA -0.24509659089464236; pass EPA -0.13046402032359067; rush EPA -0.009615541254425384. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -287,7 +285,7 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - HOU: recent RZ pass rate 0.68, RZ pass-over-expected 8.65651649236679 percentage points, neutral seconds/play 32.302158273381295. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Josh Jacobs — Core research · highest estimated probability**: estimated ATTD 48.6%; fair odds 106; opponent allows 0.67 direct TDs/game to the position group. DraftKings -120; estimated return -10.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Chris Brooks — High-yield research · positive price estimate**: estimated ATTD 13.9%; fair odds 620; opponent allows 0.67 direct TDs/game to the position group. DraftKings 1100; estimated return 66.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Kaleb Johnson — High-yield research · positive price estimate**: estimated ATTD 13.1%; fair odds 663; opponent allows 0.67 direct TDs/game to the position group. FanDuel 2500; estimated return 240.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **Christian Watson — Additional research candidate**: estimated ATTD 37.6%; fair odds 166; opponent allows 0.17 direct TDs/game to the position group. DraftKings 115; estimated return -19.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## Methodology & limitations
