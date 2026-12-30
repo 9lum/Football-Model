@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2026-12-30T06:50:47.250914+00:00
+Generated 2026-12-30T07:40:03.094798+00:00
 Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 
 ## BAL at CIN
@@ -106,9 +106,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - CLE: recent RZ pass rate 0.5151515151515151, RZ pass-over-expected -0.25243120211543457 percentage points, neutral seconds/play 36.630434782608695. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - IND: recent RZ pass rate 0.43478260869565216, RZ pass-over-expected -17.73601300690485 percentage points, neutral seconds/play 33.523809523809526. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Jonathan Taylor — Core research · highest estimated probability**: estimated ATTD 60.4%; fair odds -152; opponent allows 0.83 direct TDs/game to the position group. DraftKings -105; estimated return 17.9%; flags: estimated win probability below 70%, availability not confirmed.
-- **Raheim Sanders — High-yield research · positive price estimate**: estimated ATTD 24.2%; fair odds 312; opponent allows 0.33 direct TDs/game to the position group. DraftKings 550; estimated return 57.6%; flags: estimated win probability below 70%, availability not confirmed.
-- **Anthony Richardson — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.00 direct TDs/game to the position group. DraftKings 230; estimated return 3.3%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jonathan Taylor — Core research · highest estimated probability**: estimated ATTD 60.4%; fair odds -152; opponent allows 0.83 direct TDs/game to the position group. DraftKings -105; estimated return 17.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Raheim Sanders — High-yield research · positive price estimate**: estimated ATTD 24.2%; fair odds 312; opponent allows 0.33 direct TDs/game to the position group. DraftKings 550; estimated return 57.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Anthony Richardson — Additional research candidate**: estimated ATTD 31.3%; fair odds 220; opponent allows 0.00 direct TDs/game to the position group. DraftKings 230; estimated return 3.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## NYG at DAL
 2027-01-03T18:00:00+00:00
@@ -178,9 +178,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - TB: recent RZ pass rate 0.5681818181818182, RZ pass-over-expected -5.598924681544304 percentage points, neutral seconds/play 35.85. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LAR: recent RZ pass rate 0.5348837209302325, RZ pass-over-expected -1.2960993273313655 percentage points, neutral seconds/play 34.14754098360656. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 42.6%; fair odds 135; opponent allows 1.50 direct TDs/game to the position group. DraftKings -135; estimated return -25.9%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Ted Hurst III — High-yield research · positive price estimate**: estimated ATTD 30.4%; fair odds 229; opponent allows 0.33 direct TDs/game to the position group. FanDuel 270; estimated return 12.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Sean Tucker — Additional research candidate**: estimated ATTD 38.1%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. FanDuel 100; estimated return -23.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Blake Corum — Core research · highest estimated probability**: estimated ATTD 42.6%; fair odds 135; opponent allows 1.50 direct TDs/game to the position group. BetMGM -150; estimated return -29.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ted Hurst III — High-yield research · positive price estimate**: estimated ATTD 30.4%; fair odds 229; opponent allows 0.33 direct TDs/game to the position group. BetMGM 300; estimated return 21.7%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Sean Tucker — Additional research candidate**: estimated ATTD 38.1%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. BetMGM 105; estimated return -21.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## PIT at TEN
 2027-01-03T18:00:00+00:00
@@ -232,9 +232,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - CHI: recent RZ pass rate 0.375, RZ pass-over-expected -15.797296663125357 percentage points, neutral seconds/play 30.849624060150376. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - DET: recent RZ pass rate 0.40540540540540543, RZ pass-over-expected -10.340231657028198 percentage points, neutral seconds/play 31.545454545454547. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.7%; fair odds -371; opponent allows 0.83 direct TDs/game to the position group. DraftKings -190; estimated return 20.2%; flags: availability not confirmed.
-- **Sione Vaki — High-yield research · positive price estimate**: estimated ATTD 19.1%; fair odds 424; opponent allows 0.83 direct TDs/game to the position group. FanDuel 1100; estimated return 129.2%; flags: estimated win probability below 70%, availability not confirmed.
-- **D'Andre Swift — Additional research candidate**: estimated ATTD 47.2%; fair odds 112; opponent allows 1.00 direct TDs/game to the position group. DraftKings -170; estimated return -25.0%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.7%; fair odds -371; opponent allows 0.83 direct TDs/game to the position group. DraftKings -190; estimated return 20.2%; flags: stale or missing price time, availability not confirmed.
+- **Sione Vaki — High-yield research · positive price estimate**: estimated ATTD 19.1%; fair odds 424; opponent allows 0.83 direct TDs/game to the position group. FanDuel 1100; estimated return 129.2%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **D'Andre Swift — Additional research candidate**: estimated ATTD 47.2%; fair odds 112; opponent allows 1.00 direct TDs/game to the position group. DraftKings -170; estimated return -25.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## PHI at SF
 2027-01-03T21:25:00+00:00
