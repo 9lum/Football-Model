@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2026-12-30T19:44:50.239884+00:00
+Generated 2026-12-30T20:22:05.276438+00:00
 Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 
 ## BAL at CIN
@@ -214,9 +214,9 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - ARI: recent RZ pass rate 0.5454545454545454, RZ pass-over-expected -8.533049374818802 percentage points, neutral seconds/play 32.73913043478261. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - LV: recent RZ pass rate 0.5161290322580645, RZ pass-over-expected -10.957219203313192 percentage points, neutral seconds/play 34.11. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Ashton Jeanty — Core research · highest estimated probability**: estimated ATTD 53.8%; fair odds -116; opponent allows 1.67 direct TDs/game to the position group. BetMGM -200; estimated return -19.3%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 13.7%; fair odds 629; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1600; estimated return 133.1%; flags: estimated win probability below 70%, availability not confirmed.
-- **Tyler Allgeier — Additional research candidate**: estimated ATTD 40.2%; fair odds 149; opponent allows 1.17 direct TDs/game to the position group. DraftKings 175; estimated return 10.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Ashton Jeanty — Core research · highest estimated probability**: estimated ATTD 53.8%; fair odds -116; opponent allows 1.67 direct TDs/game to the position group. BetMGM -200; estimated return -19.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Bam Knight — High-yield research · positive price estimate**: estimated ATTD 13.7%; fair odds 629; opponent allows 1.17 direct TDs/game to the position group. FanDuel 1600; estimated return 133.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
+- **Tyler Allgeier — Additional research candidate**: estimated ATTD 40.2%; fair odds 149; opponent allows 1.17 direct TDs/game to the position group. DraftKings 175; estimated return 10.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## DET at CHI
 2027-01-03T21:25:00+00:00
@@ -248,8 +248,8 @@ Current-season tests: 4501; Brier 0.1469 vs baseline 0.1609.
 - SF: recent RZ pass rate 0.5625, RZ pass-over-expected 8.369088514397541 percentage points, neutral seconds/play 33.03636363636364. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - PHI: recent RZ pass rate 0.5217391304347826, RZ pass-over-expected -12.063809970150823 percentage points, neutral seconds/play 31.068627450980394. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Christian McCaffrey — Core research · highest estimated probability**: estimated ATTD 58.7%; fair odds -142; opponent allows 0.83 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
-- **DeVonta Smith — Additional research candidate**: estimated ATTD 25.5%; fair odds 292; opponent allows 0.67 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **Christian McCaffrey — Core research · highest estimated probability**: estimated ATTD 58.7%; fair odds -142; opponent allows 0.83 direct TDs/game to the position group. BetMGM -250; estimated return -17.9%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **DeVonta Smith — High-yield research · positive price estimate**: estimated ATTD 25.5%; fair odds 292; opponent allows 0.67 direct TDs/game to the position group. BetMGM 333; estimated return 10.5%; flags: estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 - **Deebo Samuel Sr. — Additional research candidate**: estimated ATTD 25.3%; fair odds 295; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
 
 ## DEN at NE
