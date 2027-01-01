@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2027-01-01T21:02:39.547978+00:00
+Generated 2027-01-01T22:49:45.918788+00:00
 Current-season tests: 4521; Brier 0.1467 vs baseline 0.1608.
 
 ## BAL at CIN
@@ -223,9 +223,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 ## PHI at SF
 2027-01-03T21:25:00+00:00
 ### 1. Red zone & opportunity
-- Christian McCaffrey (SF RB): 10 RZ carries, 4 RZ targets, 6 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 3.90, actual TD 2.
-- DeVonta Smith (PHI WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.13, actual TD 2.
-- Deebo Samuel Sr. (SF WR): 1 RZ carries, 1 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.57, actual TD 0.
+- George Kittle (SF TE): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 3 inside-5 targets across 4 team games; xTD 2.00, actual TD 3.
+- Keenan Allen (SF WR): 0 RZ carries, 4 RZ targets, 0 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 1.52, actual TD 1.
+- Tank Bigsby (PHI RB): 2 RZ carries, 0 RZ targets, 1 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.50, actual TD 1.
 ### 2. Position matchup & leverage
 - SF: opponent RZ EPA 0.07070362564227536; pass EPA 0.10011858496388937; rush EPA 0.0391035578539724. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - PHI: opponent RZ EPA -0.0033370216025016873; pass EPA -0.08929666701536872; rush EPA -0.03506937647606648. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -234,9 +234,9 @@ Archived pregame projections retained during play; these are not live scoring pr
 - SF: recent RZ pass rate 0.5625, RZ pass-over-expected 8.369088514397541 percentage points, neutral seconds/play 33.03636363636364. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - PHI: recent RZ pass rate 0.5217391304347826, RZ pass-over-expected -12.063809970150823 percentage points, neutral seconds/play 31.058823529411764. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Christian McCaffrey — Core research · highest estimated probability**: estimated ATTD 58.7%; fair odds -142; opponent allows 0.83 direct TDs/game to the position group. BetMGM -250; estimated return -17.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **DeVonta Smith — High-yield research · positive price estimate**: estimated ATTD 25.5%; fair odds 292; opponent allows 0.67 direct TDs/game to the position group. BetMGM 333; estimated return 10.5%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Deebo Samuel Sr. — Additional research candidate**: estimated ATTD 25.3%; fair odds 295; opponent allows 1.50 direct TDs/game to the position group. No matched ATTD sportsbook price; no price-based value claim.
+- **George Kittle — Core research · highest estimated probability**: estimated ATTD 21.7%; fair odds 361; opponent allows 0.33 direct TDs/game to the position group. BetRivers 145; estimated return -46.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Keenan Allen — Additional research candidate**: estimated ATTD 20.4%; fair odds 391; opponent allows 1.50 direct TDs/game to the position group. BetRivers 250; estimated return -28.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **Tank Bigsby — Additional research candidate**: estimated ATTD 19.3%; fair odds 419; opponent allows 0.50 direct TDs/game to the position group. FanDuel 260; estimated return -30.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## DEN at NE
 2027-01-04T01:20:00+00:00
