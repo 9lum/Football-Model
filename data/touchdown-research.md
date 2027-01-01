@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2027-01-01T17:15:35.990949+00:00
+Generated 2027-01-01T20:04:45.708310+00:00
 Current-season tests: 4521; Brier 0.1467 vs baseline 0.1608.
 
 ## BAL at CIN
@@ -208,6 +208,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 2027-01-03T21:25:00+00:00
 ### 1. Red zone & opportunity
 - Jahmyr Gibbs (DET RB): 10 RZ carries, 1 RZ targets, 3 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.20, actual TD 5.
+- Isiah Pacheco (DET RB): 5 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.33, actual TD 0.
 - D'Andre Swift (CHI RB): 5 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.17, actual TD 3.
 ### 2. Position matchup & leverage
 - CHI: opponent RZ EPA 0.29158164023329347; pass EPA -0.028581832559748173; rush EPA 0.0017118637378963797. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -218,6 +219,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - DET: recent RZ pass rate 0.40540540540540543, RZ pass-over-expected -10.340231657028198 percentage points, neutral seconds/play 31.545454545454547. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.7%; fair odds -370; opponent allows 0.83 direct TDs/game to the position group. DraftKings -210; estimated return 16.2%; flags: stale or missing price time, availability not confirmed.
+- **Isiah Pacheco — High-yield research · positive price estimate**: estimated ATTD 25.4%; fair odds 294; opponent allows 0.83 direct TDs/game to the position group. Bovada 1100; estimated return 205.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **D'Andre Swift — Additional research candidate**: estimated ATTD 47.2%; fair odds 112; opponent allows 1.00 direct TDs/game to the position group. FanDuel -170; estimated return -25.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## PHI at SF
