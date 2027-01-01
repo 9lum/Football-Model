@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2027-01-01T20:04:45.708310+00:00
+Generated 2027-01-01T21:02:39.547978+00:00
 Current-season tests: 4521; Brier 0.1467 vs baseline 0.1608.
 
 ## BAL at CIN
@@ -166,14 +166,14 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Blake Corum — Core research · highest estimated probability**: estimated ATTD 42.6%; fair odds 135; opponent allows 1.50 direct TDs/game to the position group. BetMGM -150; estimated return -29.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 - **Ted Hurst III — High-yield research · positive price estimate**: estimated ATTD 30.4%; fair odds 229; opponent allows 0.33 direct TDs/game to the position group. BetMGM 300; estimated return 21.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Sean Tucker — Additional research candidate**: estimated ATTD 38.0%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. BetMGM 105; estimated return -22.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Sean Tucker — Additional research candidate**: estimated ATTD 38.0%; fair odds 163; opponent allows 0.33 direct TDs/game to the position group. BetMGM 105; estimated return -22.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## PIT at TEN
 2027-01-03T18:00:00+00:00
 ### 1. Red zone & opportunity
 - Tony Pollard (TEN RB): 12 RZ carries, 2 RZ targets, 4 inside-5 carries, 2 inside-5 targets across 4 team games; xTD 3.12, actual TD 3.
 - Xavier Restrepo (TEN WR): 0 RZ carries, 5 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 1.59, actual TD 0.
-- Carnell Tate (TEN WR): 0 RZ carries, 1 RZ targets, 0 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 0.77, actual TD 2.
+- Jaylen Warren (PIT RB): 6 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.75, actual TD 0.
 ### 2. Position matchup & leverage
 - TEN: opponent RZ EPA -0.1047230738040784; pass EPA -0.12467696780306294; rush EPA -0.13080467001826332. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
 - PIT: opponent RZ EPA 0.21334709905843005; pass EPA 0.17293801470965245; rush EPA 0.10052876488762608. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -184,7 +184,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 ### 4. Value selections · research only unless all gates pass
 - **Tony Pollard — Core research · highest estimated probability**: estimated ATTD 65.0%; fair odds -186; opponent allows 0.83 direct TDs/game to the position group. FanDuel 105; estimated return 33.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **Xavier Restrepo — High-yield research · positive price estimate**: estimated ATTD 25.7%; fair odds 290; opponent allows 0.33 direct TDs/game to the position group. BetRivers 480; estimated return 48.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
-- **Carnell Tate — Additional research candidate**: estimated ATTD 28.0%; fair odds 257; opponent allows 0.33 direct TDs/game to the position group. FanDuel 220; estimated return -10.3%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Jaylen Warren — Additional research candidate**: estimated ATTD 26.7%; fair odds 275; opponent allows 1.33 direct TDs/game to the position group. FanDuel 130; estimated return -38.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
 ## LV at ARI
 2027-01-03T21:05:00+00:00
@@ -208,7 +208,6 @@ Archived pregame projections retained during play; these are not live scoring pr
 2027-01-03T21:25:00+00:00
 ### 1. Red zone & opportunity
 - Jahmyr Gibbs (DET RB): 10 RZ carries, 1 RZ targets, 3 inside-5 carries, 1 inside-5 targets across 4 team games; xTD 2.20, actual TD 5.
-- Isiah Pacheco (DET RB): 5 RZ carries, 0 RZ targets, 0 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 0.33, actual TD 0.
 - D'Andre Swift (CHI RB): 5 RZ carries, 0 RZ targets, 2 inside-5 carries, 0 inside-5 targets across 4 team games; xTD 1.17, actual TD 3.
 ### 2. Position matchup & leverage
 - CHI: opponent RZ EPA 0.29158164023329347; pass EPA -0.028581832559748173; rush EPA 0.0017118637378963797. Current ESPN block-win rates, licensed PFF grades, adjusted line yards and slot/perimeter alignment splits are unavailable; no invented grading or coverage adjustment is applied.
@@ -219,7 +218,6 @@ Archived pregame projections retained during play; these are not live scoring pr
 - DET: recent RZ pass rate 0.40540540540540543, RZ pass-over-expected -10.340231657028198 percentage points, neutral seconds/play 31.545454545454547. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
 - **Jahmyr Gibbs — Core research · highest estimated probability**: estimated ATTD 78.7%; fair odds -370; opponent allows 0.83 direct TDs/game to the position group. DraftKings -210; estimated return 16.2%; flags: stale or missing price time, availability not confirmed.
-- **Isiah Pacheco — High-yield research · positive price estimate**: estimated ATTD 25.4%; fair odds 294; opponent allows 0.83 direct TDs/game to the position group. Bovada 1100; estimated return 205.0%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed.
 - **D'Andre Swift — Additional research candidate**: estimated ATTD 47.2%; fair odds 112; opponent allows 1.00 direct TDs/game to the position group. FanDuel -170; estimated return -25.1%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## PHI at SF
