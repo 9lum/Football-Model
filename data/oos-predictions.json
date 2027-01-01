@@ -221198,6 +221198,63 @@
     "family": "receiving"
   },
   {
+    "game_id": "2026_17_BAL_CIN",
+    "player_id": "00-0041116",
+    "week": 17,
+    "team": "CIN",
+    "opponent": "BAL",
+    "position": "TE",
+    "kickoff": "2027-01-01T01:15:00+00:00",
+    "routeCandidates": null,
+    "routePolicy": {
+      "volume": 0.0,
+      "yards": 0.0,
+      "n": 445,
+      "games": 114,
+      "trainedThroughWeek": 16,
+      "status": "Learned from earlier completed weeks; no guaranteed improvement"
+    },
+    "routeFactors": {
+      "targets": 1.0,
+      "receptions": 1.0,
+      "receiving_yards": 1.0
+    },
+    "routeSignal": 0.0,
+    "receiving_yards": {
+      "actual": 0.0,
+      "mean": 12.8359375,
+      "unadjustedMean": 12.8359375,
+      "baseline": 18.0,
+      "p10": 0.0,
+      "p90": 33.900000000000034
+    },
+    "receptions": {
+      "actual": 0.0,
+      "mean": 1.419921875,
+      "unadjustedMean": 1.419921875,
+      "baseline": 2.0,
+      "p10": 0.0,
+      "p90": 3.0
+    },
+    "receiving_tds": {
+      "actual": 0.0,
+      "mean": 0.041015625,
+      "unadjustedMean": 0.041015625,
+      "baseline": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "targets": {
+      "actual": 0.0,
+      "mean": 1.94921875,
+      "unadjustedMean": 1.94921875,
+      "baseline": 2.3333333333333335,
+      "p10": 0.0,
+      "p90": 4.0
+    },
+    "family": "receiving"
+  },
+  {
     "game_id": "2026_01_NE_SEA",
     "player_id": "00-0034869",
     "week": 1,
