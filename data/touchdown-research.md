@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2027-01-01T08:02:46.503663+00:00
+Generated 2027-01-01T08:59:10.985817+00:00
 Current-season tests: 4520; Brier 0.1467 vs baseline 0.1608.
 
 ## BAL at CIN
