@@ -1,5 +1,5 @@
 # Week 17 Anytime Touchdown Research
-Generated 2027-01-01T22:49:45.918788+00:00
+Generated 2027-01-02T03:12:55.984434+00:00
 Current-season tests: 4521; Brier 0.1467 vs baseline 0.1608.
 
 ## BAL at CIN
@@ -20,7 +20,7 @@ Archived pregame projections retained during play; these are not live scoring pr
 - JAX: recent RZ pass rate 0.3333333333333333, RZ pass-over-expected -19.99584875173039 percentage points, neutral seconds/play 33.62237762237762. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - WAS: recent RZ pass rate 0.28, RZ pass-over-expected -17.65829825401306 percentage points, neutral seconds/play 33.904761904761905. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **Bhayshul Tuten — Core research · highest estimated probability**: estimated ATTD 38.7%; fair odds 158; opponent allows 0.17 direct TDs/game to the position group. BetMGM -118; estimated return -28.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
+- **Bhayshul Tuten — Core research · highest estimated probability**: estimated ATTD 38.7%; fair odds 158; opponent allows 0.17 direct TDs/game to the position group. BetMGM -118; estimated return -28.4%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 - **Ameer Abdullah — High-yield research · positive price estimate**: estimated ATTD 15.8%; fair odds 533; opponent allows 0.17 direct TDs/game to the position group. FanDuel 1600; estimated return 168.6%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing.
 - **Parker Washington — Additional research candidate**: estimated ATTD 37.2%; fair odds 169; opponent allows 1.17 direct TDs/game to the position group. BetMGM 145; estimated return -8.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 
@@ -234,8 +234,8 @@ Archived pregame projections retained during play; these are not live scoring pr
 - SF: recent RZ pass rate 0.5625, RZ pass-over-expected 8.369088514397541 percentage points, neutral seconds/play 33.03636363636364. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 - PHI: recent RZ pass rate 0.5217391304347826, RZ pass-over-expected -12.063809970150823 percentage points, neutral seconds/play 31.058823529411764. Trailing teams can shift toward targets; leading teams toward carries. These are conditional scenarios, not asserted second-half outcomes.
 ### 4. Value selections · research only unless all gates pass
-- **George Kittle — Core research · highest estimated probability**: estimated ATTD 21.7%; fair odds 361; opponent allows 0.33 direct TDs/game to the position group. BetRivers 145; estimated return -46.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
-- **Keenan Allen — Additional research candidate**: estimated ATTD 20.4%; fair odds 391; opponent allows 1.50 direct TDs/game to the position group. BetRivers 250; estimated return -28.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **George Kittle — Core research · highest estimated probability**: estimated ATTD 21.7%; fair odds 361; opponent allows 0.33 direct TDs/game to the position group. BetRivers 145; estimated return -46.8%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
+- **Keenan Allen — Additional research candidate**: estimated ATTD 20.4%; fair odds 391; opponent allows 1.50 direct TDs/game to the position group. BetRivers 250; estimated return -28.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, sensitivity-adjusted value below 3%.
 - **Tank Bigsby — Additional research candidate**: estimated ATTD 19.3%; fair odds 419; opponent allows 0.50 direct TDs/game to the position group. FanDuel 260; estimated return -30.7%; flags: stale or missing price time, estimated win probability below 70%, availability not confirmed, availability snapshot stale or missing, sensitivity-adjusted value below 3%.
 
 ## DEN at NE
